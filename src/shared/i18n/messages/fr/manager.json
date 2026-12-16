@@ -1,0 +1,32 @@
+{
+  "dashboard": {
+    "title": "Tableau de bord",
+    "teamSize": "Membres d'équipe",
+    "pendingLeaves": "Congés en attente",
+    "complianceAlerts": "Alertes conformité",
+    "goToSchedule": "Voir le planning",
+    "goToCompliance": "Voir les alertes"
+  },
+  "teamSchedule": {
+    "title": "Planning d'équipe",
+    "empty": "Aucun congé ce mois-ci",
+    "legend": "Légende",
+    "employee": "Employé"
+  },
+  "compliance": {
+    "title": "Alertes de conformité",
+    "contracts": "Contrats",
+    "medical": "Visites médicales",
+    "emptyContracts": "Aucun contrat en alerte",
+    "emptyMedical": "Aucune visite médicale en alerte",
+    "employee": "Employé",
+    "type": "Type",
+    "endDate": "Date fin",
+    "daysLeft": "Jours restants",
+    "status": "Statut",
+    "lastVisit": "Dernière visite",
+    "nextCheckDate": "Prochaine échéance",
+    "overdue": "En retard",
+    "dueSoon": "Bientôt"
+  }
+}

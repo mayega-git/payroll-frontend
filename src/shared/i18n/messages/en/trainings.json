@@ -1,0 +1,195 @@
+{
+  "title": "Trainings",
+  "subtitle": "Training catalog and enrolment tracking.",
+  "status": {
+    "PLANNED": "Planned",
+    "IN_PROGRESS": "In progress",
+    "COMPLETED": "Completed",
+    "CANCELLED": "Cancelled"
+  },
+  "enrollmentStatus": {
+    "ENROLLED": "Enrolled",
+    "COMPLETED": "Completed",
+    "CANCELLED": "Cancelled"
+  },
+  "requestStatus": {
+    "PENDING": "Pending approval",
+    "APPROVED": "Approved",
+    "REJECTED": "Rejected",
+    "CANCELLED": "Cancelled"
+  },
+  "filters": {
+    "all": "All",
+    "planned": "Planned",
+    "inProgress": "In progress",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "kpi": {
+    "active": "Active sessions",
+    "activeSub": "Planned + in progress",
+    "inProgress": "In progress",
+    "completed": "Completed",
+    "enrollments": "Enrolments",
+    "budget": "Budget (XAF)",
+    "budgetSub": "Active & completed sessions"
+  },
+  "catalog": {
+    "title": "Catalog · Sessions",
+    "empty": "No training session.",
+    "emptyFiltered": "No session matches your search.",
+    "searchPlaceholder": "Search a training, a provider…"
+  },
+  "card": {
+    "seats": "Enrolled",
+    "session": "Session",
+    "cost": "Cost",
+    "free": "Free",
+    "durationDays": "{days, plural, one {# day} other {# days}}",
+    "seatsCount": "{count, plural, one {# seat} other {# seats}}"
+  },
+  "enrollments": {
+    "title": "Recent enrolments",
+    "empty": "No enrolment yet.",
+    "columns": {
+      "employee": "Employee",
+      "training": "Training",
+      "start": "Start",
+      "status": "Status"
+    }
+  },
+  "mine": {
+    "title": "My trainings",
+    "subtitle": "Your enrolments, requests and learning path.",
+    "empty": "No enrolment yet. Browse the catalog to request a training.",
+    "browse": "Browse catalog",
+    "columns": {
+      "training": "Training",
+      "dates": "Dates",
+      "status": "Status"
+    },
+    "kpi": {
+      "upcoming": "Upcoming",
+      "inProgress": "In progress",
+      "completed": "Completed",
+      "pendingRequests": "Pending requests"
+    },
+    "hero": {
+      "ongoing": "Training in progress",
+      "upcoming": "Next training",
+      "none": "No scheduled training",
+      "noneHint": "Browse the catalog to request a training and grow your skills.",
+      "startsIn": "Starts in {count, plural, =1 {# day} other {# days}}"
+    },
+    "devStats": {
+      "avgScore": "Average score",
+      "attestations": "Certificates",
+      "completed": "Completed trainings",
+      "daysThisYear": "Training days this year"
+    },
+    "requestsTitle": "My requests",
+    "requestsEmpty": "No request in progress.",
+    "upcomingTitle": "Upcoming & in progress",
+    "upcomingEmpty": "No scheduled training.",
+    "completedTitle": "Completed path",
+    "completedEmpty": "No completed training yet.",
+    "motivationLabel": "Motivation",
+    "rejectionLabel": "Rejection reason",
+    "cancelRequest": "Cancel request",
+    "cancelRequestSuccess": "Request cancelled.",
+    "score": "Score",
+    "attestation": "Certificate",
+    "downloadAttestation": "Download certificate",
+    "noAttestation": "Certificate unavailable",
+    "request": {
+      "cta": "Request a training",
+      "title": "Request a training",
+      "subtitle": "Pick an open session and explain your need. Your manager / HR will approve it.",
+      "sessionLabel": "Session",
+      "sessionPlaceholder": "Select a session",
+      "noSession": "No session open to requests.",
+      "motivationLabel": "Motivation",
+      "motivationPlaceholder": "e.g. Build project-management skills to lead the Q3 site.",
+      "submit": "Send request",
+      "success": "Request sent. Awaiting approval.",
+      "alreadyRequested": "A request is already in progress for this session."
+    }
+  },
+  "enroll": "Enrol me",
+  "enrolled": "Already enrolled",
+  "full": "Full",
+  "enrollSuccess": "Enrolment saved.",
+  "new": {
+    "title": "New session",
+    "subtitle": "Plan a session and open enrolments.",
+    "submit": "Create session",
+    "success": "Session created.",
+    "sections": {
+      "about": "The training",
+      "schedule": "Schedule",
+      "logistics": "Logistics & budget",
+      "participants": "Required participants"
+    },
+    "preview": {
+      "title": "Session preview",
+      "untitled": "Training title",
+      "duration": "Duration"
+    },
+    "fields": {
+      "intitule": "Title",
+      "intitulePlaceholder": "e.g. Team leadership & management",
+      "organisme": "Provider",
+      "organismePlaceholder": "e.g. IFC Cameroon",
+      "dateDebut": "Start date",
+      "dateFin": "End date",
+      "cout": "Cost (XAF)",
+      "nbPlaces": "Seats",
+      "lieu": "Location",
+      "lieuPlaceholder": "e.g. Douala — Akwa"
+    },
+    "participants": {
+      "hint": "Pick the employees who must attend: they will be enrolled and notified by email.",
+      "search": "Search an employee…",
+      "empty": "No employee.",
+      "count": "{count} selected"
+    }
+  },
+  "detail": {
+    "back": "Back",
+    "organisme": "Provider",
+    "period": "Period",
+    "location": "Location",
+    "cost": "Cost",
+    "seats": "Seats",
+    "enrollments": "Enrolments",
+    "enrollmentsEmpty": "No enrolment for this session.",
+    "actions": {
+      "start": "Start",
+      "complete": "Complete",
+      "cancel": "Cancel",
+      "enroll": "Enrol employee"
+    },
+    "startSuccess": "Session started.",
+    "completeSuccess": "Session completed.",
+    "cancelSuccess": "Session cancelled.",
+    "enrollEmployee": "Enrol",
+    "columns": {
+      "employee": "Employee",
+      "status": "Status",
+      "note": "Score",
+      "actions": ""
+    }
+  },
+  "requests": {
+    "title": "Pending requests",
+    "empty": "No pending requests",
+    "approve": "Approve",
+    "reject": "Reject",
+    "rejectReason": "Rejection reason",
+    "approveSuccess": "Request approved",
+    "rejectSuccess": "Request rejected",
+    "employee": "Employee",
+    "training": "Training",
+    "status": "Status"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "status": {
+    "PENDING": "En attente",
+    "APPROVED": "Approuvé",
+    "REJECTED": "Rejeté",
+    "CANCELLED": "Annulé"
+  },
+  "queue": {
+    "title": "Congés en attente",
+    "subtitle": "File d'approbation pour les managers et l'administration RH.",
+    "consoleTitle": "Gestion des congés",
+    "consoleSubtitle": "Demandes des employés à examiner, approuver ou refuser.",
+    "empty": "Aucune demande en attente. 🎉",
+    "emptyFiltered": "Aucune demande dans cette catégorie.",
+    "searchPlaceholder": "Rechercher un employé, un matricule…",
+    "viewDetail": "Voir le détail",
+    "startsIn": "Débute dans {n} j",
+    "startsToday": "Débute aujourd'hui",
+    "started": "Déjà débuté",
+    "filters": {
+      "toProcess": "À traiter",
+      "all": "Toutes"
+    },
+    "kpi": {
+      "pending": "À traiter",
+      "pendingSub": "demandes en attente",
+      "daysPending": "Jours en attente",
+      "daysPendingSub": "cumul à arbitrer",
+      "approved": "Approuvées",
+      "approvedSub": "total",
+      "rejected": "Refusées",
+      "rejectedSub": "total"
+    },
+    "columns": {
+      "employee": "Employé",
+      "type": "Type",
+      "period": "Période",
+      "days": "Jours",
+      "submitted": "Soumise le",
+      "reason": "Motif",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "queuedOffline": "Action enregistrée — sera synchronisée au retour de la connexion"
+  },
+  "my": {
+    "title": "Mes congés",
+    "subtitle": "Soldes, demandes et historique de vos absences.",
+    "new": "Nouvelle demande",
+    "empty": "Aucune demande pour l'instant. Cliquez sur \"Nouvelle demande\" pour commencer.",
+    "noEmployee": "Aucune fiche employé associée à votre compte. Contactez votre administrateur RH.",
+    "viewDetail": "Voir le détail",
+    "cancel": "Annuler",
+    "columns": {
+      "type": "Type",
+      "period": "Période",
+      "days": "Jours",
+      "status": "Statut",
+      "actions": ""
+    },
+    "filters": {
+      "all": "Toutes",
+      "PENDING": "En attente",
+      "APPROVED": "Approuvées",
+      "REJECTED": "Rejetées",
+      "CANCELLED": "Annulées"
+    },
+    "hero": {
+      "badge": "Solde de congés annuels",
+      "remaining": "Jours disponibles",
+      "acquired": "Acquis",
+      "taken": "Pris",
+      "accrual": "≈ {rate} j acquis chaque mois",
+      "nextLeave": "Prochaine absence",
+      "nextLeaveNone": "Aucune absence à venir",
+      "startsIn": "dans {n} j",
+      "startsToday": "aujourd'hui"
+    },
+    "kpi": {
+      "available": "Solde annuel disponible",
+      "availableSub": "jours · {year}",
+      "taken": "Jours pris",
+      "takenSub": "approuvés · {year}",
+      "pending": "Demandes en attente",
+      "pendingSub": "en cours d'examen",
+      "upcoming": "Absences à venir",
+      "upcomingSub": "approuvées"
+    },
+    "balances": {
+      "title": "Mes soldes {year}",
+      "acquired": "Acquis",
+      "taken": "Pris",
+      "remaining": "Restant",
+      "days": "j",
+      "empty": "Aucun solde de congé pour {year}."
+    },
+    "upcoming": {
+      "title": "À venir",
+      "empty": "Aucune absence approuvée à venir.",
+      "daysCount": "{n} j"
+    },
+    "history": {
+      "title": "Historique de mes demandes"
+    },
+    "form": {
+      "balanceRemaining": "{n} j disponibles",
+      "insufficient": "Solde insuffisant : {requested} j demandés pour {available} j disponibles.",
+      "unpaidNote": "Le congé sans solde n'est pas rémunéré : les jours sont déduits de la paie du mois concerné.",
+      "noBalanceNote": "Ce type de congé n'est pas décompté de votre solde de congés annuels."
+    }
+  },
+  "new": {
+    "title": "Nouvelle demande de congé",
+    "subtitle": "Vérifiez vos dates avant soumission — la demande sera examinée par votre manager.",
+    "fields": {
+      "type": "Type de congé",
+      "dateDebut": "Date de début",
+      "dateFin": "Date de fin",
+      "motif": "Motif (facultatif)",
+      "duration": "Durée (jours ouvrables)"
+    },
+    "submit": "Soumettre la demande",
+    "success": "Demande soumise",
+    "hint": "Les dimanches et jours fériés camerounais sont exclus du décompte (jours ouvrables : lundi à samedi).",
+    "maternityMax": "Le congé maternité ne peut excéder 14 semaines (98 jours calendaires).",
+    "paternityMax": "Le congé paternité ne peut excéder 3 jours ouvrables.",
+    "queuedOffline": "Demande enregistrée — sera synchronisée au retour de la connexion"
+  },
+  "detail": {
+    "title": "Demande de congé",
+    "submittedBy": "Demandeur",
+    "validatedBy": "Validateur",
+    "validatedAt": "Validation",
+    "comment": "Commentaire du validateur",
+    "actions": {
+      "approve": "Approuver",
+      "reject": "Rejeter",
+      "cancel": "Annuler la demande"
+    },
+    "reject": {
+      "title": "Rejeter la demande",
+      "subtitle": "Saisissez un motif clair, il sera communiqué à l'employé.",
+      "comment": "Commentaire",
+      "confirm": "Rejeter"
+    },
+    "cancel": {
+      "title": "Annuler la demande",
+      "subtitle": "Cette action est définitive. Le solde de congés ne sera pas débité.",
+      "confirm": "Annuler la demande"
+    },
+    "approveSuccess": "Demande approuvée",
+    "rejectSuccess": "Demande rejetée",
+    "cancelSuccess": "Demande annulée"
+  }
+}

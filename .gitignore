@@ -1,0 +1,55 @@
+# dependencies
+/node_modules
+**/node_modules
+
+# next.js
+/.next
+**/.next
+/out
+**/out
+
+# production build
+/build
+**/build
+*.tsbuildinfo
+
+# next generated
+next-env.d.ts
+
+# env files (keep .env.example tracked)
+.env
+.env*.local
+.env.hrm*
+.env.payroll*
+*.zip
+
+# editors / IDE
+/.idea
+/.vscode
+*.swp
+
+# os
+.DS_Store
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local scratch / artifacts (not part of the source)
+/landing1.txt
+/modif.txt
+/dump.rdb
+/.design
+comptes-environnements.txt
+start-stack.txt
+comptes-utilisateurs.txt
+dump.rdb
+modif.txt
+medical_fix.txt
+*.local.md
+*.local.*
+RAPPORT-*.local.md
+AUDIT-BUGS*.local.md
+/outputs
+

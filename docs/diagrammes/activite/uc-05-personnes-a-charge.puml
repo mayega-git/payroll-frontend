@@ -1,0 +1,21 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-05 : Gérer les personnes à charge
+
+|Admin RH : Système HRM|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Admin RH : Système HRM|
+start
+:Choisir l'employé;
+:Saisir nom, prénom, date de naissance
+et lien de parenté;
+:Joindre le certificat justificatif;
+:Enregistrer la personne à charge;
+if (Enfant ouvrant droit à majoration ?) then (oui)
+  :Majorer l'acquisition de congés;
+else (non)
+endif
+:Consulter les personnes à charge;
+stop
+@enduml

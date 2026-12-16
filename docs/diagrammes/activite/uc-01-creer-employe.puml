@@ -1,0 +1,35 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-01 : Créer un employé
+
+|Admin RH / Recruteur : Système HRM|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Admin RH / Recruteur : Système HRM|
+start
+:Choisir la personne à embaucher;
+:Saisir les données RH
+et le contrat initial;
+if (Personne connue ?) then (oui)
+else (non)
+  :Signaler : personne inconnue;
+  stop
+endif
+if (Personne déjà employée ?) then (oui)
+  :Signaler : doublon;
+  stop
+else (non)
+endif
+if (Données valides ?) then (oui)
+else (non)
+  :Signaler les données invalides;
+  stop
+endif
+:Attribuer un matricule;
+:Créer l'employé (statut Actif);
+:Créer le contrat initial;
+:Initialiser les soldes de congés
+annuels et de maladie;
+:Consulter la fiche employé;
+stop
+@enduml

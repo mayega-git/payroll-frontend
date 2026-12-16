@@ -1,0 +1,192 @@
+{
+  "title": "Mission orders",
+  "subtitle": "Business trips, per-diems and employee validation.",
+  "status": {
+    "DRAFT": "Draft",
+    "PENDING_ACCEPTANCE": "Pending employee",
+    "APPROVED": "Approved",
+    "DECLINED": "Declined",
+    "IN_PROGRESS": "In progress",
+    "COMPLETED": "Completed",
+    "CANCELLED": "Cancelled"
+  },
+  "filters": {
+    "all": "All",
+    "draft": "Drafts",
+    "pending": "Pending employee",
+    "approved": "Approved",
+    "inProgress": "In progress",
+    "declined": "Declined",
+    "completed": "Completed"
+  },
+  "kpi": {
+    "inProgress": "In progress",
+    "pending": "Pending",
+    "approved": "Approved",
+    "declined": "Declined",
+    "advances": "Active advances",
+    "advancesSub": "XAF disbursed (active)"
+  },
+  "queue": {
+    "title": "Mission orders",
+    "empty": "No mission order.",
+    "emptyFiltered": "No order in this category.",
+    "searchPlaceholder": "Search an employee, a destination…",
+    "viewDetail": "View",
+    "actions": {
+      "issue": "Issue",
+      "start": "Start",
+      "complete": "Close",
+      "cancel": "Cancel"
+    },
+    "cancelConfirm": {
+      "title": "Cancel this mission order",
+      "subtitle": "This action is final. The order will be set to \"Cancelled\".",
+      "confirm": "Cancel order"
+    },
+    "columns": {
+      "reference": "Reference",
+      "employee": "Employee",
+      "destination": "Destination & purpose",
+      "period": "Period",
+      "allowance": "Per-diem (XAF)",
+      "status": "Status",
+      "actions": "Actions"
+    }
+  },
+  "inbox": {
+    "title": "My mission orders",
+    "subtitle": "Notifications, approvals and history of your trips.",
+    "pendingTitle": "Awaiting your validation",
+    "pendingEmpty": "Nothing awaiting your validation.",
+    "historyTitle": "History",
+    "historyEmpty": "No mission order received yet.",
+    "myAction": "Action required",
+    "accept": "Accept",
+    "decline": "Decline",
+    "destinationLabel": "Destination",
+    "objetLabel": "Purpose",
+    "periodLabel": "Period",
+    "allowanceLabel": "Advance",
+    "daysLabel": "Duration",
+    "issuedAt": "Issued on",
+    "viewDetail": "Details",
+    "kpi": {
+      "pending": "To approve",
+      "active": "In progress",
+      "toRegularize": "Advances to settle",
+      "completed": "Completed"
+    },
+    "hero": {
+      "ongoing": "Mission in progress",
+      "upcoming": "Next mission",
+      "latest": "Latest mission",
+      "none": "No active mission",
+      "noneHint": "Your approved mission orders will appear here.",
+      "startsIn": "Starts in {count, plural, =1 {# day} other {# days}}",
+      "daysThisYear": "Mission days this year"
+    },
+    "portfolio": {
+      "advances": "Advances received",
+      "justified": "Justified (approved)",
+      "toRecover": "Surplus to return",
+      "toReimburse": "Owed to you",
+      "payrollNote": "Unjustified advance surplus at closing is automatically recovered from your pay (staggered advance). Reimbursements in your favour go through your expense reports."
+    },
+    "activeTitle": "Active missions & advances to settle",
+    "activeEmpty": "No active mission or advance to settle.",
+    "recon": {
+      "title": "Advance settlement",
+      "advance": "Advance received",
+      "approved": "Approved expenses",
+      "pending": "Awaiting approval",
+      "none": "No advance to settle",
+      "balanced": "Advance settled",
+      "toReimburse": "Owed to you",
+      "toRecover": "Surplus to return",
+      "pendingState": "Receipts pending approval",
+      "reports": "{count, plural, =0 {No expense report} =1 {# expense report} other {# expense reports}}",
+      "justify": "Settle advance",
+      "viewReports": "View expense reports"
+    }
+  },
+  "declined": {
+    "title": "Declined to amend",
+    "subtitle": "Employees declined these orders — correct and re-issue (amendment).",
+    "empty": "No declined orders waiting.",
+    "reasonLabel": "Decline reason",
+    "amend": "Create amendment"
+  },
+  "new": {
+    "title": "New mission order",
+    "subtitle": "Created as a draft. Issue it next to notify the employee.",
+    "submit": "Create order",
+    "submitAndIssue": "Create and issue",
+    "success": "Order created.",
+    "fields": {
+      "employee": "Employee",
+      "employeePlaceholder": "Pick an employee",
+      "destination": "Destination",
+      "destinationPlaceholder": "City · country",
+      "objet": "Purpose",
+      "objetPlaceholder": "e.g. West region store audit",
+      "dateDebut": "Start date",
+      "dateFin": "End date",
+      "montantAvance": "Advance amount (XAF)",
+      "centreCout": "Cost center"
+    }
+  },
+  "amend": {
+    "title": "Create amendment",
+    "subtitle": "Fix what was rejected. The amendment supersedes the declined order while preserving the audit trail.",
+    "parentReason": "Original decline reason",
+    "submit": "Create amendment",
+    "success": "Amendment created.",
+    "cancel": "Cancel"
+  },
+  "detail": {
+    "title": "Order {reference}",
+    "back": "Back to list",
+    "destination": "Destination",
+    "objet": "Purpose",
+    "period": "Period",
+    "days": "{count, plural, =1 {# day} other {# days}}",
+    "allowance": "Advance per-diem",
+    "centreCout": "Cost center",
+    "employee": "Employee",
+    "parent": "Amendment of",
+    "parentLink": "see parent",
+    "decisionReason": "Decline reason",
+    "decidedAt": "Decided at",
+    "issuedFor": "Awaiting validation",
+    "issueButton": "Issue to employee",
+    "issueSuccess": "Order issued. Employee has been notified.",
+    "acceptButton": "Accept",
+    "acceptSuccess": "Order accepted.",
+    "declineButton": "Decline",
+    "declineSuccess": "Order declined.",
+    "amendButton": "Create amendment",
+    "startButton": "Start",
+    "startSuccess": "Mission started.",
+    "completeButton": "Complete",
+    "completeSuccess": "Mission completed.",
+    "cancelButton": "Cancel",
+    "cancelSuccess": "Order cancelled.",
+    "workflow": {
+      "draft": "Draft",
+      "issued": "Issued",
+      "decision": "Employee decision",
+      "approved": "Approved",
+      "declined": "Declined",
+      "running": "Running",
+      "done": "Done"
+    },
+    "decline": {
+      "title": "Decline this mission order",
+      "subtitle": "Give the reason so your manager can correct and re-issue.",
+      "reasonLabel": "Decline reason",
+      "reasonPlaceholder": "e.g. Conflict with a training session, allowance too low…",
+      "confirm": "Decline order"
+    }
+  }
+}

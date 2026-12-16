@@ -1,0 +1,338 @@
+{
+  "landing": {
+    "title": "HR Administration",
+    "subtitle": "Manage access: function assignments, accounts, roles and audit log.",
+    "cards": {
+      "roleAssignments": {
+        "title": "Roles & access",
+        "description": "Assign AdminRH and Payroll Manager to accounts"
+      },
+      "users": {
+        "title": "Management accounts",
+        "description": "Provision AdminRH and payroll accounts, hand over their access"
+      },
+      "audit": {
+        "title": "Audit log",
+        "description": "Administrative action history"
+      }
+    }
+  },
+  "supervision": {
+    "title": "Supervision",
+    "subtitle": "Overview of your organisation's HRM & Payroll governance.",
+    "stats": {
+      "headcount": "Headcount",
+      "managementAccounts": "Management accounts",
+      "coverage": "Functions filled",
+      "pendingAccess": "Access to hand over"
+    },
+    "coverage": {
+      "title": "Function coverage",
+      "vacant": "Vacant",
+      "manage": "Manage assignments"
+    },
+    "activity": {
+      "title": "Recent activity",
+      "viewAll": "View all",
+      "empty": "No recent activity."
+    }
+  },
+  "roleAssignments": {
+    "title": "Function assignments",
+    "subtitle": "Designate who holds each management function. A function can be held by a single account at a time.",
+    "loadError": "Failed to load assignments.",
+    "summary": {
+      "title": "Management functions",
+      "coverage": "{assigned} assigned of {total}",
+      "rule": "One holder per function, except Manager and Recruiter"
+    },
+    "scope": {
+      "SYSTEM": "System",
+      "TENANT": "Organization",
+      "ORGANIZATION": "Organization",
+      "AGENCY": "Agency"
+    },
+    "permissionCount": "{count, plural, =0 {No permission} one {# permission} other {# permissions}}",
+    "conflict": "Conflict · {count} holders",
+    "assigned": "Assigned",
+    "unassigned": "Unassigned",
+    "assign": "Assign",
+    "reassign": "Reassign",
+    "vacate": "Vacate",
+    "capabilities": "Capabilities",
+    "hideCapabilities": "Hide capabilities",
+    "provisioned": "Roles provisioned",
+    "empty": {
+      "title": "No role available",
+      "subtitle": "Provision the default roles to be able to assign AdminRH and Payroll Manager.",
+      "provision": "Provision default roles"
+    },
+    "functions": {
+      "HR_ADMIN": {
+        "title": "HR Administrator",
+        "description": "Full operational management of the HR module"
+      },
+      "HR_DIRECTOR": {
+        "title": "HR Director",
+        "description": "HR steering, training, budgets and reviews"
+      },
+      "PAYROLL_MANAGER": {
+        "title": "Payroll Manager",
+        "description": "Payroll cycles, payslips and social declarations"
+      },
+      "RECRUITER": {
+        "title": "Recruiter",
+        "description": "Recruitment, applications and onboarding"
+      },
+      "HR_CONTROLLER": {
+        "title": "HR Controller",
+        "description": "Indicators, reporting and payroll cost control"
+      },
+      "OCCUPATIONAL_DOCTOR": {
+        "title": "Occupational Doctor",
+        "description": "Medical visits and fitness checks"
+      },
+      "ACCOUNTANT": {
+        "title": "Accountant",
+        "description": "Accounting entries and treasury"
+      },
+      "MANAGER": {
+        "title": "Manager",
+        "description": "Leave and reviews of their team"
+      }
+    },
+    "dialog": {
+      "subtitleMultiple": "Pick an account to add to this function. Current holders are kept.",
+      "title": "Assign · {function}",
+      "subtitle": "Pick the account that will hold this function. The current holder will be replaced automatically.",
+      "confirm": "Confirm assignment",
+      "searchPlaceholder": "Search an account…",
+      "noAccounts": "No account found.",
+      "current": "Current holder"
+    }
+  },
+  "organization": {
+    "title": "Organization",
+    "subtitle": "Legal info used in every document (payslips, contracts, declarations).",
+    "save": "Save",
+    "saved": "Organization updated",
+    "tabs": {
+      "general": "General",
+      "identity": "Identity",
+      "legal": "Legal information",
+      "contact": "Contact",
+      "branding": "Branding",
+      "governance": "Governance"
+    },
+    "bannerTitle": "Source of truth:",
+    "bannerText": "This data is synced across all your HR documents upon saving.",
+    "legalBannerText": "This data appears on your payslips, contracts and tax declarations. Any change takes effect immediately on the next generated documents.",
+    "contactBannerText": "The email is normalized to lowercase by organization_core. It is used as a contact identifier in exports and declarations.",
+    "uploadLogoLabel": "Click or drag an image (PNG, JPG, SVG · max 2 MB)",
+    "keywordPlaceholder": "Add a keyword and press Enter",
+    "currentStatus": "Current status",
+    "docPreviewTitle": "Document header preview",
+    "impactedTitle": "Impacted documents",
+    "sections": {
+      "denomination": "Denomination",
+      "characteristics": "Characteristics",
+      "registration": "Registration",
+      "capital": "Capital & management",
+      "contact": "Contact",
+      "logo": "Logo",
+      "keywords": "Keywords",
+      "govStatus": "Governance status",
+      "govMeta": "Governance metadata",
+      "govActions": "Governance actions"
+    },
+    "fields": {
+      "code": "Internal code",
+      "shortName": "Trade name",
+      "longName": "Legal name",
+      "service": "Organization type",
+      "email": "Email",
+      "websiteUrl": "Website",
+      "socialNetwork": "Social network",
+      "description": "Description",
+      "legalForm": "Legal form",
+      "isIndividualBusiness": "Individual business",
+      "businessRegistrationNumber": "RCCM (Trade registry)",
+      "taxNumber": "NIU (Tax ID)",
+      "capitalShare": "Share capital",
+      "ceoName": "CEO",
+      "yearFounded": "Year founded",
+      "numberOfEmployees": "Headcount",
+      "keywords": "Keywords",
+      "governedByUserId": "Governed by (userId)",
+      "governedAt": "Decision date",
+      "governanceReason": "Reason",
+      "businessActorId": "BusinessActor ID",
+      "tenantId": "Tenant ID"
+    },
+    "hints": {
+      "shortName": "Display name used in the interface and exports",
+      "longName": "Full legal name as it appears on legal documents",
+      "code": "Unique short identifier (e.g. KSM-001)",
+      "service": "Service category subscribed to on the platform",
+      "legalForm": "Legal form (SARL, SA, SAS, GIE…)",
+      "description": "Free text description visible in your public profile",
+      "rccm": "Trade and Personal Property Credit Register number",
+      "niu": "Unique Identification Number (tax authority)",
+      "ceo": "Full name of the primary executive",
+      "email": "Official contact email address of the organization",
+      "social": "URL of the main social media page (LinkedIn, Twitter…)",
+      "keywords": "Free-form terms for search and filtering"
+    },
+    "govStatus": {
+      "PENDING_APPROVAL": "Pending approval",
+      "APPROVED": "Approved · Active",
+      "SUSPENDED": "Suspended",
+      "CLOSED": "Closed",
+      "REJECTED": "Rejected"
+    },
+    "actions": {
+      "reason": "Reason (optional)",
+      "reasonPlaceholder": "Explain the reason for this action…",
+      "suspend": {
+        "title": "Suspend organization",
+        "subtitle": "The organization will be temporarily deactivated. You can reopen it later.",
+        "confirm": "Suspend"
+      },
+      "close": {
+        "title": "Close organization",
+        "subtitle": "The organization will be permanently closed. This action is irreversible.",
+        "confirm": "Close permanently"
+      },
+      "reopen": {
+        "title": "Reopen organization",
+        "subtitle": "The organization will be reactivated and return to APPROVED status.",
+        "confirm": "Reopen"
+      }
+    },
+    "impacted": {
+      "payslips": "Payslips",
+      "contracts": "Employment contracts",
+      "attestations": "Attestations",
+      "declarations": "Tax & social declarations",
+      "missions": "Mission orders"
+    },
+    "lifecycle": {
+      "title": "Organization lifecycle",
+      "note": "Transitions are executed by organization_core. Only an authorized admin can trigger suspend(), close() or reopen()."
+    }
+  },
+  "employeeAccess": {
+    "title": "Employee access",
+    "subtitle": "Provision a login for each employee record.",
+    "hint": "The temporary password is shown only once. The employee will have to change it on first login.",
+    "empty": "No employee records yet.",
+    "hasLogin": "Access created",
+    "noLogin": "No access",
+    "columns": {
+      "employee": "Employee",
+      "status": "Status",
+      "login": "Access"
+    },
+    "actions": {
+      "provision": "Create access"
+    },
+    "provision": {
+      "title": "Create a login access",
+      "subtitle": "A temporary password will be generated for {name}.",
+      "successHint": "Access created for {name}. Share this password with them just once.",
+      "emailLabel": "Login email address",
+      "emailPlaceholder": "first.last@company.com",
+      "emailInvalid": "Invalid email address.",
+      "submit": "Create access",
+      "done": "Done",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyError": "Unable to copy to clipboard."
+    }
+  },
+  "managementAccounts": {
+    "title": "Management accounts",
+    "subtitle": "Privileged accounts not tied to an employee (AdminRH, Payroll Manager). You provision them and hand over their credentials to the right person.",
+    "new": "Create a management account",
+    "employeeHint": "Employee accounts are not created here: the AdminRH creates them, and each employee receives their credentials by email.",
+    "empty": "No management account yet.",
+    "loadError": "Failed to load management accounts.",
+    "columns": {
+      "account": "Account",
+      "function": "Function",
+      "status": "Status",
+      "createdAt": "Created at"
+    },
+    "status": {
+      "pendingPassword": "Access to hand over"
+    },
+    "actions": {
+      "regenerate": "Regenerate access"
+    },
+    "reset": {
+      "title": "Regenerate credentials",
+      "subtitle": "A new temporary password will be generated for {name}. The previous one is invalidated immediately.",
+      "warning": "The account will no longer be able to sign in with its current password. Hand the new password over to the right person.",
+      "confirm": "Regenerate",
+      "successHint": "Share this password with {name}. It is displayed only once.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "done": "Close"
+    }
+  },
+  "users": {
+    "title": "Users",
+    "subtitle": "Users sign in to KSM HRM with their email and the password you communicate to them.",
+    "new": "New user",
+    "columns": {
+      "name": "Name",
+      "email": "Email",
+      "status": "Status",
+      "roles": "Roles",
+      "createdAt": "Created at",
+      "actions": "Actions"
+    },
+    "create": {
+      "title": "Create a management account",
+      "subtitle": "Identity + login account + management function, all in one step.",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "phone": "Phone",
+      "roleHint": "Pick the management function granted to this account.",
+      "noManagementRoles": "No management function available. Provision the default roles first from “Roles & access”.",
+      "roleTaken": "Already held by {holder}",
+      "roleTakenError": "This function is already held. Vacate it first, or pick a different function.",
+      "submit": "Create account",
+      "success": "Management account created",
+      "tempPasswordTitle": "Temporary password",
+      "tempPasswordHint": "Share this with {name}. It is displayed only once.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "openUsers": "Back to list"
+    }
+  },
+  "roles": {
+    "title": "Roles & permissions",
+    "subtitle": "Available role templates and roles enabled on your tenant.",
+    "provisioned": "Roles already provisioned",
+    "templates": "Available templates",
+    "provisionDefaults": "Provision default roles",
+    "provisioned_success": "Roles provisioned",
+    "scopeType": "Scope",
+    "permissionsCount": "Permissions",
+    "code": "Code",
+    "name": "Name"
+  },
+  "audit": {
+    "title": "Audit",
+    "subtitle": "Latest administrative actions.",
+    "columns": {
+      "when": "When",
+      "action": "Action",
+      "target": "Target",
+      "actor": "Actor",
+      "details": "Details"
+    }
+  }
+}

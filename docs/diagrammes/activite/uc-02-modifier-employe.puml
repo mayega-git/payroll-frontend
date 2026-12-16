@@ -1,0 +1,25 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-02 : Modifier les données RH d'un employé
+
+|Admin RH : Système HRM|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Admin RH : Système HRM|
+start
+:Choisir l'employé;
+if (Employé encore en poste ?) then (oui)
+else (non : contrat terminé)
+  :Signaler : modification impossible;
+  stop
+endif
+repeat
+  :Modifier catégorie, échelon, département,
+  mode de paiement et coordonnées de paiement;
+  :Contrôler les données saisies;
+backward :Signaler les erreurs;
+repeat while (Données valides ?) is (non) not (oui)
+:Enregistrer les modifications;
+:Consulter la fiche mise à jour;
+stop
+@enduml

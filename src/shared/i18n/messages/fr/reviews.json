@@ -1,0 +1,163 @@
+{
+  "title": "Évaluations",
+  "subtitle": "Campagnes périodiques, objectifs et plans de carrière.",
+  "status": {
+    "DRAFT": "Brouillon",
+    "SUBMITTED": "Soumise",
+    "ACKNOWLEDGED": "Reconnue",
+    "FINALIZED": "Finalisée"
+  },
+  "filters": {
+    "all": "Toutes",
+    "draft": "Brouillons",
+    "submitted": "En attente",
+    "acknowledged": "Reconnues",
+    "finalized": "Finalisées"
+  },
+  "kpi": {
+    "cycle": "Cycle actif",
+    "toClose": "À clôturer",
+    "toComplete": "À compléter",
+    "toCompleteSub": "Brouillons + soumises",
+    "averageScore": "Score moyen",
+    "outOf5": "sur 5",
+    "progress": "Avancement",
+    "totalSuffix": "au total",
+    "finalized": "Finalisées"
+  },
+  "queue": {
+    "title": "Évaluations · {periode}",
+    "empty": "Aucune évaluation pour cette période.",
+    "emptyFiltered": "Aucune évaluation ne correspond à votre recherche.",
+    "searchPlaceholder": "Rechercher un employé…",
+    "periodLabel": "Période",
+    "viewDetail": "Ouvrir",
+    "columns": {
+      "reference": "Réf.",
+      "employee": "Employé",
+      "evaluator": "Évaluateur",
+      "cycle": "Cycle",
+      "score": "Score",
+      "status": "Statut"
+    }
+  },
+  "studio": {
+    "launch": "Lancer l'évaluation",
+    "title": "Studio d'évaluation",
+    "close": "Fermer",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "finish": "Soumettre l'évaluation",
+    "liveScore": "Score en direct",
+    "submitSuccess": "Évaluation soumise.",
+    "steps": {
+      "step1": "Objectifs",
+      "step2": "Synthèse",
+      "step3": "Restitution"
+    },
+    "noObjectives": "Aucun objectif défini. Vous pourrez saisir directement la note globale à l'étape suivante. Ajoutez des objectifs depuis le détail pour une évaluation pondérée.",
+    "noObjectivesShort": "Aucun objectif à représenter.",
+    "objectiveComment": "Commentaire (optionnel)…",
+    "weightedScore": "Score pondéré",
+    "weightTotal": "Poids total des objectifs : {total}%",
+    "weightEqual": "Objectifs pondérés à parts égales",
+    "globalScore": "Note globale",
+    "suggested": "Suggérée : {value} / 5",
+    "reset": "Réinitialiser",
+    "overrideHint": "Calculée à partir de la moyenne pondérée des objectifs — vous pouvez l'ajuster librement.",
+    "radarTitle": "Profil par objectif",
+    "commentsLabel": "Appréciation générale",
+    "commentsPlaceholder": "Points forts, axes de progrès, faits marquants de la période…",
+    "planLabel": "Plan d'action & développement",
+    "planPlaceholder": "Objectifs de développement, formations, prochaines étapes…",
+    "summaryTitle": "Récapitulatif"
+  },
+  "mine": {
+    "title": "Mes évaluations",
+    "subtitle": "Vos évaluations de performance, objectifs et plans d'action.",
+    "empty": "Aucune évaluation pour le moment.",
+    "viewDetail": "Voir le détail",
+    "acknowledge": "Reconnaître mon évaluation",
+    "acknowledgeHint": "Confirmez avoir pris connaissance de votre évaluation.",
+    "ackSuccess": "Évaluation reconnue.",
+    "toAcknowledgeTitle": "À reconnaître",
+    "historyTitle": "Historique",
+    "trendTitle": "Évolution de mes scores",
+    "objectivesAvg": "Atteinte moyenne",
+    "objectivesEvaluated": "{evaluated} / {total} objectif(s) évalué(s)",
+    "hero": {
+      "latest": "Dernière évaluation"
+    },
+    "kpi": {
+      "count": "Évaluations",
+      "latest": "Dernier score",
+      "average": "Score moyen",
+      "pendingAck": "À reconnaître"
+    }
+  },
+  "new": {
+    "title": "Nouvelle évaluation",
+    "subtitle": "Démarrez l'évaluation d'un employé pour la période active.",
+    "submit": "Créer",
+    "success": "Évaluation créée.",
+    "fields": {
+      "employee": "Employé",
+      "evaluator": "Évaluateur (nom)",
+      "evaluatorPlaceholder": "Ex. Marc Foga",
+      "periode": "Période",
+      "periodePlaceholder": "Ex. 2026-Q1"
+    }
+  },
+  "detail": {
+    "back": "Retour",
+    "periode": "Période",
+    "evaluator": "Évaluateur",
+    "score": "Score global",
+    "comments": "Commentaires",
+    "planAction": "Plan d'action",
+    "submitTitle": "Soumettre l'évaluation",
+    "submitSubtitle": "Renseignez la note globale, vos commentaires et le plan d'action.",
+    "noteLabel": "Note globale (sur 5)",
+    "commentsLabel": "Commentaires",
+    "planActionLabel": "Plan d'action",
+    "submitConfirm": "Soumettre",
+    "submitSuccess": "Évaluation soumise.",
+    "acknowledgeSuccess": "Évaluation reconnue.",
+    "finalizeSuccess": "Évaluation finalisée.",
+    "actions": {
+      "submit": "Soumettre",
+      "acknowledge": "Reconnaître",
+      "finalize": "Finaliser"
+    },
+    "workflow": {
+      "draft": "Brouillon",
+      "submitted": "Soumise",
+      "acknowledged": "Reconnue",
+      "finalized": "Finalisée"
+    },
+    "objectives": {
+      "title": "Objectifs",
+      "empty": "Aucun objectif renseigné.",
+      "addTitle": "Ajouter un objectif",
+      "descriptionLabel": "Description",
+      "descriptionPlaceholder": "Ex. Augmenter la couverture des tests à 80%",
+      "poidsLabel": "Poids (%)",
+      "addConfirm": "Ajouter",
+      "addSuccess": "Objectif ajouté.",
+      "evaluateTitle": "Évaluer",
+      "noteLabel": "Note d'atteinte",
+      "commentLabel": "Commentaire",
+      "evaluateConfirm": "Évaluer",
+      "evaluateSuccess": "Objectif évalué.",
+      "columns": {
+        "description": "Objectif",
+        "poids": "Poids",
+        "note": "Note",
+        "actions": ""
+      },
+      "weightTotal": "Total des poids",
+      "weightHint": "La somme des poids des objectifs doit faire exactement 100 % pour lancer l'évaluation.",
+      "poidsRemaining": "Restant à répartir : {remaining} %"
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "landing": {
+    "title": "Administration RH",
+    "subtitle": "Gérez les accès : attribution des fonctions, comptes, rôles et journal d'audit.",
+    "cards": {
+      "roleAssignments": {
+        "title": "Rôles & accès",
+        "description": "Attribuez AdminRH et Gestionnaire de paie aux comptes"
+      },
+      "users": {
+        "title": "Comptes de gestion",
+        "description": "Provisionnez les comptes AdminRH et paie, transmettez leurs accès"
+      },
+      "audit": {
+        "title": "Journal d'audit",
+        "description": "Historique des actions d'administration"
+      }
+    }
+  },
+  "supervision": {
+    "title": "Supervision",
+    "subtitle": "Vue d'ensemble de la gouvernance HRM & Paie de votre organisation.",
+    "stats": {
+      "headcount": "Effectif",
+      "managementAccounts": "Comptes de gestion",
+      "coverage": "Fonctions pourvues",
+      "pendingAccess": "Accès à transmettre"
+    },
+    "coverage": {
+      "title": "Couverture des fonctions",
+      "vacant": "Vacant",
+      "manage": "Gérer les attributions"
+    },
+    "activity": {
+      "title": "Activité récente",
+      "viewAll": "Tout voir",
+      "empty": "Aucune activité récente."
+    }
+  },
+  "roleAssignments": {
+    "title": "Attribution des fonctions",
+    "subtitle": "Désignez qui occupe chaque fonction de gestion. Une fonction ne peut être tenue que par un seul compte à la fois.",
+    "loadError": "Impossible de charger les attributions.",
+    "summary": {
+      "title": "Fonctions de gestion",
+      "coverage": "{assigned} attribuée(s) sur {total}",
+      "rule": "Un seul titulaire par fonction, sauf Manager et Recruteur"
+    },
+    "scope": {
+      "SYSTEM": "Système",
+      "TENANT": "Organisation",
+      "ORGANIZATION": "Organisation",
+      "AGENCY": "Agence"
+    },
+    "permissionCount": "{count, plural, =0 {Aucune permission} one {# permission} other {# permissions}}",
+    "conflict": "Conflit · {count} titulaires",
+    "assigned": "Attribuée",
+    "unassigned": "Non attribuée",
+    "assign": "Attribuer",
+    "reassign": "Réattribuer",
+    "vacate": "Libérer",
+    "capabilities": "Capacités",
+    "hideCapabilities": "Masquer les capacités",
+    "provisioned": "Rôles provisionnés",
+    "empty": {
+      "title": "Aucun rôle disponible",
+      "subtitle": "Provisionnez les rôles par défaut pour pouvoir attribuer AdminRH et Gestionnaire de paie.",
+      "provision": "Provisionner les rôles par défaut"
+    },
+    "functions": {
+      "HR_ADMIN": {
+        "title": "Administrateur RH",
+        "description": "Gestion opérationnelle complète du module RH"
+      },
+      "HR_DIRECTOR": {
+        "title": "Directeur des RH",
+        "description": "Pilotage RH, formations, budgets et évaluations"
+      },
+      "PAYROLL_MANAGER": {
+        "title": "Gestionnaire de paie",
+        "description": "Cycles de paie, bulletins et déclarations sociales"
+      },
+      "RECRUITER": {
+        "title": "Recruteur",
+        "description": "Recrutement, candidatures et onboarding"
+      },
+      "HR_CONTROLLER": {
+        "title": "Contrôleur de gestion RH",
+        "description": "Indicateurs, reporting et contrôle de la masse salariale"
+      },
+      "OCCUPATIONAL_DOCTOR": {
+        "title": "Médecin du travail",
+        "description": "Visites médicales et aptitudes"
+      },
+      "ACCOUNTANT": {
+        "title": "Comptable",
+        "description": "Écritures comptables et trésorerie"
+      },
+      "MANAGER": {
+        "title": "Manager",
+        "description": "Congés et évaluations de son équipe"
+      }
+    },
+    "dialog": {
+      "subtitleMultiple": "Sélectionnez un compte à ajouter à cette fonction. Les titulaires actuels sont conservés.",
+      "title": "Attribuer · {function}",
+      "subtitle": "Sélectionnez le compte qui occupera cette fonction. Le titulaire actuel sera automatiquement remplacé.",
+      "confirm": "Confirmer l'attribution",
+      "searchPlaceholder": "Rechercher un compte…",
+      "noAccounts": "Aucun compte trouvé.",
+      "current": "Titulaire actuel"
+    }
+  },
+  "organization": {
+    "title": "Organisation",
+    "subtitle": "Informations légales utilisées dans tous vos documents (bulletins, contrats, déclarations).",
+    "save": "Enregistrer",
+    "saved": "Organisation mise à jour",
+    "tabs": {
+      "general": "Général",
+      "identity": "Identité",
+      "legal": "Informations légales",
+      "contact": "Contact",
+      "branding": "Charte graphique",
+      "governance": "Gouvernance"
+    },
+    "bannerTitle": "Source de vérité :",
+    "bannerText": "Ces données sont synchronisées dans tous vos documents RH dès l'enregistrement.",
+    "legalBannerText": "Ces données figurent sur vos bulletins de paie, contrats et déclarations fiscales. Toute modification prend effet immédiatement sur les prochains documents générés.",
+    "contactBannerText": "L'email est normalisé en minuscules par organization_core. Il sert d'identifiant de contact dans les exports et les déclarations.",
+    "uploadLogoLabel": "Cliquez ou glissez une image (PNG, JPG, SVG · max 2 Mo)",
+    "keywordPlaceholder": "Ajouter un mot-clé et appuyer sur Entrée",
+    "currentStatus": "Statut actuel",
+    "docPreviewTitle": "Aperçu en-tête document",
+    "impactedTitle": "Documents impactés",
+    "sections": {
+      "denomination": "Dénomination",
+      "characteristics": "Caractéristiques",
+      "registration": "Immatriculation",
+      "capital": "Capital & direction",
+      "contact": "Contact",
+      "logo": "Logo",
+      "keywords": "Mots-clés",
+      "govStatus": "Statut de gouvernance",
+      "govMeta": "Métadonnées de gouvernance",
+      "govActions": "Actions de gouvernance"
+    },
+    "fields": {
+      "code": "Code interne",
+      "shortName": "Nom commercial",
+      "longName": "Raison sociale",
+      "service": "Type d'organisation",
+      "email": "Email",
+      "websiteUrl": "Site web",
+      "socialNetwork": "Réseau social",
+      "description": "Description",
+      "legalForm": "Forme juridique",
+      "isIndividualBusiness": "Entrepreneur individuel",
+      "businessRegistrationNumber": "RCCM",
+      "taxNumber": "NIU",
+      "capitalShare": "Capital social",
+      "ceoName": "Directeur général",
+      "yearFounded": "Année de création",
+      "numberOfEmployees": "Effectif",
+      "keywords": "Mots-clés",
+      "governedByUserId": "Gouverné par (userId)",
+      "governedAt": "Date de décision",
+      "governanceReason": "Motif",
+      "businessActorId": "BusinessActor ID",
+      "tenantId": "Tenant ID"
+    },
+    "hints": {
+      "shortName": "Nom affiché dans l'interface et les exports",
+      "longName": "Raison sociale complète telle qu'elle apparaît sur les documents légaux",
+      "code": "Identifiant court unique (ex : KSM-001)",
+      "service": "Catégorie de service souscrit sur la plateforme",
+      "legalForm": "Forme juridique (SARL, SA, SAS, GIE…)",
+      "description": "Description libre, visible dans votre profil public",
+      "rccm": "Numéro au Registre du Commerce et du Crédit Mobilier",
+      "niu": "Numéro d'Identification Unique (administration fiscale)",
+      "ceo": "Nom complet du dirigeant principal",
+      "email": "Adresse email de contact officielle de l'organisation",
+      "social": "URL de la page réseau social principale (LinkedIn, Twitter…)",
+      "keywords": "Termes libres pour la recherche et le filtrage"
+    },
+    "govStatus": {
+      "PENDING_APPROVAL": "En attente d'approbation",
+      "APPROVED": "Approuvée · Active",
+      "SUSPENDED": "Suspendue",
+      "CLOSED": "Fermée",
+      "REJECTED": "Rejetée"
+    },
+    "actions": {
+      "reason": "Motif (optionnel)",
+      "reasonPlaceholder": "Expliquez la raison de cette action…",
+      "suspend": {
+        "title": "Suspendre l'organisation",
+        "subtitle": "L'organisation sera temporairement désactivée. Vous pourrez la réouvrir.",
+        "confirm": "Suspendre"
+      },
+      "close": {
+        "title": "Fermer l'organisation",
+        "subtitle": "L'organisation sera définitivement fermée. Cette action est irréversible.",
+        "confirm": "Fermer définitivement"
+      },
+      "reopen": {
+        "title": "Réouvrir l'organisation",
+        "subtitle": "L'organisation sera réactivée et retrouvera son statut APPROVED.",
+        "confirm": "Réouvrir"
+      }
+    },
+    "impacted": {
+      "payslips": "Bulletins de paie",
+      "contracts": "Contrats de travail",
+      "attestations": "Attestations",
+      "declarations": "Déclarations fiscales & sociales",
+      "missions": "Ordres de mission"
+    },
+    "lifecycle": {
+      "title": "Cycle de vie de l'organisation",
+      "note": "Les transitions sont exécutées par organization_core. Seul un admin habilité peut déclencher suspend(), close() ou reopen()."
+    }
+  },
+  "employeeAccess": {
+    "title": "Accès employés",
+    "subtitle": "Provisionnez un identifiant de connexion pour chaque fiche employé.",
+    "hint": "Le mot de passe temporaire est affiché une seule fois. L'employé devra le changer à sa première connexion.",
+    "empty": "Aucune fiche employé pour l'instant.",
+    "hasLogin": "Accès créé",
+    "noLogin": "Sans accès",
+    "columns": {
+      "employee": "Employé",
+      "status": "Statut",
+      "login": "Accès"
+    },
+    "actions": {
+      "provision": "Créer l'accès"
+    },
+    "provision": {
+      "title": "Créer un accès de connexion",
+      "subtitle": "Un mot de passe temporaire sera généré pour {name}.",
+      "successHint": "Accès créé pour {name}. Communiquez-lui ce mot de passe une seule fois.",
+      "emailLabel": "Adresse email de connexion",
+      "emailPlaceholder": "prenom.nom@entreprise.com",
+      "emailInvalid": "Adresse email invalide.",
+      "submit": "Créer l'accès",
+      "done": "Terminer",
+      "copy": "Copier",
+      "copied": "Copié",
+      "copyError": "Impossible de copier dans le presse-papiers."
+    }
+  },
+  "managementAccounts": {
+    "title": "Comptes de gestion",
+    "subtitle": "Comptes privilégiés non liés à un employé (AdminRH, Gestionnaire de paie). Vous les provisionnez et transmettez leurs identifiants à la personne concernée.",
+    "new": "Créer un compte de gestion",
+    "employeeHint": "Les comptes des employés ne se créent pas ici : c'est l'AdminRH qui les crée, et chaque employé reçoit ses identifiants par email.",
+    "empty": "Aucun compte de gestion pour l'instant.",
+    "loadError": "Impossible de charger les comptes de gestion.",
+    "columns": {
+      "account": "Compte",
+      "function": "Fonction",
+      "status": "Statut",
+      "createdAt": "Créé le"
+    },
+    "status": {
+      "pendingPassword": "Accès à transmettre"
+    },
+    "actions": {
+      "regenerate": "Régénérer l'accès"
+    },
+    "reset": {
+      "title": "Régénérer les identifiants",
+      "subtitle": "Un nouveau mot de passe temporaire sera généré pour {name}. L'ancien sera immédiatement invalidé.",
+      "warning": "Le compte ne pourra plus se connecter avec son mot de passe actuel. Communiquez le nouveau mot de passe à la personne concernée.",
+      "confirm": "Régénérer",
+      "successHint": "Communiquez ce mot de passe à {name}. Il n'est affiché qu'une seule fois.",
+      "copy": "Copier",
+      "copied": "Copié",
+      "done": "Fermer"
+    }
+  },
+  "users": {
+    "title": "Utilisateurs",
+    "subtitle": "Les utilisateurs accèdent à KSM HRM avec leur email et le mot de passe que vous leur communiquez.",
+    "new": "Nouvel utilisateur",
+    "columns": {
+      "name": "Nom",
+      "email": "Email",
+      "status": "Statut",
+      "roles": "Rôles",
+      "createdAt": "Créé le",
+      "actions": "Actions"
+    },
+    "create": {
+      "title": "Créer un compte de gestion",
+      "subtitle": "Identité + compte d'accès + fonction de gestion, en une étape.",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "roleHint": "Choisissez la fonction de gestion attribuée à ce compte.",
+      "noManagementRoles": "Aucune fonction de gestion disponible. Provisionnez d'abord les rôles par défaut depuis « Rôles & accès ».",
+      "roleTaken": "Déjà attribué à {holder}",
+      "roleTakenError": "Cette fonction est déjà occupée. Libérez-la d'abord ou choisissez une autre fonction.",
+      "submit": "Créer le compte",
+      "success": "Compte de gestion créé",
+      "tempPasswordTitle": "Mot de passe temporaire",
+      "tempPasswordHint": "Communiquez-le à {name}. Cette information n'est affichée qu'une seule fois.",
+      "copy": "Copier",
+      "copied": "Copié",
+      "openUsers": "Retour à la liste"
+    }
+  },
+  "roles": {
+    "title": "Rôles & permissions",
+    "subtitle": "Modèles de rôles disponibles et rôles activés sur votre tenant.",
+    "provisioned": "Rôles déjà provisionnés",
+    "templates": "Modèles disponibles",
+    "provisionDefaults": "Provisionner les rôles par défaut",
+    "provisioned_success": "Rôles provisionnés",
+    "scopeType": "Portée",
+    "permissionsCount": "Permissions",
+    "code": "Code",
+    "name": "Nom"
+  },
+  "audit": {
+    "title": "Audit",
+    "subtitle": "Dernières actions d'administration.",
+    "columns": {
+      "when": "Date",
+      "action": "Action",
+      "target": "Cible",
+      "actor": "Acteur",
+      "details": "Détails"
+    }
+  }
+}

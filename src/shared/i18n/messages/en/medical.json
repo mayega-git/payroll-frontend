@@ -1,0 +1,237 @@
+{
+  "title": "Medical follow-up",
+  "subtitle": "Visits, certificates and expiry alerts.",
+  "aptitude": {
+    "APTE": "Fit",
+    "APTE_AVEC_RESTRICTIONS": "Fit with restrictions",
+    "INAPTE_TEMPORAIRE": "Temporarily unfit",
+    "INAPTE_DEFINITIF": "Permanently unfit"
+  },
+  "alert": {
+    "OK": "Up to date",
+    "DUE_SOON": "Due soon",
+    "OVERDUE": "Overdue"
+  },
+  "kpi": {
+    "totalVisits": "Visits this year",
+    "overdueChecks": "Overdue checks",
+    "dueSoonChecks": "Due within 30 d",
+    "restrictionsCount": "Active restrictions"
+  },
+  "filters": {
+    "all": "All",
+    "due": "Overdue",
+    "dueSoon": "Upcoming",
+    "restrictions": "Restrictions"
+  },
+  "visits": {
+    "title": "Medical visits",
+    "empty": "No visit recorded.",
+    "addVisit": "New visit",
+    "columns": {
+      "reference": "Ref.",
+      "employee": "Employee",
+      "date": "Visit date",
+      "medecin": "Doctor",
+      "aptitude": "Aptitude",
+      "nextDue": "Next due",
+      "status": "State"
+    },
+    "new": {
+      "title": "New medical visit",
+      "subtitle": "Record the visit and attach the certificate (PDF).",
+      "submit": "Save",
+      "success": "Visit recorded.",
+      "fields": {
+        "employee": "Employee",
+        "dateVisite": "Visit date",
+        "medecin": "Doctor (name)",
+        "medecinPlaceholder": "e.g. Dr. Anne Mbarga",
+        "aptitude": "Aptitude result",
+        "restrictions": "Restrictions",
+        "restrictionsPlaceholder": "e.g. No carrying loads > 5 kg",
+        "prochaineEcheance": "Next due",
+        "certificat": "Certificate (PDF)",
+        "visitType": "Visit type",
+        "motif": "Reason",
+        "motifPlaceholder": "Reason for the visit (optional)"
+      },
+      "queuedOffline": "Visit saved — will sync when the connection returns"
+    }
+  },
+  "certificates": {
+    "title": "Medical certificates",
+    "empty": "No certificate recorded.",
+    "addCertificate": "New certificate",
+    "columns": {
+      "reference": "Ref.",
+      "employee": "Employee",
+      "type": "Type",
+      "emission": "Issued",
+      "expiration": "Expires",
+      "statut": "Status",
+      "file": "File"
+    },
+    "viewFile": "View",
+    "noFile": "None",
+    "new": {
+      "title": "New certificate",
+      "subtitle": "Type, dates and digital file.",
+      "submit": "Save",
+      "success": "Certificate recorded.",
+      "fields": {
+        "employee": "Employee",
+        "type": "Certificate type",
+        "typePlaceholder": "e.g. Fitness for work, Hep B vaccine",
+        "dateEmission": "Issued on",
+        "dateExpiration": "Expires on",
+        "statut": "Status",
+        "fichier": "File (PDF)"
+      },
+      "statutValues": {
+        "VALIDE": "Valid",
+        "EXPIRE": "Expired",
+        "REVOQUE": "Revoked",
+        "SOUMIS": "Submitted"
+      }
+    }
+  },
+  "detail": {
+    "back": "Back",
+    "reference": "Reference",
+    "employee": "Employee",
+    "date": "Date",
+    "medecin": "Doctor",
+    "aptitude": "Result",
+    "restrictions": "Restrictions",
+    "nextDue": "Next due",
+    "file": "Certificate",
+    "viewFile": "View PDF",
+    "visitType": "Visit type",
+    "motif": "Reason"
+  },
+  "mine": {
+    "title": "My medical file",
+    "subtitle": "Your fitness, your due dates and your certificates — in one place.",
+    "noEmployee": "No employee record linked to your account. Contact your HR admin.",
+    "disclaimer": "Your medical data is confidential and accessible only to occupational health / HR. Certificates you upload are submitted for validation.",
+    "visitsTitle": "Medical visits",
+    "visitsEmpty": "No medical visit recorded.",
+    "certificatesTitle": "Medical certificates",
+    "certificatesEmpty": "No certificate recorded.",
+    "kpi": {
+      "aptitude": "Current fitness",
+      "nextVisit": "Next visit",
+      "validCerts": "Valid certificates",
+      "alerts": "Alerts"
+    },
+    "hero": {
+      "currentAptitude": "Current fitness",
+      "nextDue": "Next due",
+      "noVisit": "No medical visit recorded",
+      "noVisitHint": "Your first fitness visit will appear here once recorded by occupational health."
+    },
+    "upload": {
+      "cta": "Upload a certificate",
+      "title": "Upload a medical certificate",
+      "subtitle": "Upload your document (sick leave, fitness, vaccination…). It will be submitted to occupational health / HR.",
+      "submit": "Submit",
+      "cancel": "Cancel",
+      "success": "Certificate submitted. It will be reviewed by occupational health / HR.",
+      "types": {
+        "ARRET_MALADIE": "Sick leave",
+        "APTITUDE": "Fitness certificate",
+        "VACCINATION": "Vaccination",
+        "AUTRE": "Other"
+      }
+    }
+  },
+  "visitType": {
+    "EMBAUCHE": "Pre-employment",
+    "PERIODIQUE": "Periodic",
+    "REPRISE": "Return-to-work",
+    "PRE_REPRISE": "Pre-return",
+    "SPONTANEE": "On-demand"
+  },
+  "dashboard": {
+    "title": "Medical dashboard",
+    "subtitle": "Medical surveillance, fitness and due dates for your workforce.",
+    "openMedical": "Medical records",
+    "kpi": {
+      "visitsThisYear": "Visits this year",
+      "overdue": "Overdue visits",
+      "dueSoon": "Upcoming due",
+      "unfit": "Restrictions / unfitness"
+    },
+    "surveillance": {
+      "title": "Surveillance to schedule",
+      "empty": "No overdue or upcoming visits."
+    },
+    "watchlist": {
+      "title": "Fitness to watch",
+      "empty": "No active restriction or unfitness."
+    }
+  },
+  "convocations": {
+    "title": "Summons",
+    "subtitle": "Summon your workers to their medical visits.",
+    "empty": "No summons.",
+    "created": "Summons created.",
+    "form": {
+      "employee": "Employee",
+      "visitType": "Visit type",
+      "date": "Date",
+      "submit": "Summon"
+    },
+    "status": {
+      "PENDING": "Pending",
+      "HONORED": "Honored",
+      "CANCELLED": "Cancelled"
+    },
+    "actions": {
+      "honor": "Mark done",
+      "cancel": "Cancel"
+    },
+    "queuedOffline": "Convocation saved — will sync when the connection returns",
+    "honored": "Convocation honored",
+    "cancelled": "Convocation cancelled"
+  },
+  "avis": {
+    "title": "Fitness opinion",
+    "back": "Back",
+    "service": "Occupational health service",
+    "employee": "Employee",
+    "matricule": "Staff ID",
+    "visitType": "Visit type",
+    "visitDate": "Visit date",
+    "conclusion": "Fitness conclusion",
+    "restrictions": "Restrictions / accommodations",
+    "nextVisit": "Next visit",
+    "physician": "Occupational physician",
+    "signature": "Stamp and signature",
+    "footer": "Confidential document — issued in accordance with occupational-health regulations. Clinical detail is covered by medical confidentiality; only the fitness conclusion is disclosed to the employer.",
+    "downloadPdf": "Download fitness sheet (PDF)",
+    "previewNotice": "On-screen preview. The official document is the system-generated PDF, on your organization's letterhead."
+  },
+  "fitness": {
+    "title": "Medical fitness",
+    "subtitle": "Fitness conclusions for your workforce — clinical detail stays under medical confidentiality.",
+    "empty": "No fitness conclusion recorded yet."
+  },
+  "report": {
+    "title": "Activity report",
+    "subtitle": "Occupational-health activity over the period.",
+    "kpi": {
+      "total": "Visits performed",
+      "fitRate": "Fitness rate",
+      "honored": "Summons honored",
+      "pending": "{n} pending",
+      "overdue": "Overdue visits"
+    },
+    "byType": "Visits by type",
+    "byAptitude": "Fitness conclusions",
+    "footer": "Occupational physician's annual activity report — for the employer and competent bodies.",
+    "downloadPdf": "Download report (PDF)",
+    "previewNotice": "On-screen preview. The official report is the system-generated PDF, on your organization's letterhead, to be signed and filed."
+  }
+}

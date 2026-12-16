@@ -1,0 +1,95 @@
+name: Deploy Payroll front
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: deploy-payroll-front
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build & push payroll-front image
+    if: github.repository == 'yowyob/payroll-frontend'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      sha7: ${{ steps.meta.outputs.sha7 }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Log in to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Image metadata
+        id: meta
+        run: |
+          echo "sha7=${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+          echo "image=ghcr.io/${GITHUB_REPOSITORY,,}/payroll-front:sha-${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+
+      - name: Build & push
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ./Dockerfile
+          push: true
+          tags: |
+            ${{ steps.meta.outputs.image }}
+            ghcr.io/${{ github.repository }}/payroll-front:latest
+          build-args: |
+            NEXT_PUBLIC_APP_URL=https://payroll.yowyob.com
+            NEXT_PUBLIC_APP_NAME=Payroll
+            NEXT_PUBLIC_DEFAULT_CURRENCY=XAF
+            NEXT_PUBLIC_DEFAULT_LOCALE=fr
+            NEXT_PUBLIC_SUPPORTED_LOCALES=fr,en
+            NEXT_PUBLIC_HRM_APP_URL=https://hrm.yowyob.com
+          cache-from: type=gha,scope=payroll-front
+          cache-to: type=gha,mode=max,scope=payroll-front
+
+  deploy:
+    name: Deploy to server
+    needs: build
+    if: github.repository == 'yowyob/payroll-frontend'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Prepare SSH key
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          echo "${{ secrets.DEPLOY_SSH_KEY }}" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          ssh-keyscan -H "${{ vars.DEPLOY_HOST }}" >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Copy compose file
+        run: |
+          scp -i ~/.ssh/id_deploy deploy/docker-compose.payroll.yml \
+            "${{ vars.DEPLOY_USER }}@${{ vars.DEPLOY_HOST }}:${{ vars.PAYROLL_FRONT_DIR }}/docker-compose.prod.yml"
+
+      - name: Pull + up Payroll
+        env:
+          APP_IMAGE: ghcr.io/${{ github.repository }}/payroll-front:sha-${{ needs.build.outputs.sha7 }}
+        run: |
+          ssh -i ~/.ssh/id_deploy "${{ vars.DEPLOY_USER }}@${{ vars.DEPLOY_HOST }}" "
+            set -e
+            echo '${{ secrets.GHCR_PAT }}' | docker login ghcr.io -u '${{ github.actor }}' --password-stdin
+            cd '${{ vars.PAYROLL_FRONT_DIR }}'
+            export APP_IMAGE='${APP_IMAGE}'
+            docker compose -f docker-compose.prod.yml pull payroll-front
+            docker compose -f docker-compose.prod.yml up -d
+            docker compose -f docker-compose.prod.yml ps
+            docker image prune -f
+          "

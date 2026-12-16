@@ -1,0 +1,166 @@
+{
+  "title": "My Profile",
+  "subtitle": "Your personal and professional information",
+  "hero": {
+    "since": "At {company} since {date}",
+    "editProfile": "Edit my profile",
+    "printSheet": "Print my sheet"
+  },
+  "tabs": {
+    "overview": "Personal information",
+    "employment": "Job & contract",
+    "skills": "Skills",
+    "contact": "Contact & address",
+    "banking": "Bank & payment",
+    "family": "Family & dependents",
+    "emergency": "Emergency contact",
+    "security": "Security"
+  },
+  "statusValue": {
+    "ACTIVE": "Active",
+    "ON_LEAVE": "On leave",
+    "SUSPENDED": "Suspended",
+    "TERMINATED": "Left"
+  },
+  "stats": {
+    "tenure": "Tenure",
+    "annualLeave": "Leave balance",
+    "daysLeft": "{count} days left",
+    "dependents": "Dependents",
+    "classification": "Classification",
+    "ageValue": "{count} yrs"
+  },
+  "employment": {
+    "title": "Job & classification",
+    "classification": "Classification",
+    "category": "Cat.",
+    "echelon": "Step",
+    "department": "Department",
+    "manager": "Reporting manager",
+    "hireDate": "Hire date",
+    "tenure": "Tenure",
+    "tenureValue": "{years}y {months}m",
+    "cnps": "Social security no.",
+    "currentContract": "Current contract",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "indefinite": "Open-ended",
+    "baseSalary": "Base salary",
+    "benefits": "Benefits in kind",
+    "trialPeriod": "Trial period",
+    "trialMonths": "{count} months",
+    "noContract": "No contract on record",
+    "history": "Contract history",
+    "contractStatus": {
+      "ACTIVE": "Active",
+      "TRIAL": "Trial",
+      "RENEWED": "Renewed",
+      "EXPIRED": "Expired",
+      "TERMINATED": "Terminated"
+    }
+  },
+  "skills": {
+    "title": "Skills & levels",
+    "count": "{count} skill(s)",
+    "uncategorized": "Other",
+    "noData": "No skills assessed yet"
+  },
+  "overview": {
+    "title": "Personal information",
+    "fullName": "Full name",
+    "birthDate": "Date of birth",
+    "birthPlace": "Place of birth",
+    "nationality": "Nationality",
+    "gender": "Gender",
+    "maritalStatus": "Marital status",
+    "idDocument": "ID document",
+    "idIssuedDate": "Issue date",
+    "cnps": "CNPS No.",
+    "niu": "NIU (tax)",
+    "drivingLicense": "Driving license",
+    "languages": "Languages spoken",
+    "edit": "Edit",
+    "noData": "Not specified"
+  },
+  "maritalStatus": {
+    "SINGLE": "Single",
+    "MARRIED": "Married",
+    "DIVORCED": "Divorced",
+    "WIDOWED": "Widowed"
+  },
+  "contact": {
+    "title": "Contact & address",
+    "professionalEmail": "Professional email",
+    "personalEmail": "Personal email",
+    "mobilePhone": "Mobile phone",
+    "homePhone": "Home phone",
+    "whatsapp": "WhatsApp",
+    "postalAddress": "Postal address",
+    "homeAddress": "Home address",
+    "city": "City",
+    "region": "Region",
+    "postalCode": "Postal code",
+    "verified": "Verified",
+    "noData": "Not specified"
+  },
+  "banking": {
+    "title": "Bank & payment",
+    "mainAccount": "Main bank account",
+    "bankName": "Bank",
+    "accountNumber": "Account number",
+    "paymentMode": "Payment mode",
+    "mobileMoney": "Mobile Money",
+    "operator": "Operator",
+    "mobileNumber": "Mobile Money number",
+    "paymentPreference": "Salary payment preference",
+    "noData": "Not specified",
+    "active": "Active · verified"
+  },
+  "family": {
+    "title": "Family & dependents",
+    "dependents": "Dependents",
+    "addDependent": "Add",
+    "relation": "Relation",
+    "birthDate": "Date of birth",
+    "noData": "No declared dependents",
+    "irppNote": "{count} declared dependent(s) · impact on IRPP calculation"
+  },
+  "emergency": {
+    "title": "Emergency contacts",
+    "addContact": "Add a contact",
+    "priority": "Priority {n}",
+    "phone": "Phone",
+    "email": "Email",
+    "relation": "Relation",
+    "noData": "No emergency contact defined",
+    "confirmDelete": "Delete this emergency contact?"
+  },
+  "completeness": {
+    "title": "Profile completeness",
+    "complete": "complete",
+    "toFill": "To complete:",
+    "items": {
+      "birthDate": "Date of birth",
+      "birthPlace": "Place of birth",
+      "idDocument": "ID document",
+      "bankAccount": "Bank details",
+      "dependents": "Dependents",
+      "emergencyContact": "Emergency contact",
+      "address": "Home address",
+      "languages": "Languages spoken"
+    }
+  },
+  "history": {
+    "title": "Recent history"
+  },
+  "form": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "saving": "Saving…",
+    "saved": "Profile updated"
+  },
+  "security": {
+    "title": "Password",
+    "subtitle": "Change your account password. Pick a strong one you don't use elsewhere."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "wordmark": "KSM HRM",
+    "modules": "Modules",
+    "workspaces": "Workspaces",
+    "why": "Why us",
+    "faq": "FAQ",
+    "login": "Sign in"
+  },
+  "hero": {
+    "eyebrow": "HR platform · CEMAC",
+    "title": "All of HR life, in <hl>one place</hl>.",
+    "sub": "Employee files, leave, time, recruitment, training, expenses, occupational health — twelve modules, one bilingual home, role spaces for everyone.",
+    "signin": "Sign in",
+    "browse": "Browse the modules"
+  },
+  "sommaire": {
+    "kick": "Contents",
+    "title": "Twelve modules, read like an index.",
+    "m1t": "Employee files", "m1d": "Complete records, documents, contracts and skills — one source of truth per person.",
+    "m2t": "Leave & absence", "m2d": "Requests, approvals and balances, with local holiday calendars built in.",
+    "m3t": "Time & attendance", "m3d": "Timesheets, periods and overtime — feeding straight into payroll.",
+    "m4t": "Recruitment", "m4d": "Job offers, candidates, interviews and onboarding tasks in one pipeline.",
+    "m5t": "Training", "m5d": "Catalog, budgets and enrollments to grow skills across the org.",
+    "m6t": "Expenses", "m6d": "Claims, approval queues and reimbursements, traceable end to end.",
+    "m7t": "Occupational health", "m7d": "Visits, fitness advice and certificates, managed by the company doctor.",
+    "m8t": "Reviews & goals", "m8d": "Evaluations, objectives and 1:1s to keep growth on track."
+  },
+  "roles": {
+    "kick": "Role workspaces",
+    "title": "Everyone lands where they belong.",
+    "r1n": "A · Employee", "r1t": "Employee", "r1d": "Self-service: payslips, leave requests, expenses and personal file.",
+    "r1a": "Payslips", "r1b": "Leave", "r1c": "Expenses",
+    "r2n": "B · HR", "r2t": "HR Admin", "r2d": "Files, approvals, recruitment and reporting across the whole company.",
+    "r2a": "Approvals", "r2b": "Recruitment", "r2c": "Reports",
+    "r3n": "C · Admin", "r3t": "Super Admin", "r3d": "Tenants, roles, permissions and audit across every organization.",
+    "r3a": "Roles", "r3b": "Audit", "r3c": "Tenants"
+  },
+  "why": {
+    "kick": "Why KSM",
+    "title": "Local by design, not by translation.",
+    "w1t": "CEMAC context", "w1d": "Labour rules, holidays and payroll ties made for Cameroon and the region.",
+    "w2t": "Bilingual, natively", "w2d": "French and English side by side — every screen, every document, per user.",
+    "w3t": "Role clarity", "w3d": "Multi-tenant permissions that stay legible as the company grows."
+  },
+  "faq": {
+    "kick": "FAQ", "title": "Questions, answered.",
+    "q1": "Does it connect to payroll?",
+    "a1": "Yes — time, leave and contracts feed KSM Paie directly, so gross pay is always in sync.",
+    "q2": "Can each role have its own home?",
+    "a2": "Employees, HR and admins each get a tailored workspace, gated by multi-tenant permissions.",
+    "q3": "Is it bilingual?",
+    "a3": "Every screen and document is available in French and English, chosen per user."
+  },
+  "finale": {
+    "kick": "Get started",
+    "title": "Bring all of HR into <hl>one place</hl>.",
+    "signin": "Sign in", "browse": "Browse modules"
+  },
+  "footer": {
+    "tag": "The HR platform for CEMAC-zone PME. Twelve modules, one bilingual home.",
+    "product": "Product", "account": "Account",
+    "linkModules": "Modules", "linkWorkspaces": "Workspaces", "linkWhy": "Why us",
+    "signin": "Sign in", "forgot": "Forgot password",
+    "copyright": "© {year} KSM HRM — YowYob. FR / EN."
+  }
+}

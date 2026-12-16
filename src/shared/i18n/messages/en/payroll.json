@@ -1,0 +1,1014 @@
+{
+  "title": "Payroll",
+  "subtitle": "Calculation, validation and payment of payslips",
+  "uc": "Compensation",
+  "actions": {
+    "newRun": "New cycle",
+    "exportDsn": "Export DSN",
+    "back": "Back",
+    "details": "View details",
+    "continueReview": "Continue review",
+    "startPayment": "Proceed to payment",
+    "downloadRun": "Download cycle",
+    "validate": "Validate payroll",
+    "validating": "Validating…",
+    "reject": "Reject cycle",
+    "recalculate": "Recalculate",
+    "approve": "Approve payroll",
+    "approving": "Approving…",
+    "initiatePayment": "Initiate payment",
+    "initiatingPayment": "Initiating…",
+    "trackPayment": "Track payment",
+    "markPaid": "Mark as paid",
+    "markingPaid": "Marking…",
+    "close": "Close cycle",
+    "closing": "Closing…",
+    "calculate": "Run calculation",
+    "calculating": "Calculating…",
+    "previewPayslip": "Preview payslips",
+    "downloadPayslip": "Download PDF",
+    "printPayslip": "Print",
+    "emailPayslip": "Send by email",
+    "viewPayslip": "View payslip"
+  },
+  "status": {
+    "DRAFT": "Draft",
+    "VARIABLES_LOCKED": "Variables locked",
+    "CALCULATED": "Calculated",
+    "REVIEW": "Under review",
+    "REJECTED": "Rejected",
+    "VALIDATED": "Validated",
+    "APPROVED": "Approved",
+    "PAYMENT_INITIATED": "Payment initiated",
+    "PAID": "Paid",
+    "CLOSED": "Closed",
+    "active": "Active cycle"
+  },
+  "reject": {
+    "title": "Reject payroll cycle",
+    "subtitle": "The cycle will be sent back to the payroll manager for recalculation.",
+    "reasonLabel": "Justification",
+    "reasonPlaceholder": "Explain what must be fixed before validation…",
+    "confirm": "Reject and return",
+    "cancel": "Cancel",
+    "success": "Cycle rejected and sent back to the payroll manager",
+    "bannerTitle": "Cycle rejected by the HR administrator",
+    "rejectedAt": "Rejected on {date}",
+    "recalcHint": "Fix the flagged items then recalculate payroll to resubmit."
+  },
+  "email": {
+    "emailAll": "Email all",
+    "sending": "Sending…",
+    "singleTooltip": "Email this payslip to the employee",
+    "disabledTooltip": "Email sending is unlocked once the HR admin validates the cycle",
+    "singleSuccess": "Payslip sent to {email}",
+    "bulkSuccess": "{count} payslips sent by email",
+    "bulkPartial": "{sent} payslips sent, {failed} failure(s)",
+    "failed": "Failed to send the payslip by email"
+  },
+  "localEmployees": {
+    "uc": "Standalone payroll",
+    "title": "Payroll employees",
+    "subtitle": "Employee referential used by the payroll engine (CSV import or direct entry)",
+    "actions": {
+      "import": "Import CSV",
+      "template": "Download template",
+      "add": "Add",
+      "deactivate": "Deactivate"
+    },
+    "hrmManaged": {
+      "title": "Employees managed by the HR module",
+      "body": "Your organization subscribes to the HR module: employee data is already available in the system and feeds payroll directly. CSV import is only needed for standalone-payroll organizations."
+    },
+    "legend": {
+      "column": "Column",
+      "description": "Description",
+      "example": "Example",
+      "required": "Required",
+      "optional": "Optional",
+      "acceptedValues": "Accepted values"
+    },
+    "columns": {
+      "matricule": "Unique employee identifier (the update key on re-import).",
+      "nom": "Employee full name, as shown on the payslip.",
+      "email": "Email address used to send the payslip (leave empty if none).",
+      "numCnps": "Employee social-security (CNPS) number.",
+      "categorie": "Professional category (collective-agreement grid). Default: 1.",
+      "echelon": "Step within the category.",
+      "departement": "Department / cost-centre code.",
+      "dateEmbauche": "Hire date in YYYY-MM-DD format. Drives seniority and proration.",
+      "situationMatrimoniale": "Marital status, an input to the family-quotient (income tax).",
+      "enfants": "Number of dependent children (family quotient).",
+      "salaireBase": "Monthly gross base salary, in XAF.",
+      "avantagesNature": "Valued benefits in kind, in XAF. Default: 0.",
+      "poste": "Job title / position.",
+      "modePaiement": "Channel used to disburse net pay.",
+      "compte": "Bank account or mobile-money number, per payment channel."
+    },
+    "source": {
+      "HRM": "Source: HR module",
+      "HRMHint": "Employees come from the HR module. Import a CSV to switch to standalone payroll mode.",
+      "LOCAL": "Source: local payroll data",
+      "LOCALHint": "The payroll engine uses the employees imported below, without depending on the HR module."
+    },
+    "stats": {
+      "total": "Total",
+      "active": "Active"
+    },
+    "table": {
+      "title": "Employees",
+      "employee": "Employee",
+      "email": "Email",
+      "department": "Department",
+      "baseSalary": "Base salary",
+      "channel": "Payment",
+      "status": "Status",
+      "active": "Active",
+      "inactive": "Inactive",
+      "emptyTitle": "No payroll employees",
+      "emptyHint": "Import a CSV file to feed the payroll engine, or add an employee manually."
+    },
+    "import": {
+      "title": "Import employees (CSV)",
+      "subtitle": "Header + one row per employee. Comma or semicolon separated.",
+      "step1Title": "1. Download the template, then fill it with your employees",
+      "step1Hint": "Keep the header row; replace the example rows with your data.",
+      "dropHint": "Click to choose a CSV file",
+      "formatHint": "Required columns: matricule, name, hireDate, baseSalary",
+      "linesDetected": "{count} line(s) detected",
+      "confirm": "Import",
+      "close": "Close",
+      "reportTitle": "Import report",
+      "created": "Created",
+      "updated": "Updated",
+      "failed": "Errors"
+    },
+    "add": {
+      "title": "Add an employee",
+      "subtitle": "Manually create a payroll employee.",
+      "matricule": "Employee #",
+      "displayName": "Full name",
+      "email": "Email",
+      "hireDate": "Hire date",
+      "baseSalary": "Base salary",
+      "department": "Department",
+      "confirm": "Create",
+      "cancel": "Cancel"
+    },
+    "toasts": {
+      "created": "Employee created",
+      "deactivated": "Employee deactivated",
+      "imported": "{created} created, {updated} updated",
+      "importedPartial": "Import finished with {errors} error(s)",
+      "importFailed": "CSV import failed",
+      "templateFailed": "Could not download the template"
+    }
+  },
+  "stepper": {
+    "variables": "1 · Variables",
+    "calculation": "2 · Calculation",
+    "review": "3 · HR Admin review",
+    "validation": "4 · Accountant approval",
+    "payment": "5 · Payment"
+  },
+  "dash": {
+    "uc": "Payroll control",
+    "title": "Payroll control center",
+    "subtitle": "Overview of the current cycle, employer cost and pending actions",
+    "viewRuns": "Payroll runs",
+    "newRun": "New run",
+    "noRun": "No payroll run",
+    "noRunSub": "Start the first run to begin computing the organization's payroll.",
+    "currentCycle": "Current cycle",
+    "action": {
+      "validate": "Validate payroll",
+      "approve": "Approve payroll",
+      "pay": "Initiate payment",
+      "markPaid": "Mark as paid",
+      "close": "Close cycle",
+      "open": "Open cycle"
+    },
+    "step": {
+      "variables": "Variables",
+      "calculation": "Calculation",
+      "review": "HR Admin review",
+      "validation": "Accountant approval",
+      "payment": "Payment"
+    },
+    "kpi": {
+      "headcount": "Employees paid",
+      "headcountSub": "paid / active",
+      "net": "Net to pay",
+      "netSub": "paid to employees",
+      "employerCost": "Total employer cost",
+      "employerCostSub": "gross + employer charges",
+      "grossMass": "Gross payroll",
+      "grossMassSub": "current cycle",
+      "employerCharges": "Employer charges",
+      "employerChargesSub": "employer contributions",
+      "deductions": "Employee deductions",
+      "deductionsSub": "employee withholdings",
+      "incomeTax": "Income tax",
+      "incomeTaxSub": "withheld income tax",
+      "ytd": "YTD gross",
+      "ytdSub": "{count} runs this year"
+    },
+    "evolution": {
+      "title": "Payroll cost trend",
+      "subtitle": "Net, employee withholdings and employer charges by period",
+      "empty": "No calculated run yet",
+      "net": "Net to pay",
+      "withheld": "Employee withholdings",
+      "employer": "Employer charges"
+    },
+    "structure": {
+      "title": "Cost structure",
+      "subtitle": "Current cycle",
+      "empty": "No data",
+      "total": "Total cost",
+      "net": "Net to pay",
+      "deductions": "Employee deductions",
+      "incomeTax": "Income tax",
+      "employerCharges": "Employer charges"
+    },
+    "actions": {
+      "title": "Actions to handle",
+      "subtitle": "{count} pending item(s) across payroll",
+      "toValidate": "to validate",
+      "toValidateHint": "calculated runs awaiting validation",
+      "toApprove": "to approve",
+      "toApproveHint": "validated runs awaiting approval",
+      "toPay": "to pay",
+      "toPayHint": "approved runs ready for payment",
+      "retro": "adjustments",
+      "retroHint": "back-pay awaiting application",
+      "settlements": "final settlements",
+      "settlementsHint": "calculated settlements to pay",
+      "garnish": "active garnishments",
+      "garnishHint": "wage garnishments in progress"
+    },
+    "recent": {
+      "title": "Recent runs",
+      "all": "View all",
+      "empty": "No payroll run",
+      "period": "Period",
+      "status": "Status",
+      "headcount": "Headcount",
+      "gross": "Gross",
+      "net": "Net",
+      "cost": "Employer cost"
+    },
+    "config": {
+      "title": "Configuration & totals",
+      "subtitle": "Setup health and year-to-date totals",
+      "payElements": "Active pay elements",
+      "taxScales": "Progressive scales",
+      "lookup": "Lookup tables",
+      "ytdTitle": "Year to date",
+      "ytdGross": "Cumulative gross",
+      "ytdEmployer": "Cumulative charges"
+    }
+  },
+  "hero": {
+    "employeesPaid": "Employees paid",
+    "employeesPaidSub": "of {total}",
+    "grossMass": "Gross mass",
+    "grossMassSub": "XAF · current cycle",
+    "deductions": "Empl. deductions",
+    "deductionsSub": "Employee CNPS, IRPP, CAC, CFC",
+    "net": "Net payable",
+    "netSub": "XAF · estimated",
+    "openedOn": "Cycle opened · payment deadline upcoming",
+    "calculatedOn": "Calculated on {date} · awaiting validation",
+    "noRun": "No active cycle",
+    "noRunSub": "Start a new cycle to run this month's payroll."
+  },
+  "chart": {
+    "evolution": "Salary mass evolution",
+    "composition": "Composition · {periode}",
+    "grossLabel": "XAF gross",
+    "salaireBase": "Base salary",
+    "primes": "Bonuses & allowances",
+    "heuresSupp": "Overtime",
+    "avantages": "Fringe benefits",
+    "empty": "No data yet",
+    "yearChip": "{year} ({count})"
+  },
+  "table": {
+    "title": "Payroll cycles",
+    "period": "Period",
+    "status": "Status",
+    "employees": "Employees",
+    "gross": "Gross mass (XAF)",
+    "net": "Net payable (XAF)",
+    "date": "Date",
+    "empty": "No payroll cycles for this organization."
+  },
+  "detail": {
+    "title": "Payroll cycle {periode}",
+    "subtitle": "Status {status} · {count} employees",
+    "totals": "Totals",
+    "entriesTitle": "Payslips",
+    "entriesEmpty": "No payslip in this cycle.",
+    "employee": "Employee",
+    "salaireBase": "Base salary",
+    "brut": "Gross",
+    "retenues": "Deductions",
+    "totalDeductions": "Total deductions",
+    "net": "Net",
+    "channel": "Channel",
+    "paymentStatus": "Payment",
+    "cnpsEmploye": "Employee CNPS",
+    "cnpsEmployeur": "Employer CNPS",
+    "irpp": "IRPP"
+  },
+  "form": {
+    "title": "New payroll cycle",
+    "subtitle": "Choose the period and run the automatic calculation.",
+    "periode": "Period",
+    "periodeHint": "Format YYYY-MM (e.g. 2026-06)",
+    "agency": "Agency (optional)",
+    "agencyHint": "Leave empty to calculate across the whole organization.",
+    "submit": "Start cycle",
+    "successTitle": "Cycle calculated",
+    "errorTitle": "Error",
+    "step1": "Period & agency",
+    "step2": "Employees to include",
+    "next": "Next",
+    "back": "Back",
+    "launch": "Launch cycle",
+    "periodeLocked": "Cycle period (automatic)",
+    "agencySelect": "Agency",
+    "agencyPlaceholder": "Choose an agency…",
+    "noAgencies": "No agency — the cycle will cover the whole organisation.",
+    "employeesTitle": "Agency employees",
+    "employeesHint": "All are included by default. Uncheck those to leave out of the cycle.",
+    "selectedCount": "{count} / {total} included",
+    "noEmployees": "No active employee in this agency.",
+    "selectAll": "Select all",
+    "deselectAll": "Clear all",
+    "loadingEmployees": "Loading employees…",
+    "mustSelectOne": "Select at least one employee."
+  },
+  "payslip": {
+    "title": "Payslip preview",
+    "subtitle": "Payslip {periode}",
+    "headerTitle": "PAYSLIP",
+    "period": "Period",
+    "ref": "Ref. {ref}",
+    "employer": "Employer",
+    "raisonSociale": "Legal name",
+    "formeJuridique": "Legal form",
+    "address": "Address",
+    "phone": "Phone",
+    "rccm": "Reg. number",
+    "niu": "Tax number",
+    "cnpsEmployer": "Employer CNPS no.",
+    "employee": "Employee",
+    "name": "Name",
+    "matricule": "Employee ID",
+    "position": "Position",
+    "cnps": "CNPS no.",
+    "categorieEchelon": "Category / Grade",
+    "hireDate": "Hire date",
+    "payment": "Payment method",
+    "channel": "Channel",
+    "accountRef": "Reference",
+    "scheduled": "Scheduled after cycle validation",
+    "payDetail": "Pay elements detail",
+    "tableLibelle": "Item",
+    "tableBase": "Base",
+    "tableTaux": "Rate",
+    "tableMontant": "Amount",
+    "tableGain": "Gain (XAF)",
+    "tableRetenue": "Deduction (XAF)",
+    "rubricBrut": "GROSS COMPENSATION",
+    "rubricRetenues": "EMPLOYEE DEDUCTIONS",
+    "rubricEmployer": "EMPLOYER CONTRIBUTIONS",
+    "subtotalGross": "GROSS SALARY",
+    "subtotalBrut": "Taxable gross",
+    "subtotalRetenues": "Total employee deductions",
+    "dontIrpp": "of which IRPP",
+    "totalEmployerCharges": "TOTAL EMPLOYER CONTRIBUTIONS",
+    "netLabel": "NET PAYABLE",
+    "cumulAnnuels": "Annual cumulative totals",
+    "cumulBrut": "Cumulated gross",
+    "cumulNet": "Cumulated net",
+    "footerCumulBrut": "{year} cumulated gross",
+    "footerCumulIrpp": "{year} cumulated IRPP",
+    "conges": "Leave",
+    "soldeConges": "Leave balance (days)",
+    "certification": "This payslip is established for a net amount of {amount}.",
+    "signedElectronically": "Electronically signed document",
+    "verificationCode": "Verification code",
+    "contentHash": "SHA-256 hash",
+    "signedAt": "Signed on",
+    "noEmployee": "Unknown employee",
+    "inlineTitle": "Payslip preview · active cycle",
+    "firstEntry": "First payslip of the cycle"
+  },
+  "cycle": {
+    "alreadyRun": "Payroll already run this month",
+    "tooEarly": "Window opens in {days} day(s)",
+    "tooEarlyHint": "Outside the recommended end-of-month window — off-cycle / test run possible",
+    "openWindow": "Window open · {days} day(s) left — auto-runs at 23:59 if not triggered",
+    "downloadRequiresValidation": "Available after cycle validation"
+  },
+  "pdf": {
+    "reportTitle": "PAYROLL CYCLE REPORT",
+    "totalRetenues": "Total employee deductions",
+    "validatedBy": "Validated by",
+    "validatedAt": "Validated on",
+    "calculatedAt": "Calculated on",
+    "statusLabel": "Cycle status"
+  },
+  "payment": {
+    "PENDING": "Pending",
+    "PROCESSING": "Processing",
+    "COMPLETED": "Paid",
+    "FAILED": "Failed"
+  },
+  "channel": {
+    "BANK_TRANSFER": "Bank transfer",
+    "MTN_MOBILE_MONEY": "MTN Mobile Money",
+    "ORANGE_MONEY": "Orange Money",
+    "CASH": "Cash"
+  },
+  "variables": {
+    "uc": "Payroll preparation",
+    "title": "Monthly variables",
+    "subtitle": "Capture the month's variable inputs before running payroll",
+    "period": "Period",
+    "searchPlaceholder": "Search an employee…",
+    "capture": "Capture",
+    "edit": "Edit",
+    "saved": "Variables saved",
+    "saveError": "Could not save the variables",
+    "stats": {
+      "employees": "Employees in scope",
+      "employeesSub": "{count} with captured variables",
+      "captured": "Captured",
+      "capturedSub": "employees covered for the period",
+      "overtime": "Overtime hours",
+      "overtimeSub": "day + night + sunday/holiday total",
+      "bonuses": "Bonuses this month",
+      "bonusesSub": "XAF · total captured"
+    },
+    "table": {
+      "title": "Capture per employee",
+      "subtitle": "Period · {period}",
+      "employee": "Employee",
+      "empty": "No active employee for this organization."
+    },
+    "cols": {
+      "overtimeDay": "OT day",
+      "overtimeNight": "OT night",
+      "overtimeSunday": "OT sun./hol.",
+      "bonuses": "Bonuses (XAF)",
+      "absences": "Absences (d)",
+      "advances": "Advances (XAF)",
+      "workedDays": "Worked days",
+      "state": "State"
+    },
+    "state": {
+      "captured": "Captured",
+      "empty": "Not captured",
+      "locked": "Locked",
+      "lockedHint": "Variables locked: the payroll run has started for this period."
+    },
+    "hints": {
+      "hours": "In hours",
+      "days": "In days",
+      "money": "In XAF",
+      "workedDays": "Leave empty to use the month's default working days.",
+      "workedDaysPlaceholder": "Default"
+    },
+    "dialog": {
+      "captureTitle": "Capture variables",
+      "editTitle": "Edit variables",
+      "save": "Save",
+      "saving": "Saving…",
+      "cancel": "Cancel"
+    }
+  },
+  "category": {
+    "EARNING": "Earning",
+    "DEDUCTION": "Employee deduction",
+    "EMPLOYER_CHARGE": "Employer charge",
+    "INFORMATIONAL": "Informational"
+  },
+  "method": {
+    "RATE": "Rate",
+    "BRACKET": "Bracket",
+    "FLAT": "Flat",
+    "LOOKUP_TABLE": "Lookup",
+    "FORMULA": "Formula"
+  },
+  "elements": {
+    "uc": "Payroll configuration",
+    "title": "Pay elements",
+    "subtitle": "Configurable catalogue of calculation rules (earnings, deductions, charges)",
+    "country": "Legislation (country)",
+    "new": "New pay element",
+    "activeRubrics": "active elements",
+    "filterAll": "All",
+    "showInactive": "Show inactive",
+    "searchPlaceholder": "Code or label…",
+    "taxable": "Taxable",
+    "contributable": "Contributable",
+    "active": "Active",
+    "inactive": "Inactive",
+    "created": "Pay element created",
+    "createError": "Could not create the pay element",
+    "deactivated": "Pay element deactivated",
+    "deactivateError": "Could not deactivate the pay element",
+    "deactivate": "Deactivate",
+    "activated": "Pay element reactivated",
+    "activateError": "Could not reactivate the pay element",
+    "activate": "Activate",
+    "deactivating": "Deactivating…",
+    "deactivateTitle": "Deactivate pay element",
+    "deactivateConfirm": "This element will no longer apply to future payroll runs. Already calculated payslips are unaffected. To change an element, deactivate it and create a new version.",
+    "emptyCountry": "No pay element configured for this legislation.",
+    "emptyFilter": "No pay element matches the filters.",
+    "cols": {
+      "code": "Code / Label",
+      "category": "Category",
+      "method": "Method",
+      "base": "Base",
+      "params": "Parameters",
+      "flags": "Tax",
+      "effect": "Effective",
+      "state": "State"
+    },
+    "fields": {
+      "label": "Label",
+      "labelPlaceholder": "Transport allowance",
+      "rate": "Rate (%)",
+      "floor": "Floor",
+      "ceiling": "Ceiling",
+      "flatAmount": "Flat amount",
+      "bracketTableCode": "Bracket table code",
+      "lookupTableCode": "Lookup table code",
+      "exemptionThreshold": "Exemption threshold",
+      "displayOrder": "Display order",
+      "effectiveFrom": "Effective from",
+      "effectiveTo": "Effective to",
+      "taxable": "Taxable (counts in taxable net)",
+      "contributable": "Contributable (counts in CNPS base)"
+    },
+    "hints": {
+      "code": "Unique uppercase identifier",
+      "base": "Calculation slot: GROSS, BASE_SALARY, TAXABLE_NET… or an element code",
+      "rate": "E.g. 4.2 for 4.2 %",
+      "money": "In XAF",
+      "bracket": "E.g. IRPP_CM_2026",
+      "lookup": "E.g. RAV_CM",
+      "exemption": "Optional · exempt when gross is below",
+      "order": "Position on the payslip",
+      "effectiveFrom": "First day of application",
+      "effectiveTo": "Leave empty if open-ended"
+    },
+    "validation": {
+      "required": "Code, label and effective date are required."
+    },
+    "dialog": {
+      "title": "New pay element",
+      "subtitle": "Legislation · {country}",
+      "save": "Create element",
+      "saving": "Creating…",
+      "cancel": "Cancel"
+    }
+  },
+  "brackets": {
+    "uc": "Payroll configuration",
+    "title": "Tax scales",
+    "subtitle": "Progressive scales (IRPP) and stepped grids (RAV, TDL) used by the payroll engine",
+    "country": "Legislation (country)",
+    "progressiveTitle": "Progressive scales",
+    "progressiveSubtitle": "Marginal rates per bracket (IRPP)",
+    "lookupTitle": "Stepped grids",
+    "lookupSubtitle": "Flat amounts per step (RAV, TDL)",
+    "newScale": "New scale",
+    "newGrid": "New grid",
+    "bracketCount": "{count} brackets",
+    "stepCount": "{count} steps",
+    "active": "Active",
+    "inactive": "Inactive",
+    "emptyScales": "No progressive scale for this legislation.",
+    "emptyGrids": "No stepped grid for this legislation.",
+    "addRow": "Add a row",
+    "openTop": "∞ (no ceiling)",
+    "rangeFrom": "≥ {from}",
+    "created": "Table created",
+    "createError": "Could not create the table",
+    "deactivated": "Table deactivated",
+    "deactivateError": "Could not deactivate the table",
+    "deactivate": "Deactivate",
+    "activated": "Table reactivated",
+    "activateError": "Could not reactivate the table",
+    "activate": "Activate",
+    "deactivating": "Deactivating…",
+    "deactivateTitle": "Deactivate table",
+    "deactivateConfirm": "This table will no longer be used by future payroll runs. Already calculated payslips are unaffected. To change a table, deactivate it and create a new version.",
+    "cols": {
+      "order": "Order",
+      "range": "Bracket (XAF)",
+      "rate": "Rate",
+      "amount": "Amount (XAF)",
+      "lower": "Lower bound",
+      "upper": "Upper bound"
+    },
+    "fields": {
+      "code": "Code",
+      "label": "Label",
+      "rate": "Rate (%)",
+      "effectiveFrom": "Effective from",
+      "effectiveTo": "Effective to"
+    },
+    "hints": {
+      "code": "Unique uppercase identifier",
+      "effectiveTo": "Leave empty if open-ended",
+      "rate": "Marginal rate in % (e.g. 10 for 10%). Leave the upper bound empty for the open top bracket."
+    },
+    "validation": {
+      "header": "Code, label and effective date are required.",
+      "rows": "At least one complete row is required."
+    },
+    "dialog": {
+      "bracketTitle": "New progressive scale",
+      "lookupTitle": "New stepped grid",
+      "subtitle": "Legislation · {country}",
+      "bracketsTitle": "Brackets",
+      "stepsTitle": "Steps",
+      "save": "Create",
+      "saving": "Creating…",
+      "cancel": "Cancel"
+    }
+  },
+  "retro": {
+    "uc": "Adjustments",
+    "title": "Retroactive adjustments",
+    "subtitle": "Back pay: recompute a past period and pay the delta in a later month",
+    "new": "New adjustment",
+    "calculated": "Adjustment calculated",
+    "calcError": "Could not calculate the adjustment",
+    "applied": "Adjustment applied",
+    "cancelled": "Adjustment cancelled",
+    "transitionError": "Action failed",
+    "apply": "Apply",
+    "cancel": "Cancel",
+    "applyTitle": "Apply adjustment",
+    "cancelTitle": "Cancel adjustment",
+    "applyConfirm": "The delta will be included in the {period} payroll. This action is final.",
+    "cancelConfirm": "The adjustment will be cancelled and will not be paid.",
+    "stats": {
+      "pending": "Pending",
+      "pendingSub": "adjustments to process",
+      "applied": "Applied",
+      "appliedSub": "included in a run",
+      "pendingNet": "Net to adjust",
+      "pendingNetSub": "XAF · sum of pending deltas"
+    },
+    "table": {
+      "title": "Adjustments",
+      "subtitle": "Back pay computed from existing payroll runs",
+      "empty": "No adjustment for this organization."
+    },
+    "cols": {
+      "employee": "Employee",
+      "periods": "Origin → Target",
+      "reason": "Reason",
+      "deltaGross": "Δ Gross",
+      "deltaNet": "Δ Net",
+      "status": "Status"
+    },
+    "status": {
+      "PENDING": "Pending",
+      "APPLIED": "Applied",
+      "CANCELLED": "Cancelled"
+    },
+    "fields": {
+      "employee": "Employee",
+      "employeePlaceholder": "Select an employee",
+      "originPeriod": "Origin period",
+      "targetPeriod": "Payment period",
+      "newBaseSalary": "New base salary",
+      "reason": "Reason",
+      "reasonPlaceholder": "Promotion, correction, collective agreement…"
+    },
+    "hints": {
+      "originPeriod": "Corrected month (must have a payroll run)",
+      "targetPeriod": "Month in which the delta is paid",
+      "newBaseSalary": "Corrected base salary for the origin period (XAF)"
+    },
+    "validation": {
+      "required": "Employee, periods and new salary are required."
+    },
+    "dialog": {
+      "title": "New retroactive adjustment",
+      "subtitle": "Recomputes the origin period with the new salary and computes the delta.",
+      "calculate": "Calculate",
+      "calculating": "Calculating…",
+      "processing": "Processing…",
+      "cancel": "Cancel"
+    }
+  },
+  "documents": {
+    "uc": "Documents",
+    "title": "Payroll documents",
+    "subtitle": "Electronically sealed payslips, certificates and final settlements (verifiable signature)",
+    "selectEmployee": "Employee",
+    "searchEmployee": "Search…",
+    "employeePlaceholder": "Select an employee",
+    "noEmployeeTitle": "Select an employee",
+    "noEmployeeHint": "Pick an employee to view their sealed documents and generate new ones.",
+    "generatePayslip": "Generate payslip",
+    "generateCertificate": "Work certificate",
+    "generateSettlement": "Final settlement",
+    "genError": "Could not generate the document",
+    "stats": {
+      "total": "Total documents"
+    },
+    "type": {
+      "PAYSLIP": "Payslips",
+      "FINAL_SETTLEMENT": "Final settlements",
+      "WORK_CERTIFICATE": "Work certificates"
+    },
+    "table": {
+      "title": "Sealed documents",
+      "subtitle": "Each document is electronically signed; its signature can be verified at any time",
+      "empty": "No document for this employee."
+    },
+    "cols": {
+      "type": "Type",
+      "period": "Period",
+      "signedAt": "Signed at",
+      "code": "Verification code",
+      "seal": "Seal",
+      "actions": "Actions"
+    },
+    "download": "Download",
+    "verify": "Verify",
+    "verifying": "Verifying…",
+    "verifyValid": "Valid signature",
+    "verifyInvalid": "INVALID signature",
+    "verifyError": "Verification failed",
+    "sealValid": "Valid",
+    "sealInvalid": "Invalid",
+    "sealUnchecked": "Unchecked",
+    "payslipGenerated": "Payslip generated",
+    "certificateGenerated": "Certificate generated",
+    "settlementGenerated": "Final settlement generated",
+    "payslipDialogTitle": "Generate a payslip",
+    "payslipDialogSubtitle": "Select the payroll run for the relevant period.",
+    "period": "Payroll period",
+    "periodPlaceholder": "Select a period",
+    "selectRun": "Select a period.",
+    "noRuns": "No calculated payroll run available.",
+    "noEntry": "This employee has no payroll line for that run.",
+    "certificateDialogTitle": "Work certificate",
+    "certificateDialogSubtitle": "Certifies the employee's employment within the organization.",
+    "position": "Position",
+    "positionHint": "Optional — if blank, the stored position is used.",
+    "positionPlaceholder": "e.g. Accountant",
+    "positionFallback": "No position on file — the department function will be used.",
+    "settlementDialogTitle": "Final settlement",
+    "settlementDialogSubtitle": "Select a calculated final settlement for this employee.",
+    "settlement": "Final settlement",
+    "settlementPlaceholder": "Select a settlement",
+    "selectSettlement": "Select a settlement.",
+    "noSettlements": "No calculated final settlement for this employee.",
+    "generate": "Generate",
+    "generating": "Generating…",
+    "dialog": {
+      "cancel": "Cancel"
+    }
+  },
+  "declarations": {
+    "uc": "Declarations",
+    "title": "Social & tax declarations",
+    "subtitle": "Generate statutory declarations (CNPS, DIPE, IRPP/CAC) from a calculated payroll run",
+    "period": "Period (payroll run)",
+    "noRuns": "No run",
+    "noRunsHint": "No calculated payroll run. Calculate a period's payroll first to generate its declarations.",
+    "downloadCsv": "Download CSV",
+    "types": {
+      "CNPS": {
+        "short": "CNPS",
+        "name": "CNPS declaration",
+        "desc": "Social-security contributions (employee + employer) due to the CNPS for the period."
+      },
+      "DIPE": {
+        "short": "DIPE",
+        "name": "DIPE — Individual and Periodic Employee Declaration",
+        "desc": "Individual employee declaration to the CNPS (one line per employee)."
+      },
+      "IRPP_CAC": {
+        "short": "IRPP / CAC",
+        "name": "IRPP + CAC declaration",
+        "desc": "Income tax and additional council surcharge withheld at source, declared to the tax authority."
+      }
+    },
+    "stats": {
+      "employees": "Employees declared",
+      "base": "Total base",
+      "employee": "Employee share",
+      "employer": "Employer share"
+    },
+    "table": {
+      "title": "Per-employee detail",
+      "grandTotal": "Total to remit",
+      "totals": "Totals",
+      "empty": "No employee in this run."
+    },
+    "cols": {
+      "employee": "Employee",
+      "ssn": "Social security no.",
+      "base": "Base",
+      "employeeShare": "Employee share",
+      "employer": "Employer share"
+    }
+  },
+  "stc": {
+    "uc": "Final settlement",
+    "title": "Final settlements",
+    "subtitle": "Departure indemnities: notice, severance, unused leave, gratification, loan deduction",
+    "new": "New settlement",
+    "calculated": "Final settlement calculated",
+    "calcError": "Could not calculate the final settlement",
+    "paid": "Final settlement marked paid",
+    "payError": "Could not mark as paid",
+    "pay": "Mark paid",
+    "payTitle": "Mark settlement as paid",
+    "payConfirm": "The final settlement will be marked as paid. This action is final.",
+    "stats": {
+      "calculated": "Calculated",
+      "calculatedSub": "awaiting payment",
+      "paid": "Paid",
+      "paidSub": "settled",
+      "dueNet": "Net to pay",
+      "dueNetSub": "XAF · sum of calculated settlements"
+    },
+    "table": {
+      "title": "Final settlements",
+      "subtitle": "Click an employee to see the calculation detail",
+      "empty": "No final settlement for this organization."
+    },
+    "cols": {
+      "employee": "Employee",
+      "departure": "Departure date",
+      "reason": "Reason",
+      "gross": "Gross",
+      "net": "Net",
+      "status": "Status"
+    },
+    "status": {
+      "CALCULATED": "Calculated",
+      "PAID": "Paid"
+    },
+    "reasons": {
+      "RESIGNATION": "Resignation",
+      "DISMISSAL": "Dismissal",
+      "DISMISSAL_GROSS_MISCONDUCT": "Dismissal (gross misconduct)",
+      "END_OF_CONTRACT": "End of fixed-term contract",
+      "RETIREMENT": "Retirement",
+      "MUTUAL_AGREEMENT": "Mutual agreement",
+      "DEATH": "Death"
+    },
+    "breakdown": {
+      "components": "Components",
+      "context": "Context",
+      "proratedSalary": "Prorated salary",
+      "leaveCompensation": "Leave compensation",
+      "noticeIndemnity": "Notice indemnity",
+      "severanceIndemnity": "Severance indemnity",
+      "gratification": "Gratification (13th month)",
+      "gross": "Total gross",
+      "loanDeducted": "Loans deducted",
+      "net": "Net to pay",
+      "seniority": "Seniority",
+      "years": "{count} year(s)",
+      "period": "Period",
+      "docHint": "The sealed final-settlement document is generated from the Documents page."
+    },
+    "fields": {
+      "employee": "Employee",
+      "employeePlaceholder": "Select an employee",
+      "departureDate": "Departure date",
+      "reason": "Termination reason",
+      "unusedLeaveDays": "Unused leave days",
+      "noticeMonths": "Unserved notice months",
+      "accruedGratification": "Accrued gratification (prorated)"
+    },
+    "hints": {
+      "unusedLeaveDays": "Days to cash out",
+      "noticeMonths": "Paid by the employer (dismissal), else 0",
+      "accruedGratification": "13th month already earned this year, or 0"
+    },
+    "validation": {
+      "required": "Employee, departure date and reason are required."
+    },
+    "dialog": {
+      "title": "New final settlement",
+      "subtitle": "Salary, hire date and outstanding loans are resolved automatically.",
+      "calculate": "Calculate",
+      "calculating": "Calculating…",
+      "processing": "Processing…",
+      "cancel": "Cancel"
+    }
+  },
+  "garnish": {
+    "uc": "Wage garnishments",
+    "title": "Wage garnishments",
+    "subtitle": "Garnishment orders: alimony, tax levy, creditor attachments — withheld every month until cleared",
+    "new": "New garnishment",
+    "created": "Garnishment registered",
+    "createError": "Could not register the garnishment",
+    "cancelled": "Garnishment cancelled",
+    "cancelError": "Could not cancel the garnishment",
+    "suspended": "Garnishment suspended",
+    "suspendError": "Could not suspend the garnishment",
+    "suspend": "Suspend",
+    "resumed": "Garnishment resumed",
+    "resumeError": "Could not resume the garnishment",
+    "resume": "Resume",
+    "cancel": "Cancel",
+    "cancelTitle": "Cancel garnishment",
+    "cancelConfirm": "The garnishment order will be cancelled and no longer withheld on future payrolls. This action is final.",
+    "remainingLabel": "{amount} left",
+    "stats": {
+      "active": "Active garnishments",
+      "activeSub": "being recovered",
+      "remaining": "Remaining to recover",
+      "remainingSub": "XAF · active garnishments",
+      "monthly": "Monthly withholding",
+      "monthlySub": "XAF · total withheld / month"
+    },
+    "table": {
+      "title": "Garnishment orders",
+      "subtitle": "Sorted by legal priority (alimony > tax > creditor)",
+      "empty": "No garnishment for this organization."
+    },
+    "cols": {
+      "employee": "Employee",
+      "type": "Type",
+      "beneficiary": "Beneficiary",
+      "monthly": "Per month",
+      "progress": "Recovery",
+      "status": "Status"
+    },
+    "types": {
+      "ALIMONY": "Alimony / support",
+      "TAX_LEVY": "Tax levy",
+      "CREDITOR": "Creditor"
+    },
+    "status": {
+      "ACTIVE": "Active",
+      "SUSPENDED": "Suspended",
+      "COMPLETED": "Cleared",
+      "CANCELLED": "Cancelled"
+    },
+    "fields": {
+      "employee": "Employee",
+      "employeePlaceholder": "Select an employee",
+      "type": "Garnishment type",
+      "reference": "Reference",
+      "referencePlaceholder": "Court order / deed no.",
+      "beneficiary": "Beneficiary",
+      "beneficiaryPlaceholder": "Creditor / agency name",
+      "totalAmount": "Total amount due",
+      "monthlyAmount": "Monthly withholding"
+    },
+    "hints": {
+      "type": "Sets the legal withholding priority",
+      "reference": "Optional — external reference",
+      "totalAmount": "Total debt to recover (XAF)",
+      "monthlyAmount": "Amount withheld each month (XAF)"
+    },
+    "validation": {
+      "required": "Employee, beneficiary, total amount and monthly withholding are required.",
+      "positive": "Amounts must be greater than zero."
+    },
+    "dialog": {
+      "title": "New wage garnishment",
+      "subtitle": "The amount is withheld automatically on each payroll run until the debt is cleared.",
+      "save": "Save",
+      "saving": "Saving…",
+      "processing": "Processing…",
+      "cancel": "Cancel"
+    }
+  },
+  "account": {
+    "title": "My account",
+    "subtitle": "Manage the security of your access.",
+    "changeTitle": "Password",
+    "changeSubtitle": "Change your account password. Pick a strong password you don't use elsewhere.",
+    "managedTitle": "Password managed by your administrator",
+    "managedBody": "Your account belongs to an organisation. For security reasons, your password is reset by your organisation's administrator (super admin). Contact them to change it."
+  },
+  "crossApp": {
+    "hrmDescription": "Payroll management is available in the Payroll application.",
+    "openPayrollApp": "Open Payroll app"
+  }
+}

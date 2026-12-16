@@ -1,0 +1,19 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-15 : Réaliser une évaluation de performance
+
+|Manager / DRH : Système HRM|
+start
+:Choisir l'employé et la période;
+:Créer le bilan (Brouillon);
+:Définir les objectifs pondérés;
+:Noter l'atteinte des objectifs
+et rédiger le plan d'action;
+:Soumettre le bilan (Soumis);
+|Employé : Système HRM|
+:Prendre connaissance du bilan
+(Pris en compte);
+|Manager / DRH : Système HRM|
+:Clôturer le bilan (Finalisé);
+stop
+@enduml

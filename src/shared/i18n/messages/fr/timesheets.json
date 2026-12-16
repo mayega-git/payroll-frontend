@@ -1,0 +1,142 @@
+{
+  "status": {
+    "DRAFT": "Brouillon",
+    "SUBMITTED": "Soumis",
+    "VALIDATED": "Validé",
+    "REJECTED": "Rejeté"
+  },
+  "hours": {
+    "normales": "Heures normales",
+    "supplementaires": "Heures supplémentaires",
+    "nuit": "Heures de nuit",
+    "weekend": "Heures de week-end",
+    "absences": "Absences non justifiées",
+    "total": "Total heures"
+  },
+  "admin": {
+    "title": "Temps & Présences",
+    "consoleTitle": "Gestion du temps & présences",
+    "subtitle": "Consolidez les heures de l'organisation pour la paie.",
+    "period": "Période",
+    "empty": "Aucun pointage pour cette période.",
+    "emptyFiltered": "Aucun pointage dans cette catégorie.",
+    "searchPlaceholder": "Rechercher un employé, un matricule…",
+    "viewDetail": "Voir le détail",
+    "filters": {
+      "toValidate": "À valider",
+      "rejected": "Rejetés",
+      "all": "Tous"
+    },
+    "kpi": {
+      "toValidate": "À valider",
+      "toValidateSub": "pointages soumis",
+      "validated": "Validés",
+      "validatedSub": "pris en compte paie",
+      "totalHours": "Heures totales",
+      "totalHoursSub": "cumul de la période",
+      "rejected": "Rejetés",
+      "rejectedSub": "à corriger par l'employé",
+      "absences": "Absences",
+      "absencesSub": "non justifiées (déduites)"
+    },
+    "columns": {
+      "employee": "Employé",
+      "normales": "Normales",
+      "supp": "Supp.",
+      "nuit": "Nuit",
+      "weekend": "WE",
+      "absences": "Abs.",
+      "total": "Total",
+      "status": "Statut",
+      "actions": "Actions"
+    }
+  },
+  "my": {
+    "title": "Mon temps",
+    "subtitle": "Déclarez vos heures, suivez leur validation et leur impact sur votre paie.",
+    "new": "Nouvelle saisie",
+    "empty": "Aucune saisie pour cette période.",
+    "noEmployee": "Aucune fiche employé associée à votre compte. Contactez votre administrateur RH.",
+    "period": "Période",
+    "units": {
+      "hours": "h",
+      "days": "j"
+    },
+    "hero": {
+      "label": "Total déclaré",
+      "noEntry": "Aucune saisie pour {period}",
+      "noEntryHint": "Créez votre saisie de temps pour ce mois.",
+      "submit": "Soumettre à validation",
+      "submitSuccess": "Pointage soumis pour validation",
+      "draftHint": "Brouillon — pensez à le soumettre pour validation.",
+      "submittedHint": "En attente de validation par votre manager.",
+      "validatedHint": "Validé — pris en compte dans votre paie.",
+      "rejectedHint": "Rejeté par votre manager. Consultez le motif ci-dessous."
+    },
+    "kpis": {
+      "total": "Total heures",
+      "totalHint": "Toutes catégories confondues",
+      "overtime": "Heures supplémentaires",
+      "overtimeHint": "Majorées selon le Code du travail",
+      "premium": "Heures majorées",
+      "premiumHint": "Nuit + week-end / férié",
+      "absences": "Absences non justifiées",
+      "absencesHint": "Déduites du salaire"
+    },
+    "composition": {
+      "title": "Répartition des heures",
+      "empty": "Aucune heure déclarée pour cette période."
+    },
+    "trend": {
+      "title": "Tendance — 6 derniers mois",
+      "empty": "Pas encore d'historique."
+    },
+    "payImpact": {
+      "title": "Impact sur votre paie",
+      "subtitle": "Une fois votre pointage validé, ces éléments alimentent automatiquement le calcul de la paie.",
+      "overtimeDay": "Heures sup. (jour)",
+      "overtimeNight": "Heures de nuit",
+      "overtimeWeekend": "Heures week-end / férié",
+      "absences": "Absences non justifiées",
+      "pending": "En attente de validation — l'impact sur la paie n'est pas encore figé.",
+      "validated": "Validé — pris en compte dans la paie du mois.",
+      "none": "Aucun élément variable à reporter sur la paie ce mois."
+    },
+    "history": {
+      "title": "Historique",
+      "period": "Période",
+      "total": "Total",
+      "overtime": "Heures sup.",
+      "absences": "Absences",
+      "status": "Statut",
+      "empty": "Aucun pointage sur la période récente."
+    }
+  },
+  "new": {
+    "title": "Nouvelle saisie de temps",
+    "subtitle": "Renseignez vos heures pour le mois. Les jours fériés camerounais sont indiqués pour information.",
+    "fields": {
+      "periode": "Période (mois)"
+    },
+    "submit": "Enregistrer le brouillon",
+    "success": "Saisie enregistrée",
+    "holidaysHint": "Jours fériés ce mois : {count}"
+  },
+  "detail": {
+    "title": "Saisie de temps",
+    "actions": {
+      "submit": "Soumettre",
+      "validate": "Valider",
+      "reject": "Rejeter"
+    },
+    "submitSuccess": "Timesheet soumis",
+    "validateSuccess": "Timesheet validé",
+    "rejectSuccess": "Timesheet rejeté",
+    "breakdown": "Détail des heures",
+    "rejectionComment": "Motif du rejet",
+    "rejectionCommentPlaceholder": "Indiquez la raison du rejet…",
+    "rejectionCommentRequired": "Le motif du rejet est obligatoire.",
+    "rejectConfirmTitle": "Rejeter ce pointage ?",
+    "rejectConfirmDescription": "L'employé sera notifié du rejet et pourra consulter le motif."
+  }
+}

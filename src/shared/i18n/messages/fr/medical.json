@@ -1,0 +1,237 @@
+{
+  "title": "Suivi médical",
+  "subtitle": "Visites, certificats et alertes d'échéances.",
+  "aptitude": {
+    "APTE": "Apte",
+    "APTE_AVEC_RESTRICTIONS": "Apte avec restrictions",
+    "INAPTE_TEMPORAIRE": "Inapte temporaire",
+    "INAPTE_DEFINITIF": "Inapte définitif"
+  },
+  "alert": {
+    "OK": "À jour",
+    "DUE_SOON": "Échéance proche",
+    "OVERDUE": "Échue"
+  },
+  "kpi": {
+    "totalVisits": "Visites cette année",
+    "overdueChecks": "Visites échues",
+    "dueSoonChecks": "Échéances < 30 j",
+    "restrictionsCount": "Restrictions actives"
+  },
+  "filters": {
+    "all": "Toutes",
+    "due": "Échues",
+    "dueSoon": "À venir",
+    "restrictions": "Restrictions"
+  },
+  "visits": {
+    "title": "Visites médicales",
+    "empty": "Aucune visite enregistrée.",
+    "addVisit": "Nouvelle visite",
+    "columns": {
+      "reference": "Réf.",
+      "employee": "Employé",
+      "date": "Date visite",
+      "medecin": "Médecin",
+      "aptitude": "Aptitude",
+      "nextDue": "Prochaine échéance",
+      "status": "État"
+    },
+    "new": {
+      "title": "Nouvelle visite médicale",
+      "subtitle": "Saisissez le compte-rendu et joignez le certificat (PDF).",
+      "submit": "Enregistrer",
+      "success": "Visite enregistrée.",
+      "fields": {
+        "employee": "Employé",
+        "dateVisite": "Date de la visite",
+        "medecin": "Médecin (nom)",
+        "medecinPlaceholder": "Ex. Dr. Anne Mbarga",
+        "aptitude": "Résultat d'aptitude",
+        "restrictions": "Restrictions",
+        "restrictionsPlaceholder": "Ex. Pas de port de charges > 5 kg",
+        "prochaineEcheance": "Prochaine échéance",
+        "certificat": "Certificat (PDF)",
+        "visitType": "Type de visite",
+        "motif": "Motif",
+        "motifPlaceholder": "Motif de la visite (optionnel)"
+      },
+      "queuedOffline": "Visite enregistrée — sera synchronisée au retour de la connexion"
+    }
+  },
+  "certificates": {
+    "title": "Certificats médicaux",
+    "empty": "Aucun certificat enregistré.",
+    "addCertificate": "Nouveau certificat",
+    "columns": {
+      "reference": "Réf.",
+      "employee": "Employé",
+      "type": "Type",
+      "emission": "Émis le",
+      "expiration": "Expire le",
+      "statut": "Statut",
+      "file": "Fichier"
+    },
+    "viewFile": "Voir",
+    "noFile": "Aucun",
+    "new": {
+      "title": "Nouveau certificat",
+      "subtitle": "Type, dates et fichier numérique.",
+      "submit": "Enregistrer",
+      "success": "Certificat enregistré.",
+      "fields": {
+        "employee": "Employé",
+        "type": "Type de certificat",
+        "typePlaceholder": "Ex. Aptitude au travail, Vaccin Hépatite B",
+        "dateEmission": "Date d'émission",
+        "dateExpiration": "Date d'expiration",
+        "statut": "Statut",
+        "fichier": "Fichier (PDF)"
+      },
+      "statutValues": {
+        "VALIDE": "Valide",
+        "EXPIRE": "Expiré",
+        "REVOQUE": "Révoqué",
+        "SOUMIS": "Soumis"
+      }
+    }
+  },
+  "detail": {
+    "back": "Retour",
+    "reference": "Référence",
+    "employee": "Employé",
+    "date": "Date",
+    "medecin": "Médecin",
+    "aptitude": "Résultat",
+    "restrictions": "Restrictions",
+    "nextDue": "Prochaine échéance",
+    "file": "Certificat",
+    "viewFile": "Voir le PDF",
+    "visitType": "Type de visite",
+    "motif": "Motif"
+  },
+  "mine": {
+    "title": "Mon dossier médical",
+    "subtitle": "Votre aptitude, vos échéances et vos certificats — au même endroit.",
+    "noEmployee": "Aucune fiche employé associée à votre compte. Contactez votre administrateur RH.",
+    "disclaimer": "Vos données médicales sont confidentielles et accessibles uniquement à la médecine du travail / RH. Les certificats que vous chargez sont soumis pour validation.",
+    "visitsTitle": "Visites médicales",
+    "visitsEmpty": "Aucune visite médicale enregistrée.",
+    "certificatesTitle": "Certificats médicaux",
+    "certificatesEmpty": "Aucun certificat enregistré.",
+    "kpi": {
+      "aptitude": "Aptitude actuelle",
+      "nextVisit": "Prochaine visite",
+      "validCerts": "Certificats valides",
+      "alerts": "Alertes"
+    },
+    "hero": {
+      "currentAptitude": "Aptitude actuelle",
+      "nextDue": "Prochaine échéance",
+      "noVisit": "Aucune visite médicale enregistrée",
+      "noVisitHint": "Votre première visite d'aptitude apparaîtra ici une fois saisie par la médecine du travail."
+    },
+    "upload": {
+      "cta": "Charger un certificat",
+      "title": "Charger un certificat médical",
+      "subtitle": "Téléversez votre justificatif (arrêt maladie, aptitude, vaccination…). Il sera soumis à la médecine du travail / RH.",
+      "submit": "Soumettre",
+      "cancel": "Annuler",
+      "success": "Certificat soumis. Il sera examiné par la médecine du travail / RH.",
+      "types": {
+        "ARRET_MALADIE": "Arrêt maladie",
+        "APTITUDE": "Certificat d'aptitude",
+        "VACCINATION": "Vaccination",
+        "AUTRE": "Autre"
+      }
+    }
+  },
+  "visitType": {
+    "EMBAUCHE": "Visite d'embauche",
+    "PERIODIQUE": "Visite périodique",
+    "REPRISE": "Visite de reprise",
+    "PRE_REPRISE": "Visite de pré-reprise",
+    "SPONTANEE": "Visite spontanée"
+  },
+  "dashboard": {
+    "title": "Tableau de bord médical",
+    "subtitle": "Surveillance médicale, aptitudes et échéances de vos collaborateurs.",
+    "openMedical": "Suivi médical",
+    "kpi": {
+      "visitsThisYear": "Visites cette année",
+      "overdue": "Visites en retard",
+      "dueSoon": "Échéances à venir",
+      "unfit": "Restrictions / inaptitudes"
+    },
+    "surveillance": {
+      "title": "Surveillance à planifier",
+      "empty": "Aucune visite en retard ou à venir."
+    },
+    "watchlist": {
+      "title": "Aptitudes à surveiller",
+      "empty": "Aucune restriction ou inaptitude active."
+    }
+  },
+  "convocations": {
+    "title": "Convocations",
+    "subtitle": "Convoquez vos collaborateurs à leurs visites médicales.",
+    "empty": "Aucune convocation.",
+    "created": "Convocation créée.",
+    "form": {
+      "employee": "Employé",
+      "visitType": "Type de visite",
+      "date": "Date",
+      "submit": "Convoquer"
+    },
+    "status": {
+      "PENDING": "En attente",
+      "HONORED": "Honorée",
+      "CANCELLED": "Annulée"
+    },
+    "actions": {
+      "honor": "Honorer",
+      "cancel": "Annuler"
+    },
+    "queuedOffline": "Convocation enregistrée — sera synchronisée au retour de la connexion",
+    "honored": "Convocation honorée",
+    "cancelled": "Convocation annulée"
+  },
+  "avis": {
+    "title": "Avis d'aptitude",
+    "back": "Retour",
+    "service": "Service de médecine du travail",
+    "employee": "Employé",
+    "matricule": "Matricule",
+    "visitType": "Type de visite",
+    "visitDate": "Date de la visite",
+    "conclusion": "Conclusion d'aptitude",
+    "restrictions": "Restrictions / aménagements",
+    "nextVisit": "Prochaine visite",
+    "physician": "Le médecin du travail",
+    "signature": "Cachet et signature",
+    "footer": "Document confidentiel — établi conformément à la réglementation sur la médecine du travail. Le détail médical est couvert par le secret médical ; seule la conclusion d'aptitude est communiquée à l'employeur.",
+    "downloadPdf": "Télécharger la fiche d'aptitude (PDF)",
+    "previewNotice": "Aperçu à l'écran. Le document officiel est le PDF généré par le système, à l'en-tête de votre organisation."
+  },
+  "fitness": {
+    "title": "Aptitude médicale",
+    "subtitle": "Conclusions d'aptitude de vos collaborateurs — le détail médical reste couvert par le secret médical.",
+    "empty": "Aucune conclusion d'aptitude enregistrée."
+  },
+  "report": {
+    "title": "Rapport d'activité",
+    "subtitle": "Activité de médecine du travail sur la période.",
+    "kpi": {
+      "total": "Visites réalisées",
+      "fitRate": "Taux d'aptitude",
+      "honored": "Convocations honorées",
+      "pending": "{n} en attente",
+      "overdue": "Visites en retard"
+    },
+    "byType": "Visites par type",
+    "byAptitude": "Conclusions d'aptitude",
+    "footer": "Rapport annuel d'activité du médecin du travail — document destiné à l'employeur et aux instances compétentes.",
+    "downloadPdf": "Télécharger le rapport (PDF)",
+    "previewNotice": "Aperçu à l'écran. Le rapport officiel est le PDF généré par le système, à l'en-tête de votre organisation, à signer et à transmettre."
+  }
+}

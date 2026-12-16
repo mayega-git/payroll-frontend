@@ -1,0 +1,163 @@
+{
+  "title": "Performance reviews",
+  "subtitle": "Periodic campaigns, objectives and career plans.",
+  "status": {
+    "DRAFT": "Draft",
+    "SUBMITTED": "Submitted",
+    "ACKNOWLEDGED": "Acknowledged",
+    "FINALIZED": "Finalized"
+  },
+  "filters": {
+    "all": "All",
+    "draft": "Draft",
+    "submitted": "Pending",
+    "acknowledged": "Acknowledged",
+    "finalized": "Finalized"
+  },
+  "kpi": {
+    "cycle": "Active cycle",
+    "toClose": "To close",
+    "toComplete": "To complete",
+    "toCompleteSub": "Drafts + submitted",
+    "averageScore": "Average score",
+    "outOf5": "out of 5",
+    "progress": "Progress",
+    "totalSuffix": "total",
+    "finalized": "Finalized"
+  },
+  "queue": {
+    "title": "Reviews · {periode}",
+    "empty": "No review for this period.",
+    "emptyFiltered": "No review matches your search.",
+    "searchPlaceholder": "Search an employee…",
+    "periodLabel": "Period",
+    "viewDetail": "Open",
+    "columns": {
+      "reference": "Ref.",
+      "employee": "Employee",
+      "evaluator": "Evaluator",
+      "cycle": "Cycle",
+      "score": "Score",
+      "status": "Status"
+    }
+  },
+  "studio": {
+    "launch": "Launch evaluation",
+    "title": "Evaluation Studio",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "finish": "Submit evaluation",
+    "liveScore": "Live score",
+    "submitSuccess": "Review submitted.",
+    "steps": {
+      "step1": "Objectives",
+      "step2": "Synthesis",
+      "step3": "Appraisal"
+    },
+    "noObjectives": "No objective defined. You can enter the overall score directly on the next step. Add objectives from the detail view for a weighted evaluation.",
+    "noObjectivesShort": "No objective to plot.",
+    "objectiveComment": "Comment (optional)…",
+    "weightedScore": "Weighted score",
+    "weightTotal": "Total objective weight: {total}%",
+    "weightEqual": "Objectives weighted equally",
+    "globalScore": "Overall score",
+    "suggested": "Suggested: {value} / 5",
+    "reset": "Reset",
+    "overrideHint": "Computed from the weighted average of objectives — you can adjust it freely.",
+    "radarTitle": "Profile by objective",
+    "commentsLabel": "Overall appraisal",
+    "commentsPlaceholder": "Strengths, areas for improvement, highlights of the period…",
+    "planLabel": "Action & development plan",
+    "planPlaceholder": "Development goals, training, next steps…",
+    "summaryTitle": "Summary"
+  },
+  "mine": {
+    "title": "My reviews",
+    "subtitle": "Your performance reviews, objectives and action plans.",
+    "empty": "No review yet.",
+    "viewDetail": "View details",
+    "acknowledge": "Acknowledge my review",
+    "acknowledgeHint": "Confirm you have read your review.",
+    "ackSuccess": "Review acknowledged.",
+    "toAcknowledgeTitle": "To acknowledge",
+    "historyTitle": "History",
+    "trendTitle": "My score trend",
+    "objectivesAvg": "Average attainment",
+    "objectivesEvaluated": "{evaluated} / {total} objective(s) evaluated",
+    "hero": {
+      "latest": "Latest review"
+    },
+    "kpi": {
+      "count": "Reviews",
+      "latest": "Latest score",
+      "average": "Average score",
+      "pendingAck": "To acknowledge"
+    }
+  },
+  "new": {
+    "title": "New review",
+    "subtitle": "Start an employee review for the current period.",
+    "submit": "Create",
+    "success": "Review created.",
+    "fields": {
+      "employee": "Employee",
+      "evaluator": "Evaluator (name)",
+      "evaluatorPlaceholder": "e.g. Marc Foga",
+      "periode": "Period",
+      "periodePlaceholder": "e.g. 2026-Q1"
+    }
+  },
+  "detail": {
+    "back": "Back",
+    "periode": "Period",
+    "evaluator": "Evaluator",
+    "score": "Overall score",
+    "comments": "Comments",
+    "planAction": "Action plan",
+    "submitTitle": "Submit review",
+    "submitSubtitle": "Fill the overall score, your comments and the action plan.",
+    "noteLabel": "Overall score (out of 5)",
+    "commentsLabel": "Comments",
+    "planActionLabel": "Action plan",
+    "submitConfirm": "Submit",
+    "submitSuccess": "Review submitted.",
+    "acknowledgeSuccess": "Review acknowledged.",
+    "finalizeSuccess": "Review finalized.",
+    "actions": {
+      "submit": "Submit",
+      "acknowledge": "Acknowledge",
+      "finalize": "Finalize"
+    },
+    "workflow": {
+      "draft": "Draft",
+      "submitted": "Submitted",
+      "acknowledged": "Acknowledged",
+      "finalized": "Finalized"
+    },
+    "objectives": {
+      "title": "Objectives",
+      "empty": "No objective yet.",
+      "addTitle": "Add an objective",
+      "descriptionLabel": "Description",
+      "descriptionPlaceholder": "e.g. Raise test coverage to 80%",
+      "poidsLabel": "Weight (%)",
+      "addConfirm": "Add",
+      "addSuccess": "Objective added.",
+      "evaluateTitle": "Evaluate",
+      "noteLabel": "Achievement score",
+      "commentLabel": "Comment",
+      "evaluateConfirm": "Evaluate",
+      "evaluateSuccess": "Objective evaluated.",
+      "columns": {
+        "description": "Objective",
+        "poids": "Weight",
+        "note": "Score",
+        "actions": ""
+      },
+      "weightTotal": "Total weight",
+      "weightHint": "Objective weights must add up to exactly 100% before the evaluation can start.",
+      "poidsRemaining": "Left to allocate: {remaining}%"
+    }
+  }
+}

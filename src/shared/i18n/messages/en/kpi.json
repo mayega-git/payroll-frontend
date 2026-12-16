@@ -1,0 +1,42 @@
+{
+  "title": "HR Indicators",
+  "subtitle": "Tracking of HR key performance indicators",
+  "analytics": {
+    "title": "HR Analytics",
+    "subtitle": "Organization analytics dashboard"
+  },
+  "loading": "Loading indicators…",
+  "empty": {
+    "title": "No indicators captured",
+    "subtitle": "Record a first snapshot to track your HR KPIs."
+  },
+  "metric": {
+    "headcount": "Active / total headcount",
+    "turnover": "Turnover rate",
+    "absenteeism": "Absenteeism rate",
+    "payrollMass": "Payroll mass"
+  },
+  "table": {
+    "period": "Period",
+    "headcount": "Headcount",
+    "turnover": "Turnover",
+    "absenteeism": "Absenteeism",
+    "payrollMass": "Payroll mass",
+    "skills": "Skills coverage",
+    "capturedAt": "Captured on"
+  },
+  "field": {
+    "period": "Period (YYYY-MM)",
+    "headcountTotal": "Total headcount",
+    "headcountActive": "Active headcount",
+    "turnover": "Turnover (0-1)",
+    "absenteeism": "Absenteeism (0-1)",
+    "payrollMass": "Payroll mass (XAF)",
+    "skills": "Skills coverage (0-1)"
+  },
+  "actions": {
+    "new": "New snapshot",
+    "save": "Save",
+    "cancel": "Cancel"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "dashboard": {
+    "title": "Dashboard",
+    "teamSize": "Team members",
+    "pendingLeaves": "Pending leaves",
+    "complianceAlerts": "Compliance alerts",
+    "goToSchedule": "View schedule",
+    "goToCompliance": "View alerts"
+  },
+  "teamSchedule": {
+    "title": "Team schedule",
+    "empty": "No leaves this month",
+    "legend": "Legend",
+    "employee": "Employee"
+  },
+  "compliance": {
+    "title": "Compliance alerts",
+    "contracts": "Contracts",
+    "medical": "Medical visits",
+    "emptyContracts": "No contract alerts",
+    "emptyMedical": "No medical visit alerts",
+    "employee": "Employee",
+    "type": "Type",
+    "endDate": "End date",
+    "daysLeft": "Days left",
+    "status": "Status",
+    "lastVisit": "Last visit",
+    "nextCheckDate": "Next check date",
+    "overdue": "Overdue",
+    "dueSoon": "Due soon"
+  }
+}

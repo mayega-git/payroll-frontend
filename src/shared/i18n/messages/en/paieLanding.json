@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "wordmark": "KSM Paie",
+    "engine": "Engine",
+    "compliance": "Compliance",
+    "product": "Product",
+    "faq": "FAQ",
+    "login": "Sign in"
+  },
+  "edition": "Edition 07 · 2026 — Douala, CEMAC",
+  "hero": {
+    "title": "From gross to net, <em>on its own</em>, under local law.",
+    "sub": "A payslip that computes itself: CNPS, IRPP, CAC/CFC, Mobile Money. Every deduction traceable to its legal article, in XAF, bilingual.",
+    "signin": "Sign in",
+    "engine": "See the engine"
+  },
+  "arts": {
+    "a1code": "ART. 30", "a1": "Employee CNPS contribution — 4.2%",
+    "a2code": "ART. 81", "a2": "Progressive income tax (IRPP) scale",
+    "a3code": "ART. 25", "a3": "CAC 10% of IRPP · CFC 1%"
+  },
+  "tape": {
+    "title": "Payslip", "ref": "07/2026 · #A-2043",
+    "base": "Base salary", "bonus": "Performance bonus", "transport": "Transport allowance",
+    "brut": "GROSS", "net": "Net pay", "stamp": "Mobile Money · settled in 1 click"
+  },
+  "engine": {
+    "kick": "The engine room",
+    "title": "Gross to net, computed step by step.",
+    "sub": "One deterministic pipeline runs the local law in order — no spreadsheet, no manual reconciliation.",
+    "net": "NET PAY",
+    "foot": "Every run is sealed & auditable — signed documents, retroactive trail."
+  },
+  "compliance": {
+    "kick": "Local compliance",
+    "title": "Built for Cameroon & the CEMAC zone.",
+    "sub": "The rules PME actually face — not a generic global engine bent to fit.",
+    "i1t": "CNPS & DIPE", "i1d": "Social contributions and monthly declarations, generated from the run.",
+    "i2t": "Progressive IRPP", "i2d": "Income-tax brackets and abatements applied automatically per profile.",
+    "i3t": "Mobile Money", "i3d": "Pay by MTN / Orange Money or bank transfer, reconciled in the ledger.",
+    "i4t": "Retroactive", "i4d": "Back-dated changes recomputed and traced across closed periods.",
+    "i5t": "Final settlement", "i5d": "Terminations, notice and severance computed to the franc.",
+    "i6t": "Garnishments", "i6d": "Court orders applied within legal ceilings, deducted in order."
+  },
+  "product": {
+    "kick": "Product",
+    "title": "A payroll run you can read at a glance.",
+    "chrome": "ksm-paie · run 07/2026", "sealed": "Sealed",
+    "colEmp": "Employee", "colGross": "Gross", "colDed": "Deductions", "colNet": "Net", "colStatus": "Status",
+    "paid": "Paid", "pending": "Pending"
+  },
+  "faq": {
+    "kick": "FAQ", "title": "Questions, answered.",
+    "q1": "Is the local law kept up to date?",
+    "a1": "CNPS rates, IRPP brackets and CAC/CFC are versioned lookup tables — updates apply to new runs without touching closed periods.",
+    "q2": "Can I pay via Mobile Money?",
+    "a2": "Yes — MTN and Orange Money channels are first-class, alongside bank transfer, and reconciled automatically.",
+    "q3": "Is it bilingual?",
+    "a3": "Every screen and generated document is available in French and English, per user."
+  },
+  "finale": {
+    "kick": "Get started",
+    "title": "Run payroll that computes itself.",
+    "signin": "Sign in", "engine": "See the engine"
+  },
+  "footer": {
+    "tag": "The payroll engine for CEMAC-zone PME. From gross to net, under local law.",
+    "product": "Product", "account": "Account",
+    "linkEngine": "Engine", "linkCompliance": "Compliance", "linkProduct": "Product",
+    "signin": "Sign in", "forgot": "Forgot password",
+    "copyright": "© {year} KSM Paie — YowYob. XAF · FR / EN."
+  }
+}

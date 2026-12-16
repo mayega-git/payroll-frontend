@@ -1,0 +1,31 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-06 : Lancer le calcul de paie mensuel
+
+|Admin RH : Système Payroll|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Admin RH : Système Payroll|
+start
+:Choisir la période (mois, année)
+et éventuellement une agence;
+if (Paie déjà calculée pour la période ?) then (oui)
+  :Signaler : paie déjà calculée;
+  stop
+else (non)
+endif
+repeat
+  :Appliquer les règles de paie;
+  :Recenser les employés actifs;
+  while (Employé restant ?) is (oui)
+    :Calculer brut, cotisations, impôts,
+    retenues de prêts et net;
+    :Établir le bulletin;
+  endwhile (non)
+  :Totaliser (paie Calculée);
+  :Vérifier les montants;
+backward :Corriger les éléments variables;
+repeat while (Corrections nécessaires ?) is (oui) not (non)
+:Transmettre au Comptable pour validation;
+stop
+@enduml

@@ -1,0 +1,28 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-08 : Générer les ordres de paiement
+
+|Comptable / DAF : Système Payroll|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Comptable / DAF : Système Payroll|
+start
+:Valider la paie;
+while (Bulletin restant ?) is (oui)
+  :Établir l'ordre de paiement
+  (montant net, moyen, compte);
+  :Transmettre l'ordre à la trésorerie;
+  if (Paiement réussi ?) then (oui)
+    :Marquer le bulletin Payé;
+  else (non)
+    :Marquer le paiement Échoué;
+  endif
+endwhile (non)
+if (Tous les bulletins payés ?) then (oui)
+  :Passer la paie au statut Payée;
+else (non)
+  :Laisser la paie en attente;
+endif
+:Consulter l'état des paiements;
+stop
+@enduml

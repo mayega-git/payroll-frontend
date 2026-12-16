@@ -1,0 +1,333 @@
+{
+  "list": {
+    "title": "Employés",
+    "subtitle": "Gérez votre personnel : identités, contrats, dépendants et cycle de vie.",
+    "new": "Nouvel employé",
+    "search": "Rechercher (nom, matricule, email)…",
+    "allDepartments": "Tous les départements",
+    "filters": {
+      "all": "Tous",
+      "active": "Actifs",
+      "onLeave": "En congé",
+      "suspended": "Suspendus",
+      "terminated": "Résiliés"
+    },
+    "columns": {
+      "employee": "Employé",
+      "department": "Département",
+      "matricule": "Matricule",
+      "hireDate": "Embauche",
+      "status": "Statut",
+      "categoryEchelon": "Cat. / Éch."
+    },
+    "empty": "Aucun employé pour l'instant. Cliquez sur \"Nouvel employé\" pour commencer."
+  },
+  "status": {
+    "ACTIVE": "Actif",
+    "ON_LEAVE": "En congé",
+    "SUSPENDED": "Suspendu",
+    "TERMINATED": "Résilié"
+  },
+  "contractType": {
+    "CDI": "CDI",
+    "CDD": "CDD",
+    "STAGE": "Stage",
+    "INTERIM": "Intérim"
+  },
+  "contractStatus": {
+    "ACTIVE": "Actif",
+    "TRIAL": "Essai",
+    "EXPIRED": "Expiré",
+    "TERMINATED": "Résilié",
+    "RENEWED": "Renouvelé"
+  },
+  "paymentChannel": {
+    "BANK_TRANSFER": "Virement bancaire",
+    "MTN_MOBILE_MONEY": "MTN Mobile Money",
+    "ORANGE_MONEY": "Orange Money",
+    "CASH": "Espèces"
+  },
+  "leaveType": {
+    "ANNUAL": "Congés annuels",
+    "SICK": "Maladie",
+    "MATERNITY": "Maternité",
+    "PATERNITY": "Paternité",
+    "UNPAID": "Sans solde",
+    "SPECIAL": "Exceptionnel"
+  },
+  "create": {
+    "title": "Créer un employé",
+    "subtitle": "Onboarding administratif d'un nouveau collaborateur · génère le matricule, le contrat initial et le compte employé",
+    "sections": {
+      "admin": "Identification administrative",
+      "paiement": "Mode de paiement du salaire",
+      "dependents": "Personnes à charge (optionnel)"
+    },
+    "dependents": {
+      "hint": "Renseignez les personnes à charge pour le calcul du quotient familial (IRPP). Vous pourrez aussi les ajouter plus tard depuis la fiche employé.",
+      "add": "Ajouter une personne à charge",
+      "relationship": "Lien de parenté",
+      "relations": {
+        "SPOUSE": "Conjoint(e)",
+        "CHILD": "Enfant",
+        "PARENT": "Parent",
+        "OTHER": "Autre"
+      }
+    },
+    "sidebar": {
+      "bonASavoirTitle": "Bon à savoir",
+      "bonASavoirText": "La création d'employé déclenche en cascade : génération du matricule, contrat initial, solde de congés (28 j) et création du compte avec envoi d'un email de bienvenue contenant les identifiants provisoires.",
+      "etapesTitle": "Étapes du processus",
+      "etape1": "1 · Saisie administrative",
+      "etape2": "2 · Validation DRH",
+      "etape3": "3 · Onboarding planifié",
+      "etape4": "4 · Premier jour"
+    },
+    "draft": "Brouillon",
+    "draftSaved": "Brouillon enregistré",
+    "credentials": {
+      "title": "Compte employé créé",
+      "subtitle": "Transmettez ces identifiants à l'employé ou vérifiez qu'il a bien reçu l'email de bienvenue.",
+      "matricule": "Matricule",
+      "username": "Identifiant de connexion",
+      "password": "Mot de passe provisoire",
+      "passwordHint": "À changer obligatoirement dès la première connexion",
+      "emailSent": "Email de bienvenue envoyé",
+      "emailFailed": "Email non envoyé — transmettez les identifiants manuellement",
+      "warnings": "Avertissements",
+      "copied": "Copié !",
+      "continue": "Accéder au profil employé",
+      "noLogin": "Aucun compte créé (provisionnement désactivé)",
+      "noLoginTitle": "Compte de connexion non créé",
+      "noLoginHint": "L'employé est bien enregistré. Vous pourrez réessayer la création du compte depuis sa fiche.",
+      "loginByAdminTitle": "Accès de connexion à créer par l'administrateur",
+      "loginByAdminHint": "L'employé est enregistré. La création des identifiants de connexion est réservée à l'administrateur (SuperAdmin)."
+    },
+    "steps": {
+      "identity": "Identité",
+      "hr": "RH",
+      "compensation": "Rémunération",
+      "summary": "Récapitulatif"
+    },
+    "fields": {
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Email",
+      "phoneNumber": "Téléphone",
+      "gender": "Genre",
+      "nationality": "Nationalité",
+      "birthDate": "Date de naissance",
+      "situationMatrimoniale": "Situation matrimoniale",
+      "situationMatrimonialeHint": "Utilisée pour le calcul IRPP (quotient familial)",
+      "categorie": "Catégorie",
+      "echelon": "Échelon",
+      "departmentCode": "Département (code)",
+      "dateEmbauche": "Date d'embauche",
+      "numCnps": "N° CNPS",
+      "cnpsTaken": "Ce numéro CNPS est déjà utilisé par un autre employé",
+      "modePaiement": "Mode de paiement",
+      "compteBancaire": "Compte bancaire",
+      "numMobileMoney": "N° Mobile Money",
+      "operateurMm": "Opérateur"
+    },
+    "gender": {
+      "MALE": "Masculin",
+      "FEMALE": "Féminin",
+      "OTHER": "Autre"
+    },
+    "maritalStatus": {
+      "SINGLE": "Célibataire",
+      "MARRIED": "Marié(e)",
+      "DIVORCED": "Divorcé(e)",
+      "WIDOWED": "Veuf/Veuve"
+    },
+    "operator": {
+      "MTN": "MTN",
+      "ORANGE": "Orange"
+    },
+    "submit": "Créer l'employé",
+    "success": "Employé créé",
+    "summaryEmail": "Email"
+  },
+  "detail": {
+    "payrollReadiness": {
+      "title": "Données de paie incomplètes",
+      "subtitle": "Ces informations sont nécessaires pour produire un bulletin de paie conforme.",
+      "completeData": "Compléter",
+      "addContract": "Ajouter un contrat",
+      "items": {
+        "cnps": "Numéro CNPS",
+        "maritalStatus": "Situation matrimoniale (IRPP)",
+        "contract": "Contrat actif",
+        "position": "Poste sur le contrat"
+      }
+    },
+    "hero": {
+      "salary": "Salaire de base",
+      "noContract": "Aucun contrat actif",
+      "leaveBalance": "Solde congés",
+      "daysUnit": "jours",
+      "acquired": "acquis",
+      "registered": "enregistrés",
+      "performance": "Performance",
+      "noReview": "Aucune évaluation",
+      "trainings": "Formations",
+      "completed": "complétées",
+      "ongoing": "en cours"
+    },
+    "tabs": {
+      "overview": "Vue d'ensemble",
+      "identity": "Identité",
+      "contracts": "Contrats",
+      "dependents": "Dépendants",
+      "leaves": "Soldes congés"
+    },
+    "overview": {
+      "personalInfo": "Informations personnelles",
+      "personalEdit": "Modifier",
+      "fields": {
+        "firstName": "Prénom",
+        "lastName": "Nom",
+        "birthDate": "Date de naissance",
+        "gender": "Genre",
+        "nationality": "Nationalité",
+        "phone": "Téléphone",
+        "email": "Email perso.",
+        "bank": "Banque",
+        "mobileMoney": "Mobile money"
+      },
+      "timeline": "Chronologie de carrière",
+      "timelineEmpty": "Aucun événement enregistré.",
+      "hierarchy": "Hiérarchie",
+      "noManager": "Aucun manager assigné",
+      "managerLabel": "Manager direct",
+      "skills": "Compétences clés",
+      "skillsEmpty": "Aucune compétence évaluée.",
+      "skillTarget": "attendu",
+      "documents": "Documents",
+      "documentsEmpty": "Aucun document attaché.",
+      "documentsUpload": "Téléverser",
+      "documentsUploading": "Envoi…",
+      "documentsCategory": "Catégorie",
+      "documentsLabel": "Libellé (optionnel)",
+      "documentsSubmit": "Joindre",
+      "documentsCancel": "Annuler",
+      "documentsSuccess": "Document joint",
+      "documentCategories": {
+        "CONTRACT": "Contrat",
+        "ID": "Pièce d'identité",
+        "MEDICAL": "Médical",
+        "CV": "CV",
+        "DIPLOMA": "Diplôme",
+        "GENERAL": "Général"
+      }
+    },
+    "eventType": {
+      "HIRE": "Embauche",
+      "CONTRACT": "Contrat",
+      "REVIEW": "Évaluation"
+    },
+    "actions": {
+      "edit": "Modifier",
+      "suspend": "Suspendre",
+      "reactivate": "Réactiver",
+      "terminate": "Résilier"
+    },
+    "identity": {
+      "matricule": "Matricule",
+      "actor": "Identifiant Actor",
+      "department": "Département",
+      "hireDate": "Date d'embauche",
+      "categorie": "Catégorie",
+      "echelon": "Échelon",
+      "numCnps": "N° CNPS",
+      "modePaiement": "Mode de paiement",
+      "compteBancaire": "Compte bancaire",
+      "mobileMoney": "Mobile Money"
+    },
+    "contracts": {
+      "addNew": "Nouveau contrat",
+      "addAmendment": "Avenant",
+      "viewDetail": "Voir le détail",
+      "history": "Historique",
+      "noContracts": "Aucun contrat enregistré.",
+      "columns": {
+        "type": "Type",
+        "position": "Poste",
+        "period": "Période",
+        "dateDebut": "Début",
+        "dateFin": "Fin",
+        "salary": "Salaire",
+        "trial": "Essai",
+        "status": "Statut"
+      }
+    },
+    "dependents": {
+      "addNew": "Nouveau dépendant",
+      "noDependents": "Aucun dépendant enregistré.",
+      "columns": {
+        "name": "Nom",
+        "birthDate": "Naissance",
+        "relationship": "Lien"
+      }
+    },
+    "leaves": {
+      "noBalances": "Aucun solde de congés disponible pour l'année.",
+      "columns": {
+        "type": "Type",
+        "acquired": "Acquis",
+        "taken": "Pris",
+        "remaining": "Solde"
+      }
+    }
+  },
+  "actions": {
+    "terminate": {
+      "title": "Résilier l'employé",
+      "subtitle": "Cette action est définitive. Les congés futurs approuvés seront annulés.",
+      "date": "Date d'effet",
+      "reason": "Motif",
+      "confirm": "Résilier",
+      "success": "Employé résilié"
+    },
+    "suspend": {
+      "title": "Suspendre l'employé",
+      "subtitle": "L'employé conserve ses rôles mais ne peut plus se connecter.",
+      "reason": "Motif",
+      "confirm": "Suspendre",
+      "success": "Employé suspendu"
+    },
+    "reactivate": {
+      "title": "Réactiver l'employé",
+      "subtitle": "L'employé pourra à nouveau se connecter et accéder à son espace.",
+      "confirm": "Réactiver",
+      "success": "Employé réactivé"
+    },
+    "addContract": {
+      "title": "Nouveau contrat",
+      "confirm": "Créer le contrat",
+      "success": "Contrat créé"
+    },
+    "addDependent": {
+      "title": "Nouveau dépendant",
+      "confirm": "Enregistrer",
+      "success": "Dépendant enregistré"
+    }
+  },
+  "edit": {
+    "title": "Modifier un employé",
+    "subtitle": "Mise à jour des données administratives · seuls les champs modifiables sont affichés",
+    "sections": {
+      "admin": "Identification administrative",
+      "paiement": "Mode de paiement"
+    },
+    "sidebar": {
+      "title": "Employé en cours de modification",
+      "salaryWarning": "⚠ Une modification du salaire requiert la création d'un avenant via « Nouveau contrat »."
+    },
+    "submit": "Mettre à jour",
+    "success": "Employé mis à jour",
+    "draft": "Brouillon",
+    "draftSaved": "Brouillon enregistré"
+  }
+}

@@ -1,0 +1,1014 @@
+{
+  "title": "Paie",
+  "subtitle": "Calcul, validation et paiement des bulletins de salaire",
+  "uc": "Rémunération",
+  "actions": {
+    "newRun": "Nouveau cycle",
+    "exportDsn": "Export DSN",
+    "back": "Retour",
+    "details": "Voir les détails",
+    "continueReview": "Continuer la vérification",
+    "startPayment": "Procéder au paiement",
+    "downloadRun": "Télécharger le cycle",
+    "validate": "Valider la paie",
+    "validating": "Validation…",
+    "reject": "Rejeter le cycle",
+    "recalculate": "Recalculer",
+    "approve": "Approuver la paie",
+    "approving": "Approbation…",
+    "initiatePayment": "Initier le paiement",
+    "initiatingPayment": "Initialisation…",
+    "trackPayment": "Suivre le paiement",
+    "markPaid": "Marquer comme payé",
+    "markingPaid": "Marquage…",
+    "close": "Clôturer le cycle",
+    "closing": "Clôture…",
+    "calculate": "Lancer le calcul",
+    "calculating": "Calcul en cours…",
+    "previewPayslip": "Aperçu bulletins",
+    "downloadPayslip": "Télécharger PDF",
+    "printPayslip": "Imprimer",
+    "emailPayslip": "Envoyer par email",
+    "viewPayslip": "Voir le bulletin"
+  },
+  "status": {
+    "DRAFT": "Brouillon",
+    "VARIABLES_LOCKED": "Variables figées",
+    "CALCULATED": "Calculée",
+    "REVIEW": "En vérification",
+    "REJECTED": "Rejetée",
+    "VALIDATED": "Validée",
+    "APPROVED": "Approuvée",
+    "PAYMENT_INITIATED": "Paiement initié",
+    "PAID": "Payée",
+    "CLOSED": "Clôturée",
+    "active": "Cycle actif"
+  },
+  "reject": {
+    "title": "Rejeter le cycle de paie",
+    "subtitle": "Le cycle sera renvoyé au gestionnaire de paie pour recalcul.",
+    "reasonLabel": "Justification",
+    "reasonPlaceholder": "Expliquez ce qui doit être corrigé avant validation…",
+    "confirm": "Rejeter et renvoyer",
+    "cancel": "Annuler",
+    "success": "Cycle rejeté et renvoyé au gestionnaire de paie",
+    "bannerTitle": "Cycle rejeté par l'administrateur RH",
+    "rejectedAt": "Rejeté le {date}",
+    "recalcHint": "Corrigez les éléments concernés puis recalculez la paie pour soumettre à nouveau."
+  },
+  "email": {
+    "emailAll": "Envoyer à tous",
+    "sending": "Envoi en cours…",
+    "singleTooltip": "Envoyer le bulletin par email à cet employé",
+    "disabledTooltip": "L'envoi par email est disponible une fois le cycle validé par l'Admin RH",
+    "singleSuccess": "Bulletin envoyé à {email}",
+    "bulkSuccess": "{count} bulletins envoyés par email",
+    "bulkPartial": "{sent} bulletins envoyés, {failed} échec(s)",
+    "failed": "Échec de l'envoi du bulletin par email"
+  },
+  "localEmployees": {
+    "uc": "Paie autonome",
+    "title": "Employés paie",
+    "subtitle": "Référentiel des employés utilisé par le moteur de paie (import CSV ou saisie directe)",
+    "actions": {
+      "import": "Importer CSV",
+      "template": "Télécharger le modèle",
+      "add": "Ajouter",
+      "deactivate": "Désactiver"
+    },
+    "hrmManaged": {
+      "title": "Employés gérés par le module RH",
+      "body": "Votre organisation a souscrit au module RH : les données employés sont déjà disponibles dans le système et alimentent directement la paie. L'import CSV n'est nécessaire que pour les organisations en paie autonome."
+    },
+    "legend": {
+      "column": "Colonne",
+      "description": "Description",
+      "example": "Exemple",
+      "required": "Requis",
+      "optional": "Optionnel",
+      "acceptedValues": "Valeurs acceptées"
+    },
+    "columns": {
+      "matricule": "Identifiant unique de l'employé (clé de mise à jour lors d'un ré-import).",
+      "nom": "Nom complet de l'employé, tel qu'il apparaîtra sur le bulletin.",
+      "email": "Adresse email pour l'envoi du bulletin de paie (laisser vide si aucun).",
+      "numCnps": "Numéro CNPS de l'employé.",
+      "categorie": "Catégorie professionnelle (grille conventionnelle). Défaut : 1.",
+      "echelon": "Échelon au sein de la catégorie.",
+      "departement": "Code du département / centre de coût.",
+      "dateEmbauche": "Date d'embauche au format AAAA-MM-JJ. Détermine l'ancienneté et le prorata.",
+      "situationMatrimoniale": "Situation matrimoniale, entre dans le calcul du quotient familial (IRPP).",
+      "enfants": "Nombre d'enfants à charge (quotient familial).",
+      "salaireBase": "Salaire de base mensuel brut, en FCFA.",
+      "avantagesNature": "Avantages en nature valorisés, en FCFA. Défaut : 0.",
+      "poste": "Intitulé du poste / fonction.",
+      "modePaiement": "Canal de versement du net à payer.",
+      "compte": "Numéro de compte bancaire ou mobile money, selon le mode de paiement."
+    },
+    "source": {
+      "HRM": "Source : module RH",
+      "HRMHint": "Les employés proviennent du module RH. Importez un CSV pour passer en mode paie autonome.",
+      "LOCAL": "Source : données paie locales",
+      "LOCALHint": "Le moteur de paie utilise les employés importés ci-dessous, sans dépendre du module RH."
+    },
+    "stats": {
+      "total": "Total",
+      "active": "Actifs"
+    },
+    "table": {
+      "title": "Employés",
+      "employee": "Employé",
+      "email": "Email",
+      "department": "Département",
+      "baseSalary": "Salaire de base",
+      "channel": "Paiement",
+      "status": "Statut",
+      "active": "Actif",
+      "inactive": "Inactif",
+      "emptyTitle": "Aucun employé paie",
+      "emptyHint": "Importez un fichier CSV pour alimenter le moteur de paie, ou ajoutez un employé manuellement."
+    },
+    "import": {
+      "title": "Importer des employés (CSV)",
+      "subtitle": "En-tête + une ligne par employé. Séparateur virgule ou point-virgule.",
+      "step1Title": "1. Téléchargez le modèle, puis remplissez-le avec vos employés",
+      "step1Hint": "Conservez la ligne d'en-tête ; remplacez les lignes d'exemple par vos données.",
+      "dropHint": "Cliquez pour choisir un fichier CSV",
+      "formatHint": "Colonnes requises : matricule, nom, dateEmbauche, salaireBase",
+      "linesDetected": "{count} ligne(s) détectée(s)",
+      "confirm": "Importer",
+      "close": "Fermer",
+      "reportTitle": "Rapport d'import",
+      "created": "Créés",
+      "updated": "Mis à jour",
+      "failed": "Erreurs"
+    },
+    "add": {
+      "title": "Ajouter un employé",
+      "subtitle": "Création manuelle d'un employé paie.",
+      "matricule": "Matricule",
+      "displayName": "Nom complet",
+      "email": "Email",
+      "hireDate": "Date d'embauche",
+      "baseSalary": "Salaire de base",
+      "department": "Département",
+      "confirm": "Créer",
+      "cancel": "Annuler"
+    },
+    "toasts": {
+      "created": "Employé créé",
+      "deactivated": "Employé désactivé",
+      "imported": "{created} créés, {updated} mis à jour",
+      "importedPartial": "Import terminé avec {errors} erreur(s)",
+      "importFailed": "Échec de l'import CSV",
+      "templateFailed": "Impossible de télécharger le modèle"
+    }
+  },
+  "stepper": {
+    "variables": "1 · Variables",
+    "calculation": "2 · Calcul",
+    "review": "3 · Vérif. Admin RH",
+    "validation": "4 · Approbation Comptable",
+    "payment": "5 · Paiement"
+  },
+  "dash": {
+    "uc": "Pilotage de la paie",
+    "title": "Pilotage de la paie",
+    "subtitle": "Vue d'ensemble du cycle en cours, du coût employeur et des actions à traiter",
+    "viewRuns": "Cycles de paie",
+    "newRun": "Nouveau cycle",
+    "noRun": "Aucun cycle de paie",
+    "noRunSub": "Lancez le premier cycle pour démarrer le calcul de la paie de l'organisation.",
+    "currentCycle": "Cycle en cours",
+    "action": {
+      "validate": "Valider la paie",
+      "approve": "Approuver la paie",
+      "pay": "Initier le paiement",
+      "markPaid": "Marquer comme payé",
+      "close": "Clôturer le cycle",
+      "open": "Ouvrir le cycle"
+    },
+    "step": {
+      "variables": "Variables",
+      "calculation": "Calcul",
+      "review": "Vérif. Admin RH",
+      "validation": "Approbation Comptable",
+      "payment": "Paiement"
+    },
+    "kpi": {
+      "headcount": "Effectif payé",
+      "headcountSub": "payés / actifs",
+      "net": "Net à payer",
+      "netSub": "versé aux salariés",
+      "employerCost": "Coût total employeur",
+      "employerCostSub": "brut + charges patronales",
+      "grossMass": "Masse salariale brute",
+      "grossMassSub": "cycle en cours",
+      "employerCharges": "Charges patronales",
+      "employerChargesSub": "cotisations employeur",
+      "deductions": "Cotisations salariales",
+      "deductionsSub": "retenues salariés",
+      "incomeTax": "Impôt retenu",
+      "incomeTaxSub": "impôt sur le revenu",
+      "ytd": "Cumul annuel brut",
+      "ytdSub": "{count} cycles cette année"
+    },
+    "evolution": {
+      "title": "Évolution du coût de la paie",
+      "subtitle": "Net, retenues salariales et charges patronales par période",
+      "empty": "Aucun cycle calculé pour le moment",
+      "net": "Net à payer",
+      "withheld": "Retenues salariales",
+      "employer": "Charges patronales"
+    },
+    "structure": {
+      "title": "Structure du coût",
+      "subtitle": "Cycle en cours",
+      "empty": "Aucune donnée",
+      "total": "Coût total",
+      "net": "Net à payer",
+      "deductions": "Cotisations salariales",
+      "incomeTax": "Impôt retenu",
+      "employerCharges": "Charges patronales"
+    },
+    "actions": {
+      "title": "Actions à traiter",
+      "subtitle": "{count} élément(s) en attente sur l'ensemble du périmètre paie",
+      "toValidate": "à valider",
+      "toValidateHint": "cycles calculés en attente de validation",
+      "toApprove": "à approuver",
+      "toApproveHint": "cycles validés en attente d'approbation",
+      "toPay": "à payer",
+      "toPayHint": "cycles approuvés prêts au paiement",
+      "retro": "régularisations",
+      "retroHint": "rappels en attente d'application",
+      "settlements": "soldes de tout compte",
+      "settlementsHint": "soldes calculés à régler",
+      "garnish": "saisies actives",
+      "garnishHint": "saisies sur salaire en cours"
+    },
+    "recent": {
+      "title": "Cycles récents",
+      "all": "Tout voir",
+      "empty": "Aucun cycle de paie",
+      "period": "Période",
+      "status": "Statut",
+      "headcount": "Effectif",
+      "gross": "Brut",
+      "net": "Net",
+      "cost": "Coût employeur"
+    },
+    "config": {
+      "title": "Configuration & cumul",
+      "subtitle": "Santé du paramétrage et cumul annuel",
+      "payElements": "Rubriques actives",
+      "taxScales": "Barèmes progressifs",
+      "lookup": "Tables forfaitaires",
+      "ytdTitle": "Cumul annuel",
+      "ytdGross": "Brut cumulé",
+      "ytdEmployer": "Charges cumulées"
+    }
+  },
+  "hero": {
+    "employeesPaid": "Employés payés",
+    "employeesPaidSub": "sur {total}",
+    "grossMass": "Masse brute",
+    "grossMassSub": "XAF · cycle en cours",
+    "deductions": "Cotisations sal.",
+    "deductionsSub": "CNPS salarié, IRPP, CAC, CFC",
+    "net": "Net à payer",
+    "netSub": "XAF · estimation",
+    "openedOn": "Cycle ouvert · échéance paiement à venir",
+    "calculatedOn": "Calculé le {date} · en attente de validation",
+    "noRun": "Aucun cycle en cours",
+    "noRunSub": "Lancez un nouveau cycle pour démarrer la paie du mois."
+  },
+  "chart": {
+    "evolution": "Évolution de la masse salariale",
+    "composition": "Composition · {periode}",
+    "grossLabel": "XAF brut",
+    "salaireBase": "Salaire de base",
+    "primes": "Primes & indemnités",
+    "heuresSupp": "Heures supplémentaires",
+    "avantages": "Avantages en nature",
+    "empty": "Pas encore de données",
+    "yearChip": "{year} ({count})"
+  },
+  "table": {
+    "title": "Cycles de paie",
+    "period": "Période",
+    "status": "Statut",
+    "employees": "Employés",
+    "gross": "Masse brute (XAF)",
+    "net": "Net à payer (XAF)",
+    "date": "Date",
+    "empty": "Aucun cycle de paie pour cette organisation."
+  },
+  "detail": {
+    "title": "Cycle de paie {periode}",
+    "subtitle": "Statut {status} · {count} employés",
+    "totals": "Totaux",
+    "entriesTitle": "Bulletins",
+    "entriesEmpty": "Aucun bulletin pour ce cycle.",
+    "employee": "Salarié",
+    "salaireBase": "Salaire de base",
+    "brut": "Brut",
+    "retenues": "Retenues",
+    "totalDeductions": "Total retenues",
+    "net": "Net",
+    "channel": "Mode",
+    "paymentStatus": "Paiement",
+    "cnpsEmploye": "CNPS employé",
+    "cnpsEmployeur": "CNPS employeur",
+    "irpp": "IRPP"
+  },
+  "form": {
+    "title": "Nouveau cycle de paie",
+    "subtitle": "Choisissez la période et lancez le calcul automatique.",
+    "periode": "Période",
+    "periodeHint": "Format AAAA-MM (ex. 2026-06)",
+    "agency": "Agence (optionnel)",
+    "agencyHint": "Laissez vide pour calculer pour toute l'organisation.",
+    "submit": "Lancer le cycle",
+    "successTitle": "Cycle calculé",
+    "errorTitle": "Erreur",
+    "step1": "Période & agence",
+    "step2": "Employés à inclure",
+    "next": "Suivant",
+    "back": "Retour",
+    "launch": "Lancer le cycle",
+    "periodeLocked": "Période du cycle (automatique)",
+    "agencySelect": "Agence",
+    "agencyPlaceholder": "Choisir une agence…",
+    "noAgencies": "Aucune agence — le cycle portera sur toute l'organisation.",
+    "employeesTitle": "Employés de l'agence",
+    "employeesHint": "Tous sont inclus par défaut. Décrochez ceux à exclure du cycle.",
+    "selectedCount": "{count} / {total} inclus",
+    "noEmployees": "Aucun employé actif dans cette agence.",
+    "selectAll": "Tout cocher",
+    "deselectAll": "Tout décocher",
+    "loadingEmployees": "Chargement des employés…",
+    "mustSelectOne": "Sélectionnez au moins un employé."
+  },
+  "payslip": {
+    "title": "Aperçu bulletin",
+    "subtitle": "Bulletin de paie {periode}",
+    "headerTitle": "BULLETIN DE PAIE",
+    "period": "Période",
+    "ref": "N° {ref}",
+    "employer": "Employeur",
+    "raisonSociale": "Raison sociale",
+    "formeJuridique": "Forme juridique",
+    "address": "Adresse",
+    "phone": "Tél",
+    "rccm": "RCCM",
+    "niu": "N° contribuable",
+    "cnpsEmployer": "N° CNPS employeur",
+    "employee": "Salarié",
+    "name": "Nom",
+    "matricule": "Matricule",
+    "position": "Poste / fonction",
+    "cnps": "N° CNPS",
+    "categorieEchelon": "Catégorie / Échelon",
+    "hireDate": "Date d'embauche",
+    "payment": "Mode de paiement",
+    "channel": "Canal",
+    "accountRef": "Référence",
+    "scheduled": "Prévu après validation du cycle",
+    "payDetail": "Détail des éléments de paie",
+    "tableLibelle": "Libellé",
+    "tableBase": "Base",
+    "tableTaux": "Taux",
+    "tableMontant": "Montant",
+    "tableGain": "Gain (XAF)",
+    "tableRetenue": "Retenue (XAF)",
+    "rubricBrut": "RÉMUNÉRATION BRUTE",
+    "rubricRetenues": "RETENUES SALARIALES",
+    "rubricEmployer": "CHARGES PATRONALES",
+    "subtotalGross": "SALAIRE BRUT",
+    "subtotalBrut": "Brut imposable",
+    "subtotalRetenues": "Total retenues salariales",
+    "dontIrpp": "dont IRPP",
+    "totalEmployerCharges": "TOTAL CHARGES PATRONALES",
+    "netLabel": "NET À PAYER",
+    "cumulAnnuels": "Cumuls annuels",
+    "cumulBrut": "Brut cumulé",
+    "cumulNet": "Net cumulé",
+    "footerCumulBrut": "Cumul brut {year}",
+    "footerCumulIrpp": "Cumul IRPP {year}",
+    "conges": "Congés",
+    "soldeConges": "Solde de congés (jours)",
+    "certification": "Arrêté le présent bulletin à la somme nette de {amount}.",
+    "signedElectronically": "Document signé électroniquement",
+    "verificationCode": "Code de vérification",
+    "contentHash": "Empreinte SHA-256",
+    "signedAt": "Signé le",
+    "noEmployee": "Salarié inconnu",
+    "inlineTitle": "Aperçu bulletin · cycle actif",
+    "firstEntry": "1er bulletin du cycle"
+  },
+  "cycle": {
+    "alreadyRun": "Paie déjà lancée ce mois",
+    "tooEarly": "Fenêtre disponible dans {days} j.",
+    "tooEarlyHint": "Hors fenêtre recommandée (fin de mois) — cycle hors-cycle / de test possible",
+    "openWindow": "Fenêtre ouverte · {days} j. restants — auto à 23h59 si non déclenché",
+    "downloadRequiresValidation": "Disponible après validation du cycle"
+  },
+  "pdf": {
+    "reportTitle": "RAPPORT DE CYCLE DE PAIE",
+    "totalRetenues": "Total retenues salariales",
+    "validatedBy": "Validé par",
+    "validatedAt": "Validé le",
+    "calculatedAt": "Calculé le",
+    "statusLabel": "Statut du cycle"
+  },
+  "payment": {
+    "PENDING": "En attente",
+    "PROCESSING": "En cours",
+    "COMPLETED": "Payé",
+    "FAILED": "Échec"
+  },
+  "channel": {
+    "BANK_TRANSFER": "Virement bancaire",
+    "MTN_MOBILE_MONEY": "MTN Mobile Money",
+    "ORANGE_MONEY": "Orange Money",
+    "CASH": "Espèces"
+  },
+  "variables": {
+    "uc": "Préparation paie",
+    "title": "Variables mensuelles",
+    "subtitle": "Saisie des éléments variables du mois avant le calcul de la paie",
+    "period": "Période",
+    "searchPlaceholder": "Rechercher un employé…",
+    "capture": "Saisir",
+    "edit": "Modifier",
+    "saved": "Variables enregistrées",
+    "saveError": "Impossible d'enregistrer les variables",
+    "stats": {
+      "employees": "Employés concernés",
+      "employeesSub": "{count} avec variables saisies",
+      "captured": "Saisies effectuées",
+      "capturedSub": "employés couverts pour la période",
+      "overtime": "Heures supplémentaires",
+      "overtimeSub": "cumul jour + nuit + dimanche/férié",
+      "bonuses": "Primes du mois",
+      "bonusesSub": "XAF · total saisi"
+    },
+    "table": {
+      "title": "Saisie par employé",
+      "subtitle": "Période · {period}",
+      "employee": "Employé",
+      "empty": "Aucun employé actif pour cette organisation."
+    },
+    "cols": {
+      "overtimeDay": "HS jour",
+      "overtimeNight": "HS nuit",
+      "overtimeSunday": "HS dim./férié",
+      "bonuses": "Primes (XAF)",
+      "absences": "Absences (j)",
+      "advances": "Avances (XAF)",
+      "workedDays": "Jours travaillés",
+      "state": "État"
+    },
+    "state": {
+      "captured": "Saisi",
+      "empty": "Non saisi",
+      "locked": "Verrouillé",
+      "lockedHint": "Variables figées : le cycle de paie a été lancé pour cette période."
+    },
+    "hints": {
+      "hours": "En heures",
+      "days": "En jours",
+      "money": "En XAF",
+      "workedDays": "Laisser vide pour utiliser les jours ouvrés par défaut du mois.",
+      "workedDaysPlaceholder": "Par défaut"
+    },
+    "dialog": {
+      "captureTitle": "Saisir les variables",
+      "editTitle": "Modifier les variables",
+      "save": "Enregistrer",
+      "saving": "Enregistrement…",
+      "cancel": "Annuler"
+    }
+  },
+  "category": {
+    "EARNING": "Gain",
+    "DEDUCTION": "Retenue salariale",
+    "EMPLOYER_CHARGE": "Charge patronale",
+    "INFORMATIONAL": "Informatif"
+  },
+  "method": {
+    "RATE": "Taux",
+    "BRACKET": "Barème",
+    "FLAT": "Forfait",
+    "LOOKUP_TABLE": "Grille",
+    "FORMULA": "Formule"
+  },
+  "elements": {
+    "uc": "Configuration paie",
+    "title": "Rubriques de paie",
+    "subtitle": "Catalogue paramétrable des éléments de calcul (gains, retenues, charges)",
+    "country": "Législation (pays)",
+    "new": "Nouvelle rubrique",
+    "activeRubrics": "rubriques actives",
+    "filterAll": "Toutes",
+    "showInactive": "Afficher inactives",
+    "searchPlaceholder": "Code ou libellé…",
+    "taxable": "Imposable",
+    "contributable": "Cotisable",
+    "active": "Active",
+    "inactive": "Inactive",
+    "created": "Rubrique créée",
+    "createError": "Impossible de créer la rubrique",
+    "deactivated": "Rubrique désactivée",
+    "deactivateError": "Impossible de désactiver la rubrique",
+    "deactivate": "Désactiver",
+    "activated": "Rubrique réactivée",
+    "activateError": "Impossible de réactiver la rubrique",
+    "activate": "Activer",
+    "deactivating": "Désactivation…",
+    "deactivateTitle": "Désactiver la rubrique",
+    "deactivateConfirm": "La rubrique ne sera plus appliquée aux prochains cycles de paie. Les bulletins déjà calculés ne sont pas affectés. Pour modifier une rubrique, désactivez-la puis créez une nouvelle version.",
+    "emptyCountry": "Aucune rubrique configurée pour cette législation.",
+    "emptyFilter": "Aucune rubrique ne correspond aux filtres.",
+    "cols": {
+      "code": "Code / Libellé",
+      "category": "Catégorie",
+      "method": "Méthode",
+      "base": "Base",
+      "params": "Paramètres",
+      "flags": "Fiscal",
+      "effect": "Effet",
+      "state": "État"
+    },
+    "fields": {
+      "label": "Libellé",
+      "labelPlaceholder": "Prime de transport",
+      "rate": "Taux (%)",
+      "floor": "Plancher",
+      "ceiling": "Plafond",
+      "flatAmount": "Montant forfaitaire",
+      "bracketTableCode": "Code barème",
+      "lookupTableCode": "Code grille",
+      "exemptionThreshold": "Seuil d'exonération",
+      "displayOrder": "Ordre d'affichage",
+      "effectiveFrom": "Date d'effet",
+      "effectiveTo": "Fin d'effet",
+      "taxable": "Imposable (entre dans le net imposable)",
+      "contributable": "Cotisable (entre dans la base CNPS)"
+    },
+    "hints": {
+      "code": "Identifiant unique en majuscules",
+      "base": "Slot de calcul : GROSS, BASE_SALARY, TAXABLE_NET… ou code d'une rubrique",
+      "rate": "Ex. 4,2 pour 4,2 %",
+      "money": "En XAF",
+      "bracket": "Ex. IRPP_CM_2026",
+      "lookup": "Ex. RAV_CM",
+      "exemption": "Optionnel · rubrique exonérée si brut inférieur",
+      "order": "Position sur le bulletin",
+      "effectiveFrom": "Premier jour d'application",
+      "effectiveTo": "Laisser vide si sans fin"
+    },
+    "validation": {
+      "required": "Code, libellé et date d'effet sont obligatoires."
+    },
+    "dialog": {
+      "title": "Nouvelle rubrique de paie",
+      "subtitle": "Législation · {country}",
+      "save": "Créer la rubrique",
+      "saving": "Création…",
+      "cancel": "Annuler"
+    }
+  },
+  "brackets": {
+    "uc": "Configuration paie",
+    "title": "Barèmes fiscaux",
+    "subtitle": "Barèmes progressifs (IRPP) et grilles forfaitaires (RAV, TDL) du moteur de paie",
+    "country": "Législation (pays)",
+    "progressiveTitle": "Barèmes progressifs",
+    "progressiveSubtitle": "Échelles marginales par tranche (IRPP)",
+    "lookupTitle": "Grilles forfaitaires",
+    "lookupSubtitle": "Forfaits par palier (RAV, TDL)",
+    "newScale": "Nouveau barème",
+    "newGrid": "Nouvelle grille",
+    "bracketCount": "{count} tranches",
+    "stepCount": "{count} paliers",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "emptyScales": "Aucun barème progressif pour cette législation.",
+    "emptyGrids": "Aucune grille forfaitaire pour cette législation.",
+    "addRow": "Ajouter une ligne",
+    "openTop": "∞ (sans plafond)",
+    "rangeFrom": "≥ {from}",
+    "created": "Table créée",
+    "createError": "Impossible de créer la table",
+    "deactivated": "Table désactivée",
+    "deactivateError": "Impossible de désactiver la table",
+    "deactivate": "Désactiver",
+    "activated": "Table réactivée",
+    "activateError": "Impossible de réactiver la table",
+    "activate": "Activer",
+    "deactivating": "Désactivation…",
+    "deactivateTitle": "Désactiver la table",
+    "deactivateConfirm": "La table ne sera plus utilisée par les prochains cycles de paie. Les bulletins déjà calculés ne sont pas affectés. Pour modifier une table, désactivez-la puis créez une nouvelle version.",
+    "cols": {
+      "order": "Ordre",
+      "range": "Tranche (XAF)",
+      "rate": "Taux",
+      "amount": "Montant (XAF)",
+      "lower": "Borne basse",
+      "upper": "Borne haute"
+    },
+    "fields": {
+      "code": "Code",
+      "label": "Libellé",
+      "rate": "Taux (%)",
+      "effectiveFrom": "Date d'effet",
+      "effectiveTo": "Fin d'effet"
+    },
+    "hints": {
+      "code": "Identifiant unique en majuscules",
+      "effectiveTo": "Laisser vide si sans fin",
+      "rate": "Taux marginal en % (ex. 10 pour 10 %). Laisser la borne haute vide pour la tranche supérieure ouverte."
+    },
+    "validation": {
+      "header": "Code, libellé et date d'effet sont obligatoires.",
+      "rows": "Au moins une ligne complète est requise."
+    },
+    "dialog": {
+      "bracketTitle": "Nouveau barème progressif",
+      "lookupTitle": "Nouvelle grille forfaitaire",
+      "subtitle": "Législation · {country}",
+      "bracketsTitle": "Tranches",
+      "stepsTitle": "Paliers",
+      "save": "Créer",
+      "saving": "Création…",
+      "cancel": "Annuler"
+    }
+  },
+  "retro": {
+    "uc": "Régularisations",
+    "title": "Régularisations",
+    "subtitle": "Rappels de salaire : recalcul d'une période passée et paiement de l'écart sur un mois ultérieur",
+    "new": "Nouvelle régularisation",
+    "calculated": "Régularisation calculée",
+    "calcError": "Impossible de calculer la régularisation",
+    "applied": "Régularisation appliquée",
+    "cancelled": "Régularisation annulée",
+    "transitionError": "Action impossible",
+    "apply": "Appliquer",
+    "cancel": "Annuler",
+    "applyTitle": "Appliquer la régularisation",
+    "cancelTitle": "Annuler la régularisation",
+    "applyConfirm": "L'écart sera intégré à la paie de {period}. Cette action est définitive.",
+    "cancelConfirm": "La régularisation sera annulée et ne sera pas payée.",
+    "stats": {
+      "pending": "En attente",
+      "pendingSub": "régularisations à traiter",
+      "applied": "Appliquées",
+      "appliedSub": "intégrées à un cycle",
+      "pendingNet": "Net à régulariser",
+      "pendingNetSub": "XAF · somme des écarts en attente"
+    },
+    "table": {
+      "title": "Régularisations",
+      "subtitle": "Rappels de salaire calculés à partir des cycles de paie existants",
+      "empty": "Aucune régularisation pour cette organisation."
+    },
+    "cols": {
+      "employee": "Employé",
+      "periods": "Origine → Cible",
+      "reason": "Motif",
+      "deltaGross": "Δ Brut",
+      "deltaNet": "Δ Net",
+      "status": "Statut"
+    },
+    "status": {
+      "PENDING": "En attente",
+      "APPLIED": "Appliquée",
+      "CANCELLED": "Annulée"
+    },
+    "fields": {
+      "employee": "Employé",
+      "employeePlaceholder": "Sélectionner un employé",
+      "originPeriod": "Période d'origine",
+      "targetPeriod": "Période de paiement",
+      "newBaseSalary": "Nouveau salaire de base",
+      "reason": "Motif",
+      "reasonPlaceholder": "Promotion, correction, accord collectif…"
+    },
+    "hints": {
+      "originPeriod": "Mois corrigé (doit avoir un cycle de paie)",
+      "targetPeriod": "Mois où l'écart sera payé",
+      "newBaseSalary": "Salaire de base corrigé pour la période d'origine (XAF)"
+    },
+    "validation": {
+      "required": "Employé, périodes et nouveau salaire sont obligatoires."
+    },
+    "dialog": {
+      "title": "Nouvelle régularisation",
+      "subtitle": "Recalcule la période d'origine avec le nouveau salaire et calcule l'écart.",
+      "calculate": "Calculer",
+      "calculating": "Calcul…",
+      "processing": "Traitement…",
+      "cancel": "Annuler"
+    }
+  },
+  "documents": {
+    "uc": "Documents",
+    "title": "Documents de paie",
+    "subtitle": "Bulletins, certificats et soldes de tout compte scellés électroniquement (signature vérifiable)",
+    "selectEmployee": "Employé",
+    "searchEmployee": "Rechercher…",
+    "employeePlaceholder": "Sélectionner un employé",
+    "noEmployeeTitle": "Sélectionnez un employé",
+    "noEmployeeHint": "Choisissez un employé pour consulter ses documents scellés et en générer de nouveaux.",
+    "generatePayslip": "Générer un bulletin",
+    "generateCertificate": "Certificat de travail",
+    "generateSettlement": "Solde de tout compte",
+    "genError": "Impossible de générer le document",
+    "stats": {
+      "total": "Total documents"
+    },
+    "type": {
+      "PAYSLIP": "Bulletins de paie",
+      "FINAL_SETTLEMENT": "Soldes de tout compte",
+      "WORK_CERTIFICATE": "Certificats de travail"
+    },
+    "table": {
+      "title": "Documents scellés",
+      "subtitle": "Chaque document est signé électroniquement ; sa signature peut être vérifiée à tout moment",
+      "empty": "Aucun document pour cet employé."
+    },
+    "cols": {
+      "type": "Type",
+      "period": "Période",
+      "signedAt": "Signé le",
+      "code": "Code de vérification",
+      "seal": "Sceau",
+      "actions": "Actions"
+    },
+    "download": "Télécharger",
+    "verify": "Vérifier",
+    "verifying": "Vérification…",
+    "verifyValid": "Signature valide",
+    "verifyInvalid": "Signature INVALIDE",
+    "verifyError": "Vérification impossible",
+    "sealValid": "Valide",
+    "sealInvalid": "Invalide",
+    "sealUnchecked": "Non vérifié",
+    "payslipGenerated": "Bulletin généré",
+    "certificateGenerated": "Certificat généré",
+    "settlementGenerated": "Solde de tout compte généré",
+    "payslipDialogTitle": "Générer un bulletin de paie",
+    "payslipDialogSubtitle": "Sélectionnez le cycle de paie de la période concernée.",
+    "period": "Période de paie",
+    "periodPlaceholder": "Sélectionner une période",
+    "selectRun": "Sélectionnez une période.",
+    "noRuns": "Aucun cycle de paie calculé disponible.",
+    "noEntry": "Cet employé n'a pas de ligne de paie pour ce cycle.",
+    "certificateDialogTitle": "Certificat de travail",
+    "certificateDialogSubtitle": "Atteste l'emploi de l'employé dans l'organisation.",
+    "position": "Poste",
+    "positionHint": "Optionnel — laissé vide, le poste enregistré est utilisé.",
+    "positionPlaceholder": "Ex. Comptable",
+    "positionFallback": "Aucun poste enregistré — la fonction du service sera utilisée.",
+    "settlementDialogTitle": "Solde de tout compte",
+    "settlementDialogSubtitle": "Sélectionnez un solde de tout compte calculé pour cet employé.",
+    "settlement": "Solde de tout compte",
+    "settlementPlaceholder": "Sélectionner un solde",
+    "selectSettlement": "Sélectionnez un solde.",
+    "noSettlements": "Aucun solde de tout compte calculé pour cet employé.",
+    "generate": "Générer",
+    "generating": "Génération…",
+    "dialog": {
+      "cancel": "Annuler"
+    }
+  },
+  "declarations": {
+    "uc": "Déclarations",
+    "title": "Déclarations sociales & fiscales",
+    "subtitle": "Génère les déclarations légales (CNPS, DIPE, IRPP/CAC) à partir d'un cycle de paie calculé",
+    "period": "Période (cycle de paie)",
+    "noRuns": "Aucun cycle",
+    "noRunsHint": "Aucun cycle de paie calculé. Calculez d'abord la paie d'une période pour générer ses déclarations.",
+    "downloadCsv": "Télécharger CSV",
+    "types": {
+      "CNPS": {
+        "short": "CNPS",
+        "name": "Déclaration CNPS",
+        "desc": "Cotisations de sécurité sociale (part salariale + part patronale) dues à la CNPS pour la période."
+      },
+      "DIPE": {
+        "short": "DIPE",
+        "name": "DIPE — Déclaration Individuelle et Périodique des Employés",
+        "desc": "Déclaration individuelle des salariés à la CNPS (une ligne par employé)."
+      },
+      "IRPP_CAC": {
+        "short": "IRPP / CAC",
+        "name": "Déclaration IRPP + CAC",
+        "desc": "Impôt sur le revenu et centimes additionnels communaux retenus à la source, déclarés à l'administration fiscale."
+      }
+    },
+    "stats": {
+      "employees": "Employés déclarés",
+      "base": "Base totale",
+      "employee": "Part salariale",
+      "employer": "Part patronale"
+    },
+    "table": {
+      "title": "Détail par employé",
+      "grandTotal": "Total à reverser",
+      "totals": "Totaux",
+      "empty": "Aucun employé dans ce cycle."
+    },
+    "cols": {
+      "employee": "Employé",
+      "ssn": "N° sécurité sociale",
+      "base": "Base",
+      "employeeShare": "Part salariale",
+      "employer": "Part patronale"
+    }
+  },
+  "stc": {
+    "uc": "Solde de tout compte",
+    "title": "Soldes de tout compte",
+    "subtitle": "Calcul des indemnités de départ : préavis, licenciement, congés non pris, gratification, déduction des prêts",
+    "new": "Nouveau solde",
+    "calculated": "Solde de tout compte calculé",
+    "calcError": "Impossible de calculer le solde de tout compte",
+    "paid": "Solde de tout compte marqué payé",
+    "payError": "Impossible de marquer comme payé",
+    "pay": "Marquer payé",
+    "payTitle": "Marquer le solde comme payé",
+    "payConfirm": "Le solde de tout compte sera marqué comme payé. Cette action est définitive.",
+    "stats": {
+      "calculated": "Calculés",
+      "calculatedSub": "en attente de paiement",
+      "paid": "Payés",
+      "paidSub": "soldes réglés",
+      "dueNet": "Net à payer",
+      "dueNetSub": "XAF · somme des soldes calculés"
+    },
+    "table": {
+      "title": "Soldes de tout compte",
+      "subtitle": "Cliquez sur un employé pour voir le détail du calcul",
+      "empty": "Aucun solde de tout compte pour cette organisation."
+    },
+    "cols": {
+      "employee": "Employé",
+      "departure": "Date de départ",
+      "reason": "Motif",
+      "gross": "Brut",
+      "net": "Net",
+      "status": "Statut"
+    },
+    "status": {
+      "CALCULATED": "Calculé",
+      "PAID": "Payé"
+    },
+    "reasons": {
+      "RESIGNATION": "Démission",
+      "DISMISSAL": "Licenciement",
+      "DISMISSAL_GROSS_MISCONDUCT": "Licenciement (faute lourde)",
+      "END_OF_CONTRACT": "Fin de CDD",
+      "RETIREMENT": "Départ à la retraite",
+      "MUTUAL_AGREEMENT": "Rupture conventionnelle",
+      "DEATH": "Décès"
+    },
+    "breakdown": {
+      "components": "Composantes",
+      "context": "Contexte",
+      "proratedSalary": "Salaire au prorata",
+      "leaveCompensation": "Indemnité de congés payés",
+      "noticeIndemnity": "Indemnité de préavis",
+      "severanceIndemnity": "Indemnité de licenciement",
+      "gratification": "Gratification (13e mois)",
+      "gross": "Total brut",
+      "loanDeducted": "Prêts déduits",
+      "net": "Net à payer",
+      "seniority": "Ancienneté",
+      "years": "{count} an(s)",
+      "period": "Période",
+      "docHint": "Le document scellé du solde de tout compte se génère depuis la page Documents."
+    },
+    "fields": {
+      "employee": "Employé",
+      "employeePlaceholder": "Sélectionner un employé",
+      "departureDate": "Date de départ",
+      "reason": "Motif du départ",
+      "unusedLeaveDays": "Jours de congés non pris",
+      "noticeMonths": "Mois de préavis non effectués",
+      "accruedGratification": "Gratification acquise (prorata)"
+    },
+    "hints": {
+      "unusedLeaveDays": "Jours à monétiser",
+      "noticeMonths": "Payés par l'employeur (licenciement), sinon 0",
+      "accruedGratification": "13e mois déjà acquis sur l'année, ou 0"
+    },
+    "validation": {
+      "required": "Employé, date de départ et motif sont obligatoires."
+    },
+    "dialog": {
+      "title": "Nouveau solde de tout compte",
+      "subtitle": "Le salaire, la date d'embauche et les prêts en cours sont récupérés automatiquement.",
+      "calculate": "Calculer",
+      "calculating": "Calcul…",
+      "processing": "Traitement…",
+      "cancel": "Annuler"
+    }
+  },
+  "garnish": {
+    "uc": "Saisies sur salaire",
+    "title": "Saisies sur salaire",
+    "subtitle": "Ordres de saisie-arrêt : pension alimentaire, avis à tiers détenteur, créanciers — retenus chaque mois jusqu'à extinction",
+    "new": "Nouvelle saisie",
+    "created": "Saisie enregistrée",
+    "createError": "Impossible d'enregistrer la saisie",
+    "cancelled": "Saisie annulée",
+    "cancelError": "Impossible d'annuler la saisie",
+    "suspended": "Saisie suspendue",
+    "suspendError": "Impossible de suspendre la saisie",
+    "suspend": "Suspendre",
+    "resumed": "Saisie reprise",
+    "resumeError": "Impossible de reprendre la saisie",
+    "resume": "Reprendre",
+    "cancel": "Annuler",
+    "cancelTitle": "Annuler la saisie",
+    "cancelConfirm": "L'ordre de saisie sera annulé et ne sera plus retenu sur les prochaines payes. Cette action est définitive.",
+    "remainingLabel": "Reste {amount}",
+    "stats": {
+      "active": "Saisies actives",
+      "activeSub": "en cours de recouvrement",
+      "remaining": "Reste à recouvrer",
+      "remainingSub": "XAF · saisies actives",
+      "monthly": "Retenue mensuelle",
+      "monthlySub": "XAF · total prélevé / mois"
+    },
+    "table": {
+      "title": "Ordres de saisie",
+      "subtitle": "Triés par priorité légale (alimentaire > fiscal > créancier)",
+      "empty": "Aucune saisie pour cette organisation."
+    },
+    "cols": {
+      "employee": "Employé",
+      "type": "Type",
+      "beneficiary": "Bénéficiaire",
+      "monthly": "Retenue / mois",
+      "progress": "Recouvrement",
+      "status": "Statut"
+    },
+    "types": {
+      "ALIMONY": "Pension alimentaire",
+      "TAX_LEVY": "Avis à tiers détenteur",
+      "CREDITOR": "Créancier"
+    },
+    "status": {
+      "ACTIVE": "Active",
+      "SUSPENDED": "Suspendue",
+      "COMPLETED": "Soldée",
+      "CANCELLED": "Annulée"
+    },
+    "fields": {
+      "employee": "Employé",
+      "employeePlaceholder": "Sélectionner un employé",
+      "type": "Type de saisie",
+      "reference": "Référence",
+      "referencePlaceholder": "N° de jugement / acte",
+      "beneficiary": "Bénéficiaire",
+      "beneficiaryPlaceholder": "Nom du créancier / organisme",
+      "totalAmount": "Montant total dû",
+      "monthlyAmount": "Retenue mensuelle"
+    },
+    "hints": {
+      "type": "Détermine la priorité légale de prélèvement",
+      "reference": "Optionnel — référence externe",
+      "totalAmount": "Dette totale à recouvrer (XAF)",
+      "monthlyAmount": "Montant prélevé chaque mois (XAF)"
+    },
+    "validation": {
+      "required": "Employé, bénéficiaire, montant total et retenue mensuelle sont obligatoires.",
+      "positive": "Les montants doivent être supérieurs à zéro."
+    },
+    "dialog": {
+      "title": "Nouvelle saisie sur salaire",
+      "subtitle": "Le montant est retenu automatiquement à chaque cycle de paie jusqu'à extinction de la dette.",
+      "save": "Enregistrer",
+      "saving": "Enregistrement…",
+      "processing": "Traitement…",
+      "cancel": "Annuler"
+    }
+  },
+  "account": {
+    "title": "Mon compte",
+    "subtitle": "Gérez la sécurité de votre accès.",
+    "changeTitle": "Mot de passe",
+    "changeSubtitle": "Modifiez le mot de passe de votre compte. Choisissez un mot de passe fort que vous n'utilisez pas ailleurs.",
+    "managedTitle": "Mot de passe géré par votre administrateur",
+    "managedBody": "Votre compte est rattaché à une organisation. Pour des raisons de sécurité, votre mot de passe est réinitialisé par l'administrateur (super admin) de votre organisation. Contactez-le pour le modifier."
+  },
+  "crossApp": {
+    "hrmDescription": "La gestion de la paie est disponible dans l'application Paie.",
+    "openPayrollApp": "Ouvrir l'application Paie"
+  }
+}

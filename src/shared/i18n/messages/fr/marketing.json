@@ -1,0 +1,234 @@
+{
+  "nav": {
+    "features": "Fonctionnalités",
+    "compare": "Comparer",
+    "faq": "FAQ",
+    "login": "Se connecter",
+    "tour": "Le produit"
+  },
+  "hero": {
+    "badge": "Ressources humaines · Cameroun / CEMAC",
+    "title1": "Toute la vie RH",
+    "titleAccent": "de vos équipes,",
+    "title2": "au même endroit.",
+    "subtitle": "KSM HRM réunit dossiers, congés, pointages, recrutement, formation et notes de frais dans une seule plateforme bilingue, pensée pour les PME du Cameroun et de la CEMAC.",
+    "ctaPrimary": "Se connecter",
+    "ctaSecondary": "Découvrir la plateforme",
+    "note": "Bilingue français / anglais · Salaires en XAF",
+    "meta": "CNPS · IRPP · CAC / CFC · Mobile Money · XAF"
+  },
+  "stats": {
+    "title": "Une plateforme, tout votre back-office RH",
+    "items": {
+      "modules": {
+        "value": "12+",
+        "label": "modules RH intégrés"
+      },
+      "compliance": {
+        "value": "100%",
+        "label": "barèmes fiscaux et sociaux locaux"
+      },
+      "languages": {
+        "value": "FR/EN",
+        "label": "bilingue de bout en bout"
+      },
+      "selfService": {
+        "value": "24/7",
+        "label": "self-service pour vos employés"
+      }
+    }
+  },
+  "modules": {
+    "title": "Tout le cycle de vie de vos employés",
+    "subtitle": "Chaque module est conçu pour fonctionner seul et devient plus puissant combiné aux autres.",
+    "items": {
+      "employees": {
+        "title": "Dossiers employés",
+        "desc": "Fiches complètes, contrats, matricules automatiques, photos, personnes à charge et contacts d'urgence."
+      },
+      "payroll": {
+        "title": "Paie & bulletins",
+        "desc": "Cycles mensuels, variables, régularisations rétroactives, soldes de tout compte et saisies-arrêts."
+      },
+      "leaves": {
+        "title": "Congés & absences",
+        "desc": "Demandes, validations, soldes acquis/pris calculés automatiquement, périodes d'acquisition."
+      },
+      "time": {
+        "title": "Temps & présences",
+        "desc": "Feuilles de temps par période, validation hiérarchique, rejets motivés."
+      },
+      "recruitment": {
+        "title": "Recrutement",
+        "desc": "Offres, candidatures, conversion candidat → employé et parcours d'onboarding."
+      },
+      "trainings": {
+        "title": "Formations & GPEC",
+        "desc": "Catalogue, demandes, budgets de formation, compétences et évaluations de performance."
+      },
+      "expenses": {
+        "title": "Frais & missions",
+        "desc": "Notes de frais avec justificatifs, ordres de mission et circuit d'approbation."
+      },
+      "medical": {
+        "title": "Médical & HSE",
+        "desc": "Visites médicales, certificats d'aptitude et suivi santé-sécurité."
+      }
+    },
+    "kicker": "Le produit"
+  },
+  "roles": {
+    "title": "Chacun voit exactement ce dont il a besoin",
+    "subtitle": "Un compte = un espace. Pas de menus inutiles, pas de données exposées à la mauvaise personne.",
+    "items": {
+      "employee": {
+        "title": "Employé",
+        "desc": "Self-service : bulletins, congés, notes de frais, profil et photo sans passer par les RH."
+      },
+      "hrAdmin": {
+        "title": "AdminRH",
+        "desc": "Pilote tout l'opérationnel : dossiers, contrats, congés, recrutement, validation de paie."
+      },
+      "payrollManager": {
+        "title": "Gestionnaire de paie",
+        "desc": "Cycles, variables, barèmes, déclarations et documents un espace 100% paie."
+      },
+      "superAdmin": {
+        "title": "Super Admin",
+        "desc": "Gouvernance : comptes de gestion, attribution des rôles, audit et supervision."
+      }
+    },
+    "kicker": "Les accès"
+  },
+  "compare": {
+    "title": "Pourquoi pas une plateforme globale ?",
+    "subtitle": "Comparaison honnête. Les plateformes internationales sont excellentes pour d'autres marchés.",
+    "colFeature": "Ce qui compte ici",
+    "colUs": "KSM HRM",
+    "colGlobal": "Plateformes globales",
+    "colLocal": "Tableurs & outils locaux",
+    "rows": {
+      "localPayroll": "Paie Cameroun / CEMAC native",
+      "cnps": "CNPS, IRPP, CAC/CFC intégrés",
+      "momo": "Salaires par Mobile Money",
+      "xaf": "XAF natif, sans conversion",
+      "bilingual": "Bilingue FR/EN complet",
+      "selfService": "Self-service employé",
+      "roleSpaces": "Espace dédié par rôle",
+      "hrSuite": "Suite RH complète (au-delà de la paie)",
+      "localContext": "Ancré Cameroun / CEMAC"
+    },
+    "partialGlobal": "Rare ou via partenaires",
+    "partialLocal": "Manuel, risque d'erreurs",
+    "legend": "Comparaison fonctionnelle générale, établie à partir des offres publiques des catégories citées.",
+    "kicker": "Le choix"
+  },
+  "why": {
+    "title": "Ce qui rend KSM HRM différent",
+    "items": {
+      "local": {
+        "title": "Conçu pour la réglementation locale",
+        "desc": "Les barèmes, plafonds et déclarations ne sont pas des plugins : ils sont le socle du moteur de paie."
+      },
+      "clarity": {
+        "title": "Un rôle, un espace, zéro confusion",
+        "desc": "Employé, AdminRH, Paie, Super Admin : chacun a son interface, ses permissions, son périmètre."
+      },
+      "trust": {
+        "title": "Vos données restent les vôtres",
+        "desc": "Architecture multi-tenant isolée, audit complet des actions sensibles, contrôle des accès à chaque requête."
+      }
+    },
+    "kicker": "La différence"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": {
+      "q1": {
+        "q": "Comment mes employés reçoivent-ils leurs accès ?",
+        "a": "L'AdminRH crée le dossier employé ; l'employé reçoit ses identifiants par email et change son mot de passe à la première connexion. Les comptes de gestion sont remis en main propre par le Super Admin."
+      },
+      "q2": {
+        "q": "Un employé peut-il gérer ses congés, frais et profil lui-même ?",
+        "a": "Oui. Chaque employé dispose d'un espace self-service : demandes de congé, notes de frais, mise à jour du profil et de la photo, sans passer par les RH."
+      },
+      "q3": {
+        "q": "Mes données sont-elles en sécurité ?",
+        "a": "Chaque organisation est isolée (multi-tenant), les accès passent par des permissions vérifiées à chaque requête, et les actions sensibles sont journalisées dans un audit consultable."
+      },
+      "q4": {
+        "q": "La plateforme est-elle disponible en anglais ?",
+        "a": "Oui, l'interface est intégralement bilingue français / anglais ; chaque utilisateur choisit sa langue."
+      },
+      "q5": {
+        "q": "Comment migrer depuis Excel ou un autre outil ?",
+        "a": "Un import guidé (CSV) permet de reprendre vos employés et données RH. Votre historique reste consultable dès le départ."
+      }
+    },
+    "kicker": "Questions"
+  },
+  "cta": {
+    "title": "Prêt à moderniser votre RH ?",
+    "subtitle": "Connectez-vous à votre espace, ou contactez-nous pour ouvrir celui de votre organisation.",
+    "button": "Se connecter",
+    "secondary": "Voir les fonctionnalités"
+  },
+  "footer": {
+    "tagline": "La gestion RH pour le Cameroun et la CEMAC.",
+    "product": "Produit",
+    "linkFeatures": "Fonctionnalités",
+    "linkPayroll": "Paie",
+    "linkCompare": "Comparer",
+    "account": "Compte",
+    "linkLogin": "Se connecter",
+    "copyright": "© {year} KSM Human Ressource Management. Tous droits réservés."
+  },
+  "screens": {
+    "chrome": "ksm-hrm · Paie",
+    "employees": {
+      "kicker": "Dossiers",
+      "title": "Employés",
+      "caption": "Le répertoire : photo, matricule, poste, statut.",
+      "colName": "Nom",
+      "colMatricule": "Matricule",
+      "colDept": "Département",
+      "colStatus": "Statut",
+      "active": "Actif"
+    },
+    "leave": {
+      "kicker": "Congés",
+      "title": "Demandes de congé",
+      "colEmp": "Employé",
+      "colType": "Type",
+      "colPeriod": "Période",
+      "colStatus": "Statut",
+      "pending": "En attente",
+      "approved": "Approuvé",
+      "annual": "Congé annuel",
+      "sick": "Maladie",
+      "special": "Événement familial",
+      "caption": "Demandes, validations et soldes acquis — au même endroit."
+    },
+    "training": {
+      "kicker": "Formations",
+      "title": "Nouvelle formation",
+      "action": "Créer la formation",
+      "f1": "Intitulé",
+      "v1": "Sécurité chantier — niveau 2",
+      "f2": "Catégorie",
+      "v2": "HSE",
+      "f3": "Période",
+      "v3": "12 → 14 juil. 2026",
+      "f4": "Budget",
+      "v4": "450 000 XAF",
+      "f5": "Participants",
+      "v5": "18 employés",
+      "caption": "Créez une formation, fixez le budget, inscrivez les équipes."
+    }
+  },
+  "tour": {
+    "kicker": "En images",
+    "title": "Le produit, écran par écran",
+    "subtitle": "Pas de promesses abstraites — les vraies pages que vos équipes utilisent au quotidien."
+  }
+}

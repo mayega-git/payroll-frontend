@@ -1,0 +1,23 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-10 : Approuver ou rejeter un congé
+
+|Manager : Système HRM|
+start
+:Consulter la demande;
+if (Demande en attente ?) then (oui)
+else (non)
+  :Signaler : demande déjà traitée;
+  stop
+endif
+if (Approuver ?) then (oui)
+  :Approuver la demande;
+  :Débiter le solde de congés;
+else (non)
+  :Rejeter avec un commentaire
+  (solde inchangé);
+endif
+|Employé : Système HRM|
+:Consulter la décision;
+stop
+@enduml

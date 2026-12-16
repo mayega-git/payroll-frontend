@@ -1,0 +1,142 @@
+{
+  "status": {
+    "DRAFT": "Draft",
+    "SUBMITTED": "Submitted",
+    "VALIDATED": "Validated",
+    "REJECTED": "Rejected"
+  },
+  "hours": {
+    "normales": "Regular hours",
+    "supplementaires": "Overtime hours",
+    "nuit": "Night hours",
+    "weekend": "Weekend hours",
+    "absences": "Unjustified absences",
+    "total": "Total hours"
+  },
+  "admin": {
+    "title": "Time & Attendance",
+    "consoleTitle": "Time & attendance management",
+    "subtitle": "Consolidate the organization's hours for payroll.",
+    "period": "Period",
+    "empty": "No timesheet for this period.",
+    "emptyFiltered": "No timesheet in this category.",
+    "searchPlaceholder": "Search an employee, a matricule…",
+    "viewDetail": "View detail",
+    "filters": {
+      "toValidate": "To validate",
+      "rejected": "Rejected",
+      "all": "All"
+    },
+    "kpi": {
+      "toValidate": "To validate",
+      "toValidateSub": "submitted timesheets",
+      "validated": "Validated",
+      "validatedSub": "counted in payroll",
+      "totalHours": "Total hours",
+      "totalHoursSub": "period total",
+      "rejected": "Rejected",
+      "rejectedSub": "to be corrected by employee",
+      "absences": "Absences",
+      "absencesSub": "unjustified (deducted)"
+    },
+    "columns": {
+      "employee": "Employee",
+      "normales": "Regular",
+      "supp": "OT",
+      "nuit": "Night",
+      "weekend": "WE",
+      "absences": "Abs.",
+      "total": "Total",
+      "status": "Status",
+      "actions": "Actions"
+    }
+  },
+  "my": {
+    "title": "My time",
+    "subtitle": "Declare your hours, track their approval and their impact on your pay.",
+    "new": "New entry",
+    "empty": "No entry for this period.",
+    "noEmployee": "No employee record linked to your account. Contact your HR admin.",
+    "period": "Period",
+    "units": {
+      "hours": "h",
+      "days": "d"
+    },
+    "hero": {
+      "label": "Declared total",
+      "noEntry": "No entry for {period}",
+      "noEntryHint": "Create your time entry for this month.",
+      "submit": "Submit for approval",
+      "submitSuccess": "Timesheet submitted for approval",
+      "draftHint": "Draft — remember to submit it for approval.",
+      "submittedHint": "Awaiting your manager's approval.",
+      "validatedHint": "Approved — included in your pay.",
+      "rejectedHint": "Rejected by your manager. See the reason below."
+    },
+    "kpis": {
+      "total": "Total hours",
+      "totalHint": "All categories combined",
+      "overtime": "Overtime hours",
+      "overtimeHint": "Uplifted per labour law",
+      "premium": "Premium hours",
+      "premiumHint": "Night + weekend / holiday",
+      "absences": "Unjustified absences",
+      "absencesHint": "Deducted from salary"
+    },
+    "composition": {
+      "title": "Hours breakdown",
+      "empty": "No hours declared for this period."
+    },
+    "trend": {
+      "title": "Trend — last 6 months",
+      "empty": "No history yet."
+    },
+    "payImpact": {
+      "title": "Impact on your pay",
+      "subtitle": "Once your timesheet is approved, these items automatically feed the payroll calculation.",
+      "overtimeDay": "Overtime (day)",
+      "overtimeNight": "Night hours",
+      "overtimeWeekend": "Weekend / holiday hours",
+      "absences": "Unjustified absences",
+      "pending": "Awaiting approval — the pay impact is not final yet.",
+      "validated": "Approved — included in this month's pay.",
+      "none": "No variable items to carry to payroll this month."
+    },
+    "history": {
+      "title": "History",
+      "period": "Period",
+      "total": "Total",
+      "overtime": "Overtime",
+      "absences": "Absences",
+      "status": "Status",
+      "empty": "No timesheet over the recent period."
+    }
+  },
+  "new": {
+    "title": "New time entry",
+    "subtitle": "Fill in your hours for the month. Cameroon public holidays are shown for reference.",
+    "fields": {
+      "periode": "Period (month)"
+    },
+    "submit": "Save draft",
+    "success": "Entry saved",
+    "holidaysHint": "Public holidays this month: {count}"
+  },
+  "detail": {
+    "title": "Time entry",
+    "actions": {
+      "submit": "Submit",
+      "validate": "Validate",
+      "reject": "Reject"
+    },
+    "submitSuccess": "Timesheet submitted",
+    "validateSuccess": "Timesheet validated",
+    "rejectSuccess": "Timesheet rejected",
+    "breakdown": "Hours breakdown",
+    "rejectionComment": "Rejection reason",
+    "rejectionCommentPlaceholder": "Explain why you are rejecting…",
+    "rejectionCommentRequired": "Rejection reason is required.",
+    "rejectConfirmTitle": "Reject this timesheet?",
+    "rejectConfirmDescription": "The employee will be notified and can view the reason."
+  }
+}

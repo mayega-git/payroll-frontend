@@ -1,0 +1,17 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-14 : S'inscrire à une formation
+
+|Employé : Système HRM|
+start
+:Consulter les formations disponibles;
+:Choisir une formation et s'inscrire;
+:Enregistrer l'inscription (Inscrit);
+:Suivre la formation;
+|DRH : Système HRM|
+:Ajouter la note d'évaluation
+et l'attestation;
+|Employé : Système HRM|
+:Consulter la note et l'attestation;
+stop
+@enduml

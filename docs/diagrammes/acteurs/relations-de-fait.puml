@@ -1,0 +1,41 @@
+@startuml
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam RoundCorner 24
+skinparam ArrowColor black
+skinparam rectangle {
+  BackgroundColor #7ACFF5
+  BorderColor black
+}
+title Relations de fait entre rôles (permissions hrm:*), sans héritage déclaré
+
+rectangle "HR_ADMIN (Admin RH)\n55 permissions" as ADMIN
+rectangle "SUPER_ADMIN\n55 permissions" as SUPER
+rectangle "HR_DIRECTOR (DRH)\n27" as DRH
+rectangle "MANAGER\n21" as MGR
+rectangle "EMPLOYEE\n20" as EMP
+rectangle "HR_CONTROLLER\n19" as CTRL
+rectangle "PAYROLL_MANAGER\n13" as PM
+rectangle "RECRUITER\n11" as REC
+rectangle "ACCOUNTANT\n6" as ACC
+rectangle "OCCUPATIONAL_DOCTOR\n5" as DOC
+rectangle "PAYROLL_ADMIN\n3" as PA
+
+SUPER - ADMIN : même ensemble hrm:*
+DRH .up.> ADMIN
+MGR .up.> ADMIN
+EMP .up.> ADMIN
+CTRL .up.> ADMIN
+PM .up.> ADMIN
+REC .up.> ADMIN
+ACC .up.> ADMIN
+DOC .up.> ADMIN
+PA .up.> ADMIN
+
+legend bottom
+  Flèche pointillée : "toutes les permissions hrm:* du rôle
+  figurent aussi dans HR_ADMIN" (constat calculé, pas un héritage).
+  Aucune autre inclusion n'existe entre les rôles.
+end legend
+@enduml

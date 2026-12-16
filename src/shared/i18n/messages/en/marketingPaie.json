@@ -1,0 +1,161 @@
+{
+  "nav": {
+    "wordmark": "KSM Payroll",
+    "engine": "Engine",
+    "compliance": "Compliance",
+    "screen": "The product",
+    "faq": "FAQ",
+    "login": "Sign in"
+  },
+  "hero": {
+    "kicker": "Payroll · Cameroon / CEMAC",
+    "title1": "Cameroonian payroll,",
+    "titleAccent": "computed right.",
+    "title2": "Every time.",
+    "subtitle": "A payroll engine that speaks CNPS, IRPP, CAC and CFC. Every payslip is computed to local regulation, then paid by bank transfer or Mobile Money — no side spreadsheet."
+  },
+  "stats": {
+    "compliance": {
+      "value": "100%",
+      "label": "local CNPS & tax schedules"
+    },
+    "channels": {
+      "value": "MoMo",
+      "label": "bank transfer or Mobile Money"
+    },
+    "languages": {
+      "value": "FR/EN",
+      "label": "bilingual, salaries in XAF"
+    }
+  },
+  "engine": {
+    "kicker": "The engine",
+    "title": "From gross to net, by the book",
+    "subtitle": "Schedules, ceilings and rates aren't options — they're the core of the calculation. Every payslip itemises the bases and amounts applied.",
+    "flow": {
+      "gross": "Gross salary",
+      "cnps": "− CNPS",
+      "irpp": "− IRPP",
+      "cacCfc": "− CAC / CFC",
+      "net": "Net pay"
+    },
+    "foot": "Schedules and ceilings kept up to date — your payslips follow the law."
+  },
+  "compliance": {
+    "kicker": "Local compliance",
+    "title": "Payroll that speaks your regulation",
+    "subtitle": "Global platforms treat Cameroon as an exception. Here, it's the heart of the product.",
+    "items": {
+      "cnps": {
+        "title": "Native CNPS",
+        "desc": "Contributions computed to the ceilings and rates in force, ready for your filings."
+      },
+      "tax": {
+        "title": "IRPP, CAC, CFC built in",
+        "desc": "Local tax schedules applied automatically to every payslip, no parallel spreadsheet."
+      },
+      "momo": {
+        "title": "Mobile Money payout",
+        "desc": "MTN MoMo, Orange Money or bank transfer: each employee is paid on their own channel."
+      },
+      "retro": {
+        "title": "Retroactive adjustments",
+        "desc": "Back-pay recomputed cleanly over past periods, traced in the history."
+      },
+      "settlement": {
+        "title": "Final settlements",
+        "desc": "Departures handled end to end: pro rata, unused leave, exit documents."
+      }
+    }
+  },
+  "screenSection": {
+    "kicker": "In pictures",
+    "title": "The screen where payroll is computed",
+    "subtitle": "No abstract promise - the real payroll-run screen your teams use.",
+    "caption": "Employees × gross → contributions → net, in one cycle."
+  },
+  "screen": {
+    "chrome": "ksm-payroll · Cycle",
+    "kicker": "Payroll space",
+    "title": "Payroll cycle — June 2026",
+    "status": "Calculation done",
+    "colEmployee": "Employee",
+    "colGross": "Gross",
+    "colCnps": "CNPS",
+    "colTax": "IRPP",
+    "colNet": "Net pay",
+    "totalLabel": "Net total · 128 employees"
+  },
+  "why": {
+    "kicker": "The difference",
+    "title": "Why KSM Payroll",
+    "items": {
+      "local": {
+        "title": "Built for local regulation",
+        "desc": "Schedules, ceilings and filings are the foundation of the engine, not plugins bolted on later."
+      },
+      "autonomous": {
+        "title": "Standalone or with HR",
+        "desc": "Standalone payroll mode: import your employees and run cycles. Or connect it to KSM HRM to share records."
+      },
+      "audit": {
+        "title": "Traceable and secure",
+        "desc": "Every calculation is itemised and logged. Access via verified permissions, data isolated per organisation."
+      }
+    }
+  },
+  "faq": {
+    "kicker": "Questions",
+    "title": "Frequently asked",
+    "items": {
+      "q1": {
+        "q": "Is payroll really compliant with Cameroonian regulation?",
+        "a": "Yes. IRPP, CAC, CFC schedules and CNPS contributions are built into the engine and kept up to date. Every payslip details the bases, rates and amounts applied."
+      },
+      "q2": {
+        "q": "Can payroll be used without the HR module?",
+        "a": "Yes. KSM Payroll runs in standalone mode: import your employees (CSV) and run cycles, without enabling the rest."
+      },
+      "q3": {
+        "q": "How are salaries paid out?",
+        "a": "Per employee: MTN Mobile Money, Orange Money or bank transfer. The payment channel is stored on each record."
+      },
+      "q4": {
+        "q": "How do I migrate from Excel or another tool?",
+        "a": "A guided import (CSV) brings in your employees and payroll items. Your history stays available from the first cycle."
+      },
+      "q5": {
+        "q": "Is the platform available in English?",
+        "a": "Yes, the interface is fully bilingual French / English; each user picks their language."
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to make payroll dependable?",
+    "subtitle": "Sign in to your workspace, or contact us to open one for your organisation.",
+    "button": "Sign in",
+    "secondary": "See the engine"
+  },
+  "footer": {
+    "tagline": "The payroll engine for Cameroon and CEMAC.",
+    "copyright": "© {year} KSM Human Ressource Management. All rights reserved.",
+    "product": "Product",
+    "account": "Account",
+    "linkEngine": "The engine",
+    "linkCompliance": "Compliance",
+    "linkLogin": "Sign in"
+  },
+  "livePayslip": {
+    "title": "Payslip",
+    "ref": "№ 2026-06 · MUFID Union",
+    "gross": "Gross salary",
+    "cnps": "CNPS (PVID 4.2%)",
+    "irpp": "IRPP",
+    "cacCfc": "CAC · CFC",
+    "net": "Net pay",
+    "momo": "MTN MoMo transfer",
+    "sent": "Sent",
+    "badge": "CNPS compliant",
+    "caption": "Computed, compliant, sent — without leaving the screen."
+  }
+}

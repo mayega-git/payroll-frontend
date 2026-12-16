@@ -1,0 +1,162 @@
+{
+  "title": "Compétences",
+  "subtitle": "Référentiel, cartographie et plans de développement.",
+  "kpi": {
+    "totalSkills": "Compétences",
+    "totalEvaluated": "Évaluées",
+    "rareSkills": "Compétences rares",
+    "averageScore": "Score moyen"
+  },
+  "kpiSub": {
+    "categories": "{count} catégories",
+    "perEmployee": "{ratio} par employé",
+    "lessThan3": "< 3 experts internes",
+    "scale": "sur 5"
+  },
+  "filters": {
+    "all": "Toutes",
+    "uncategorized": "Sans catégorie"
+  },
+  "cartography": {
+    "title": "Cartographie · Top compétences",
+    "subtitle": "Couverture & niveau moyen",
+    "empty": "Aucune compétence dans le référentiel.",
+    "employeesShort": "{count} évalués",
+    "level": "niveau"
+  },
+  "experts": {
+    "title": "Experts internes ★★★★★",
+    "empty": "Aucun expert pour le moment."
+  },
+  "gap": {
+    "title": "Analyse des écarts",
+    "subtitle": "Cible vs niveau atteint",
+    "empty": "Aucun écart à signaler.",
+    "columns": {
+      "skill": "Compétence",
+      "category": "Catégorie",
+      "target": "Cible",
+      "actual": "Actuel",
+      "gap": "Écart",
+      "toTrain": "À former",
+      "evaluated": "Évalués"
+    }
+  },
+  "skillTabs": {
+    "cartography": "Cartographie",
+    "list": "Référentiel",
+    "gap": "Écarts"
+  },
+  "mine": {
+    "title": "Mes compétences",
+    "subtitle": "Votre profil de compétences, vos niveaux et vos axes de progression.",
+    "empty": "Aucune compétence évaluée pour le moment. Votre manager renseignera votre profil.",
+    "noEmployee": "Aucune fiche employé associée à votre compte. Contactez votre administrateur RH.",
+    "met": "Atteint",
+    "matrixTitle": "Matrice de compétences",
+    "skillCount": "{count} compétence(s)",
+    "gapTitle": "Axes de progression",
+    "gapSubtitle": "Compétences sous le niveau attendu — à renforcer (formation, accompagnement).",
+    "assessedHint": "Vos niveaux sont évalués par votre manager / la RH lors des entretiens. La barre indique le niveau actuel ; le repère cerclé marque le niveau attendu.",
+    "kpi": {
+      "count": "Compétences",
+      "avg": "Niveau moyen",
+      "mastered": "Maîtrisées",
+      "gaps": "À renforcer"
+    },
+    "hero": {
+      "proficiency": "Niveau de maîtrise global",
+      "readiness": "Compétences au niveau attendu",
+      "readinessHint": "{mastered} sur {total} compétences atteignent la cible",
+      "lastEval": "Dernière évaluation",
+      "skillsAssessed": "Compétences évaluées"
+    }
+  },
+  "list": {
+    "title": "Référentiel",
+    "empty": "Aucune compétence définie.",
+    "columns": {
+      "name": "Compétence",
+      "category": "Catégorie",
+      "evaluated": "Évalués",
+      "average": "Niveau moyen"
+    }
+  },
+  "new": {
+    "title": "Ajouter une compétence",
+    "subtitle": "Enrichissez le référentiel de compétences de l'organisation.",
+    "submit": "Créer la compétence",
+    "success": "Compétence créée.",
+    "sectionTitle": "Informations sur la compétence",
+    "sectionSubtitle": "Le nom doit être unique (la casse n'est pas prise en compte).",
+    "duplicate": "Une compétence portant ce nom existe déjà.",
+    "minLength": "Au moins {min} caractères.",
+    "fields": {
+      "name": "Nom de la compétence",
+      "namePlaceholder": "Ex. React Native, Négociation commerciale, Gestion de projet",
+      "nameHint": "Nom clair et concis, réutilisable pour plusieurs collaborateurs.",
+      "categorie": "Catégorie",
+      "categoriePlaceholder": "Ex. Technique, Management, Soft skills",
+      "categoryHint": "Regroupe les compétences pour la cartographie et l'analyse des écarts.",
+      "description": "Description",
+      "descriptionPlaceholder": "Décrivez la compétence, son périmètre et ce qu'elle recouvre."
+    },
+    "preview": {
+      "title": "Aperçu",
+      "empty": "Saisissez un nom pour prévisualiser.",
+      "uncategorized": "Sans catégorie"
+    },
+    "scale": {
+      "title": "Échelle de maîtrise",
+      "subtitle": "Niveaux utilisés lors des évaluations.",
+      "l1": "Notions — découverte de la compétence",
+      "l2": "Débutant — pratique encadrée",
+      "l3": "Autonome — pratique courante en autonomie",
+      "l4": "Confirmé — maîtrise approfondie, peut accompagner",
+      "l5": "Expert — référent, transmet et fait évoluer la pratique"
+    },
+    "tips": {
+      "title": "Bonnes pratiques",
+      "t1": "Privilégiez un nom orienté savoir-faire plutôt qu'un outil isolé.",
+      "t2": "Réutilisez les catégories existantes pour une cartographie cohérente.",
+      "t3": "Évitez les doublons : vérifiez le référentiel avant de créer."
+    }
+  },
+  "detail": {
+    "back": "Retour",
+    "subtitlePage": "Fiche détaillée de la compétence",
+    "categorie": "Catégorie",
+    "description": "Description",
+    "employees": "Évalués",
+    "averageActual": "Niveau moyen",
+    "averageTarget": "Cible moyenne",
+    "experts": "Experts (niveau 5)",
+    "masteryTitle": "Maîtrise moyenne vs cible",
+    "gapLabel": "Écart",
+    "mastered": "{met} sur {total} au niveau attendu",
+    "targetMarker": "Cible",
+    "distributionTitle": "Distribution des niveaux",
+    "distributionSub": "Nombre de collaborateurs par niveau actuel",
+    "evaluationsTitle": "Toutes les évaluations",
+    "evaluationsEmpty": "Aucun employé évalué sur cette compétence.",
+    "addAssessment": "Évaluer un employé",
+    "addSuccess": "Évaluation enregistrée.",
+    "columns": {
+      "employee": "Employé",
+      "actual": "Niveau actuel",
+      "target": "Cible",
+      "gap": "Écart",
+      "date": "Évaluée le"
+    }
+  },
+  "assessment": {
+    "title": "Évaluation de compétence",
+    "fields": {
+      "employee": "Employé",
+      "skill": "Compétence",
+      "actual": "Niveau actuel (1-5)",
+      "target": "Niveau attendu (1-5)",
+      "date": "Date d'évaluation"
+    }
+  }
+}

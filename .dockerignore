@@ -1,0 +1,16 @@
+node_modules
+.next
+.git
+.github
+npm-debug.log*
+*.log
+dump.rdb
+.env
+.env.*
+*.local.*
+comptes-*.txt
+start-stack.txt
+outputs
+README.md
+modif.txt
+tsconfig.tsbuildinfo

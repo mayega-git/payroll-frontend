@@ -1,0 +1,42 @@
+# TODO : adapter `if:` et `MIROIR` une fois le nouveau depot GitHub cree pour payroll-frontend.
+
+name: Recopie vers le miroir yowyob
+
+on:
+  push:
+    branches: [main, master]
+
+concurrency:
+  group: miroir-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  recopier:
+    if: github.repository == 'mayega-git/payroll-frontend'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      MIROIR: yowyob/payroll-frontend
+    steps:
+      - name: Recuperer l historique complet
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+
+      - name: Preparer la cle de recopie
+        env:
+          CLE: ${{ secrets.MIROIR_DEPLOY_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$CLE" > ~/.ssh/miroir
+          chmod 600 ~/.ssh/miroir
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Pousser la branche vers le miroir
+        env:
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/miroir -o IdentitiesOnly=yes
+        run: |
+          git push --force "git@github.com:${MIROIR}.git" \
+            "HEAD:refs/heads/${{ github.ref_name }}"
+          echo "branche ${{ github.ref_name }} recopiee vers ${MIROIR}"

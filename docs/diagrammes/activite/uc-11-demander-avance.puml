@@ -1,0 +1,20 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-11 : Demander une avance sur salaire
+
+|Employé : Système HRM|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Employé : Système HRM|
+start
+:Saisir le montant, le nombre
+d'échéances et le motif;
+if (Cumul des prêts sous le plafond ?) then (oui)
+else (non)
+  :Signaler : plafond dépassé;
+  stop
+endif
+:Enregistrer la demande (En attente);
+:Suivre la demande;
+stop
+@enduml

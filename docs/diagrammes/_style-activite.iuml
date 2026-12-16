@@ -1,0 +1,22 @@
+' Style commun des diagrammes d'activité : couloirs verticaux, actions arrondies
+' bleu clair bordées de noir, noeud initial plein, noeud final en cible.
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam wrapWidth 190
+skinparam RoundCorner 24
+skinparam ArrowColor black
+skinparam ArrowThickness 1
+skinparam ActivityBackgroundColor #7ACFF5
+skinparam ActivityBorderColor black
+skinparam ActivityBorderThickness 1
+skinparam ActivityStartColor black
+skinparam ActivityStopColor black
+skinparam ActivityEndColor black
+skinparam ActivityDiamondBackgroundColor white
+skinparam ActivityDiamondBorderColor black
+skinparam SwimlaneBorderColor black
+skinparam SwimlaneBorderThickness 2
+skinparam SwimlaneTitleFontSize 13
+skinparam SwimlaneTitleFontStyle bold

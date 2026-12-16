@@ -1,0 +1,31 @@
+{
+  "title": "An error occurred",
+  "unauthorized": "Your session has expired. Please sign in again.",
+  "forbidden": "You do not have permission to perform this action.",
+  "organizationContextRequired": "Please select an organization to continue.",
+  "serviceNotSubscribed": "The HR module is not enabled for this organization.",
+  "duplicateEmployee": "An employee with this identity already exists.",
+  "employeeNotFound": "Employee not found.",
+  "insufficientLeaveBalance": "Insufficient leave balance.",
+  "payrollAlreadyExists": "A payroll run already exists for this period.",
+  "illegalStateTransition": "This action is no longer available. The page will be refreshed.",
+  "loanCeilingExceeded": "Loan ceiling exceeded.",
+  "activeContractExists": "This employee already has an active contract.",
+  "validationError": "Some fields contain errors.",
+  "fieldRequired": "This field is required.",
+  "unknown": "An unexpected error occurred. Retry or contact support.",
+  "forgotPasswordHint": "Contact your administrator to reset your password.",
+  "login": {
+    "invalidCredentials": "Incorrect email address or password.",
+    "tooManyAttempts": "Too many sign-in attempts. Wait a few minutes before trying again.",
+    "emailNotVerified": "Your email address is not verified yet. Open the link we emailed you, then sign in again.",
+    "identityReminder": "Sign in with your @yowyob.com identifier: we have just emailed it to you.",
+    "noAccess": "This account has no access to any workspace. Ask your organization to invite you.",
+    "spaceDisabled": "This workspace is disabled. Contact its administrator.",
+    "accessDenied": "You do not have access to this workspace.",
+    "serviceUnavailable": "The sign-in service is not responding. Try again in a moment.",
+    "selectionExpired": "Your workspace selection has expired. Please sign in again.",
+    "mfaInvalidCode": "Incorrect or expired code. Check it and try again.",
+    "mfaExpired": "The time to enter the code has run out. Sign in again to receive a new one."
+  }
+}

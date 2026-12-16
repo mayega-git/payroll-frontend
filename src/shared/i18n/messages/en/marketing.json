@@ -1,0 +1,234 @@
+{
+  "nav": {
+    "features": "Features",
+    "compare": "Compare",
+    "faq": "FAQ",
+    "login": "Sign in",
+    "tour": "Product"
+  },
+  "hero": {
+    "badge": "Human resources · Cameroon / CEMAC",
+    "title1": "Your team's whole",
+    "titleAccent": "HR journey,",
+    "title2": "in one place.",
+    "subtitle": "KSM HRM brings employee records, leave, time, recruitment, training and expenses into one bilingual platform, built for SMEs across Cameroon and CEMAC.",
+    "ctaPrimary": "Sign in",
+    "ctaSecondary": "Explore the platform",
+    "note": "Fully bilingual French / English · Salaries in XAF",
+    "meta": "CNPS · IRPP · CAC / CFC · Mobile Money · XAF"
+  },
+  "stats": {
+    "title": "One platform, your entire HR back office",
+    "items": {
+      "modules": {
+        "value": "12+",
+        "label": "integrated HR modules"
+      },
+      "compliance": {
+        "value": "100%",
+        "label": "local tax & social schedules"
+      },
+      "languages": {
+        "value": "FR/EN",
+        "label": "bilingual end to end"
+      },
+      "selfService": {
+        "value": "24/7",
+        "label": "self-service for your employees"
+      }
+    }
+  },
+  "modules": {
+    "title": "The full employee lifecycle",
+    "subtitle": "Every module works on its own — and gets more powerful combined with the others.",
+    "items": {
+      "employees": {
+        "title": "Employee records",
+        "desc": "Complete files, contracts, automatic staff numbers, photos, dependents and emergency contacts."
+      },
+      "payroll": {
+        "title": "Payroll & payslips",
+        "desc": "Monthly runs, variables, retroactive adjustments, final settlements and garnishments."
+      },
+      "leaves": {
+        "title": "Leave & absences",
+        "desc": "Requests, approvals, accrued/taken balances computed automatically, accrual periods."
+      },
+      "time": {
+        "title": "Time & attendance",
+        "desc": "Timesheets per period, managerial approval, motivated rejections."
+      },
+      "recruitment": {
+        "title": "Recruitment",
+        "desc": "Job offers, applications, candidate-to-employee conversion and onboarding journeys."
+      },
+      "trainings": {
+        "title": "Training & skills",
+        "desc": "Catalog, requests, training budgets, skills management and performance reviews."
+      },
+      "expenses": {
+        "title": "Expenses & missions",
+        "desc": "Expense reports with receipts, mission orders and approval workflows."
+      },
+      "medical": {
+        "title": "Medical & HSE",
+        "desc": "Medical visits, fitness certificates and health & safety tracking."
+      }
+    },
+    "kicker": "The product"
+  },
+  "roles": {
+    "title": "Everyone sees exactly what they need",
+    "subtitle": "One account = one workspace. No useless menus, no data exposed to the wrong person.",
+    "items": {
+      "employee": {
+        "title": "Employee",
+        "desc": "Self-service: payslips, leave, expenses, profile and photo — without going through HR."
+      },
+      "hrAdmin": {
+        "title": "HR Admin",
+        "desc": "Runs all operations: records, contracts, leave, recruitment, payroll validation."
+      },
+      "payrollManager": {
+        "title": "Payroll Manager",
+        "desc": "Runs, variables, schedules, filings and documents — a 100% payroll workspace."
+      },
+      "superAdmin": {
+        "title": "Super Admin",
+        "desc": "Governance: management accounts, role assignment, audit and supervision."
+      }
+    },
+    "kicker": "Access"
+  },
+  "compare": {
+    "title": "Why not a global platform?",
+    "subtitle": "An honest comparison. International platforms are excellent — for other markets.",
+    "colFeature": "What matters here",
+    "colUs": "KSM HRM",
+    "colGlobal": "Global platforms",
+    "colLocal": "Spreadsheets & local tools",
+    "rows": {
+      "localPayroll": "Native Cameroon / CEMAC payroll",
+      "cnps": "CNPS, IRPP, CAC/CFC built in",
+      "momo": "Salaries via Mobile Money",
+      "xaf": "Native XAF, no conversion",
+      "bilingual": "Fully bilingual FR/EN",
+      "selfService": "Employee self-service",
+      "roleSpaces": "Dedicated workspace per role",
+      "hrSuite": "Full HR suite (beyond payroll)",
+      "localContext": "Anchored in Cameroon / CEMAC"
+    },
+    "partialGlobal": "Rare or via partners",
+    "partialLocal": "Manual, error-prone",
+    "legend": "General functional comparison based on the public offerings of the categories mentioned.",
+    "kicker": "The choice"
+  },
+  "why": {
+    "title": "What makes KSM HRM different",
+    "items": {
+      "local": {
+        "title": "Built for local regulations",
+        "desc": "Schedules, ceilings and filings are not plugins: they are the foundation of the payroll engine."
+      },
+      "clarity": {
+        "title": "One role, one workspace, zero confusion",
+        "desc": "Employee, HR Admin, Payroll, Super Admin: each gets their own interface, permissions and scope."
+      },
+      "trust": {
+        "title": "Your data stays yours",
+        "desc": "Isolated multi-tenant architecture, full audit of sensitive actions, access control on every request."
+      }
+    },
+    "kicker": "The difference"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": {
+      "q1": {
+        "q": "How do my employees get their access?",
+        "a": "The HR admin creates the employee record; the employee receives their credentials by email and changes the password on first sign-in. Management accounts are handed over in person by the Super Admin."
+      },
+      "q2": {
+        "q": "Can an employee manage their own leave, expenses and profile?",
+        "a": "Yes. Every employee gets a self-service space: leave requests, expense claims, profile and photo updates — no need to go through HR."
+      },
+      "q3": {
+        "q": "Is my data secure?",
+        "a": "Each organisation is isolated (multi-tenant), access goes through permissions verified on every request, and sensitive actions are recorded in an auditable log."
+      },
+      "q4": {
+        "q": "Is the platform available in English?",
+        "a": "Yes, the interface is fully bilingual French / English; each user picks their language."
+      },
+      "q5": {
+        "q": "How do I migrate from Excel or another tool?",
+        "a": "A guided CSV import brings in your employees and HR data. Your history stays available from the start."
+      }
+    },
+    "kicker": "Questions"
+  },
+  "cta": {
+    "title": "Ready to modernise your HR?",
+    "subtitle": "Sign in to your workspace, or contact us to open one for your organization.",
+    "button": "Sign in",
+    "secondary": "See the features"
+  },
+  "footer": {
+    "tagline": "HR management for Cameroon and CEMAC.",
+    "product": "Product",
+    "linkFeatures": "Features",
+    "linkPayroll": "Payroll",
+    "linkCompare": "Compare",
+    "account": "Account",
+    "linkLogin": "Sign in",
+    "copyright": "© {year} KSM Human Ressource Management. All rights reserved."
+  },
+  "screens": {
+    "chrome": "ksm-hrm · Payroll",
+    "employees": {
+      "kicker": "Records",
+      "title": "Employees",
+      "caption": "The directory: photo, staff number, role, status.",
+      "colName": "Name",
+      "colMatricule": "Staff no.",
+      "colDept": "Department",
+      "colStatus": "Status",
+      "active": "Active"
+    },
+    "leave": {
+      "kicker": "Leave",
+      "title": "Leave requests",
+      "colEmp": "Employee",
+      "colType": "Type",
+      "colPeriod": "Period",
+      "colStatus": "Status",
+      "pending": "Pending",
+      "approved": "Approved",
+      "annual": "Annual leave",
+      "sick": "Sick leave",
+      "special": "Family event",
+      "caption": "Requests, approvals and accrued balances — in one place."
+    },
+    "training": {
+      "kicker": "Training",
+      "title": "New training",
+      "action": "Create training",
+      "f1": "Title",
+      "v1": "Site safety — level 2",
+      "f2": "Category",
+      "v2": "HSE",
+      "f3": "Period",
+      "v3": "Jul 12 → 14, 2026",
+      "f4": "Budget",
+      "v4": "450,000 XAF",
+      "f5": "Participants",
+      "v5": "18 employees",
+      "caption": "Create a course, set the budget, enroll the teams."
+    }
+  },
+  "tour": {
+    "kicker": "In pictures",
+    "title": "The product, screen by screen",
+    "subtitle": "No abstract promises — the real pages your teams use every day."
+  }
+}

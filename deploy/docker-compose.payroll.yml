@@ -1,0 +1,82 @@
+# Front Payroll (Next.js), deploye par le pipeline dans /home/gi/payroll-front et expose
+# par Traefik sur le domaine que porte DOMAINE dans le .env du serveur.
+#
+# Le navigateur ne parle JAMAIS au noyau : seul ce serveur Next.js le contacte,
+# avec KSM_BASE_URL et son couple KSM_CLIENT_ID / KSM_API_KEY, tires du .env du
+# serveur. Ce .env n'est jamais dans le depot.
+#
+# Deux variables sont posees par le pipeline a chaque deploiement, APP_IMAGE et
+# rien d'autre ; tout le reste est a mettre dans le .env une fois pour toutes.
+# Voir exemple.env.payroll, a cote de ce fichier.
+
+services:
+
+  payroll-front:
+    image: "${APP_IMAGE:?APP_IMAGE requis, le pipeline l ecrit dans le .env}"
+    # Nom fixe, et non le nom que docker compose fabriquerait : le pipeline
+    # verifie apres deploiement que le conteneur de ce nom porte bien l'image
+    # demandee. Il doit rester identique a CONTENEUR dans .gitlab-ci.yml.
+    container_name: payroll-front
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: "0.0.0.0"
+      # Sessions du serveur Next.js (iron-session + cache) : le redis ci-dessous,
+      # prive a ce front.
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3000/ >/dev/null 2>&1 || exit 1"]
+      interval: 20s
+      timeout: 10s
+      retries: 10
+      start_period: 40s
+    labels:
+      - "traefik.enable=true"
+      # Le conteneur touche deux reseaux ; sans cette ligne Traefik choisit au
+      # hasard et peut viser celui ou il n'est pas, ce qui donne un 502.
+      - "traefik.docker.network=${RESEAU_PARTAGE:-yowyob}"
+      - "traefik.http.routers.payroll-front.rule=Host(`${DOMAINE:?DOMAINE requis dans le .env}`)"
+      - "traefik.http.routers.payroll-front.entrypoints=websecure"
+      - "traefik.http.routers.payroll-front.tls=true"
+      - "traefik.http.routers.payroll-front.tls.certresolver=letsencrypt"
+      - "traefik.http.services.payroll-front.loadbalancer.server.port=3000"
+    networks:
+      - interne
+      - partage
+
+  redis:
+    image: redis:8.6.2-alpine
+    # Le serveur de developpement n'a pas d'identifiants permanents du registre :
+    # il ne tire une image que si elle manque.
+    pull_policy: if_not_present
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - payroll-front-redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - interne
+
+volumes:
+  payroll-front-redis-data:
+
+networks:
+  interne:
+    name: payroll-front-net
+  # Le reseau que partagent la passerelle et le noyau. Il s'appelle yowyob sur
+  # le serveur de developpement ; la variable evite d'avoir a editer ce fichier
+  # si le nom differe ailleurs.
+  partage:
+    external: true
+    name: ${RESEAU_PARTAGE:-yowyob}

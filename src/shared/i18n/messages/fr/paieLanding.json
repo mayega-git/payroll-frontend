@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "wordmark": "KSM Paie",
+    "engine": "Moteur",
+    "compliance": "Conformité",
+    "product": "Produit",
+    "faq": "FAQ",
+    "login": "Se connecter"
+  },
+  "edition": "Édition 07 · 2026 — Douala, CEMAC",
+  "hero": {
+    "title": "Du brut au net, <em>tout seul</em>, selon la loi.",
+    "sub": "Un bulletin qui se calcule tout seul : CNPS, IRPP, CAC/CFC, Mobile Money. Chaque retenue justifiée par son article de loi, en XAF, bilingue.",
+    "signin": "Se connecter",
+    "engine": "Voir le moteur"
+  },
+  "arts": {
+    "a1code": "ART. 30", "a1": "Cotisation CNPS salarié — 4,2 %",
+    "a2code": "ART. 81", "a2": "Barème IRPP progressif",
+    "a3code": "ART. 25", "a3": "CAC 10 % de l'IRPP · CFC 1 %"
+  },
+  "tape": {
+    "title": "Bulletin", "ref": "07/2026 · #A-2043",
+    "base": "Salaire de base", "bonus": "Prime de rendement", "transport": "Indemnité transport",
+    "brut": "BRUT", "net": "Net à payer", "stamp": "Mobile Money · réglé en 1 clic"
+  },
+  "engine": {
+    "kick": "La salle des machines",
+    "title": "Du brut au net, calculé étape par étape.",
+    "sub": "Un pipeline déterministe applique la loi locale dans l'ordre — sans tableur, sans rapprochement manuel.",
+    "net": "NET À PAYER",
+    "foot": "Chaque exécution est scellée & auditable — documents signés, historique rétroactif."
+  },
+  "compliance": {
+    "kick": "Conformité locale",
+    "title": "Pensé pour le Cameroun & la zone CEMAC.",
+    "sub": "Les règles que rencontrent réellement les PME — pas un moteur global adapté de force.",
+    "i1t": "CNPS & DIPE", "i1d": "Cotisations sociales et déclarations mensuelles, générées depuis l'exécution.",
+    "i2t": "IRPP progressif", "i2d": "Barèmes et abattements appliqués automatiquement selon le profil.",
+    "i3t": "Mobile Money", "i3d": "Paiement MTN / Orange Money ou virement, rapproché dans le grand livre.",
+    "i4t": "Rétroactif", "i4d": "Changements rétroactifs recalculés et tracés sur les périodes clôturées.",
+    "i5t": "Solde de tout compte", "i5d": "Départs, préavis et indemnités calculés au franc près.",
+    "i6t": "Saisies-arrêts", "i6d": "Ordres appliqués dans les plafonds légaux, retenus dans l'ordre."
+  },
+  "product": {
+    "kick": "Produit",
+    "title": "Une exécution de paie lisible d'un coup d'œil.",
+    "chrome": "ksm-paie · run 07/2026", "sealed": "Scellé",
+    "colEmp": "Salarié", "colGross": "Brut", "colDed": "Retenues", "colNet": "Net", "colStatus": "Statut",
+    "paid": "Payé", "pending": "En attente"
+  },
+  "faq": {
+    "kick": "FAQ", "title": "Questions fréquentes.",
+    "q1": "La loi locale est-elle tenue à jour ?",
+    "a1": "Taux CNPS, barèmes IRPP et CAC/CFC sont des tables versionnées — les mises à jour s'appliquent aux nouvelles exécutions sans toucher aux périodes clôturées.",
+    "q2": "Puis-je payer via Mobile Money ?",
+    "a2": "Oui — les canaux MTN et Orange Money sont natifs, aux côtés du virement, et rapprochés automatiquement.",
+    "q3": "Est-ce bilingue ?",
+    "a3": "Chaque écran et document généré est disponible en français et en anglais, par utilisateur."
+  },
+  "finale": {
+    "kick": "Commencer",
+    "title": "Lancez une paie qui se calcule toute seule.",
+    "signin": "Se connecter", "engine": "Voir le moteur"
+  },
+  "footer": {
+    "tag": "Le moteur de paie des PME de la zone CEMAC. Du brut au net, selon la loi locale.",
+    "product": "Produit", "account": "Compte",
+    "linkEngine": "Moteur", "linkCompliance": "Conformité", "linkProduct": "Produit",
+    "signin": "Se connecter", "forgot": "Mot de passe oublié",
+    "copyright": "© {year} KSM Paie — YowYob. XAF · FR / EN."
+  }
+}

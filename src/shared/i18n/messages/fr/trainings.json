@@ -1,0 +1,195 @@
+{
+  "title": "Formations",
+  "subtitle": "Catalogue de formations et suivi des inscriptions.",
+  "status": {
+    "PLANNED": "Planifiée",
+    "IN_PROGRESS": "En cours",
+    "COMPLETED": "Terminée",
+    "CANCELLED": "Annulée"
+  },
+  "enrollmentStatus": {
+    "ENROLLED": "Inscrit",
+    "COMPLETED": "Validé",
+    "CANCELLED": "Annulée"
+  },
+  "requestStatus": {
+    "PENDING": "En attente d'approbation",
+    "APPROVED": "Approuvée",
+    "REJECTED": "Refusée",
+    "CANCELLED": "Annulée"
+  },
+  "filters": {
+    "all": "Toutes",
+    "planned": "Planifiées",
+    "inProgress": "En cours",
+    "completed": "Terminées",
+    "cancelled": "Annulées"
+  },
+  "kpi": {
+    "active": "Formations actives",
+    "activeSub": "Planifiées + en cours",
+    "inProgress": "En cours",
+    "completed": "Complétées",
+    "enrollments": "Inscriptions",
+    "budget": "Budget (XAF)",
+    "budgetSub": "Sessions actives & terminées"
+  },
+  "catalog": {
+    "title": "Catalogue · Sessions",
+    "empty": "Aucune session de formation.",
+    "emptyFiltered": "Aucune session ne correspond à votre recherche.",
+    "searchPlaceholder": "Rechercher une formation, un organisme…"
+  },
+  "card": {
+    "seats": "Inscrits",
+    "session": "Session",
+    "cost": "Coût",
+    "free": "Gratuit",
+    "durationDays": "{days, plural, one {# jour} other {# jours}}",
+    "seatsCount": "{count, plural, one {# place} other {# places}}"
+  },
+  "enrollments": {
+    "title": "Inscriptions récentes",
+    "empty": "Aucune inscription pour le moment.",
+    "columns": {
+      "employee": "Employé",
+      "training": "Formation",
+      "start": "Démarrage",
+      "status": "Statut"
+    }
+  },
+  "mine": {
+    "title": "Mes formations",
+    "subtitle": "Vos inscriptions, demandes et parcours de formation.",
+    "empty": "Aucune inscription. Parcourez le catalogue pour demander une formation.",
+    "browse": "Parcourir le catalogue",
+    "columns": {
+      "training": "Formation",
+      "dates": "Dates",
+      "status": "Statut"
+    },
+    "kpi": {
+      "upcoming": "À venir",
+      "inProgress": "En cours",
+      "completed": "Terminées",
+      "pendingRequests": "Demandes en attente"
+    },
+    "hero": {
+      "ongoing": "Formation en cours",
+      "upcoming": "Prochaine formation",
+      "none": "Aucune formation programmée",
+      "noneHint": "Parcourez le catalogue pour demander une formation et développer vos compétences.",
+      "startsIn": "Débute dans {count, plural, =1 {# jour} other {# jours}}"
+    },
+    "devStats": {
+      "avgScore": "Note moyenne",
+      "attestations": "Attestations",
+      "completed": "Formations validées",
+      "daysThisYear": "Jours de formation cette année"
+    },
+    "requestsTitle": "Mes demandes",
+    "requestsEmpty": "Aucune demande en cours.",
+    "upcomingTitle": "À venir & en cours",
+    "upcomingEmpty": "Aucune formation programmée.",
+    "completedTitle": "Parcours réalisé",
+    "completedEmpty": "Aucune formation terminée pour le moment.",
+    "motivationLabel": "Motivation",
+    "rejectionLabel": "Motif du refus",
+    "cancelRequest": "Annuler la demande",
+    "cancelRequestSuccess": "Demande annulée.",
+    "score": "Note",
+    "attestation": "Attestation",
+    "downloadAttestation": "Télécharger l'attestation",
+    "noAttestation": "Attestation indisponible",
+    "request": {
+      "cta": "Demander une formation",
+      "title": "Demander une formation",
+      "subtitle": "Choisissez une session ouverte et expliquez votre besoin. Votre manager / la DRH validera.",
+      "sessionLabel": "Session",
+      "sessionPlaceholder": "Sélectionnez une session",
+      "noSession": "Aucune session ouverte aux demandes.",
+      "motivationLabel": "Motivation",
+      "motivationPlaceholder": "Ex. Monter en compétence sur la gestion de projet pour piloter le chantier Q3.",
+      "submit": "Envoyer la demande",
+      "success": "Demande envoyée. En attente d'approbation.",
+      "alreadyRequested": "Demande déjà en cours pour cette session."
+    }
+  },
+  "enroll": "M'inscrire",
+  "enrolled": "Déjà inscrit",
+  "full": "Complète",
+  "enrollSuccess": "Inscription enregistrée.",
+  "new": {
+    "title": "Nouvelle session",
+    "subtitle": "Planifiez une session et ouvrez les inscriptions.",
+    "submit": "Créer la session",
+    "success": "Session créée.",
+    "sections": {
+      "about": "La formation",
+      "schedule": "Calendrier",
+      "logistics": "Logistique & budget",
+      "participants": "Participants obligatoires"
+    },
+    "preview": {
+      "title": "Aperçu de la session",
+      "untitled": "Intitulé de la formation",
+      "duration": "Durée"
+    },
+    "fields": {
+      "intitule": "Intitulé",
+      "intitulePlaceholder": "Ex. Leadership & Management d'équipe",
+      "organisme": "Organisme",
+      "organismePlaceholder": "Ex. IFC Cameroun",
+      "dateDebut": "Date de début",
+      "dateFin": "Date de fin",
+      "cout": "Coût (XAF)",
+      "nbPlaces": "Places disponibles",
+      "lieu": "Lieu",
+      "lieuPlaceholder": "Ex. Douala — Akwa"
+    },
+    "participants": {
+      "hint": "Sélectionnez les employés qui doivent participer : ils seront inscrits et notifiés par e-mail.",
+      "search": "Rechercher un employé…",
+      "empty": "Aucun employé.",
+      "count": "{count} sélectionné(s)"
+    }
+  },
+  "detail": {
+    "back": "Retour",
+    "organisme": "Organisme",
+    "period": "Période",
+    "location": "Lieu",
+    "cost": "Coût",
+    "seats": "Places",
+    "enrollments": "Inscriptions",
+    "enrollmentsEmpty": "Aucune inscription pour cette session.",
+    "actions": {
+      "start": "Démarrer",
+      "complete": "Terminer",
+      "cancel": "Annuler",
+      "enroll": "Inscrire un employé"
+    },
+    "startSuccess": "Session démarrée.",
+    "completeSuccess": "Session terminée.",
+    "cancelSuccess": "Session annulée.",
+    "enrollEmployee": "Inscrire",
+    "columns": {
+      "employee": "Employé",
+      "status": "Statut",
+      "note": "Note",
+      "actions": ""
+    }
+  },
+  "requests": {
+    "title": "Demandes en attente",
+    "empty": "Aucune demande en attente",
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "rejectReason": "Motif du refus",
+    "approveSuccess": "Demande approuvée",
+    "rejectSuccess": "Demande rejetée",
+    "employee": "Employé",
+    "training": "Formation",
+    "status": "Statut"
+  }
+}

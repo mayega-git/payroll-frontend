@@ -1,0 +1,333 @@
+{
+  "list": {
+    "title": "Employees",
+    "subtitle": "Manage your workforce: identities, contracts, dependents and lifecycle.",
+    "new": "New employee",
+    "search": "Search (name, code, email)…",
+    "allDepartments": "All departments",
+    "filters": {
+      "all": "All",
+      "active": "Active",
+      "onLeave": "On leave",
+      "suspended": "Suspended",
+      "terminated": "Terminated"
+    },
+    "columns": {
+      "employee": "Employee",
+      "department": "Department",
+      "matricule": "Code",
+      "hireDate": "Hired",
+      "status": "Status",
+      "categoryEchelon": "Cat. / Step"
+    },
+    "empty": "No employees yet. Click \"New employee\" to get started."
+  },
+  "status": {
+    "ACTIVE": "Active",
+    "ON_LEAVE": "On leave",
+    "SUSPENDED": "Suspended",
+    "TERMINATED": "Terminated"
+  },
+  "contractType": {
+    "CDI": "Permanent",
+    "CDD": "Fixed-term",
+    "STAGE": "Internship",
+    "INTERIM": "Temp"
+  },
+  "contractStatus": {
+    "ACTIVE": "Active",
+    "TRIAL": "Trial",
+    "EXPIRED": "Expired",
+    "TERMINATED": "Terminated",
+    "RENEWED": "Renewed"
+  },
+  "paymentChannel": {
+    "BANK_TRANSFER": "Bank transfer",
+    "MTN_MOBILE_MONEY": "MTN Mobile Money",
+    "ORANGE_MONEY": "Orange Money",
+    "CASH": "Cash"
+  },
+  "leaveType": {
+    "ANNUAL": "Annual leave",
+    "SICK": "Sick leave",
+    "MATERNITY": "Maternity",
+    "PATERNITY": "Paternity",
+    "UNPAID": "Unpaid",
+    "SPECIAL": "Special"
+  },
+  "create": {
+    "title": "Create an employee",
+    "subtitle": "Administrative onboarding for a new team member · generates employee code, initial contract and login account",
+    "sections": {
+      "admin": "Administrative identification",
+      "paiement": "Salary payment method",
+      "dependents": "Dependents (optional)"
+    },
+    "dependents": {
+      "hint": "Add dependents for the income-tax family quotient (IRPP). You can also add them later from the employee profile.",
+      "add": "Add a dependent",
+      "relationship": "Relationship",
+      "relations": {
+        "SPOUSE": "Spouse",
+        "CHILD": "Child",
+        "PARENT": "Parent",
+        "OTHER": "Other"
+      }
+    },
+    "sidebar": {
+      "bonASavoirTitle": "Good to know",
+      "bonASavoirText": "Creating an employee triggers: employee code generation, initial contract, leave balance (28 days) and a login account with a welcome email containing temporary credentials.",
+      "etapesTitle": "Process steps",
+      "etape1": "1 · Administrative entry",
+      "etape2": "2 · HR validation",
+      "etape3": "3 · Onboarding scheduled",
+      "etape4": "4 · First day"
+    },
+    "draft": "Save draft",
+    "draftSaved": "Draft saved",
+    "credentials": {
+      "title": "Employee account created",
+      "subtitle": "Share these credentials with the employee or confirm they received the welcome email.",
+      "matricule": "Employee code",
+      "username": "Login",
+      "password": "Temporary password",
+      "passwordHint": "Must be changed on first login",
+      "emailSent": "Welcome email sent",
+      "emailFailed": "Email not sent — share credentials manually",
+      "warnings": "Warnings",
+      "copied": "Copied!",
+      "continue": "Go to employee profile",
+      "noLogin": "No account created (provisioning disabled)",
+      "noLoginTitle": "Login account not created",
+      "noLoginHint": "The employee record was saved. You can retry account creation from their profile.",
+      "loginByAdminTitle": "Login access to be created by the administrator",
+      "loginByAdminHint": "The employee record was saved. Creating login credentials is reserved to the administrator (SuperAdmin)."
+    },
+    "steps": {
+      "identity": "Identity",
+      "hr": "HR",
+      "compensation": "Compensation",
+      "summary": "Review"
+    },
+    "fields": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "phoneNumber": "Phone",
+      "gender": "Gender",
+      "nationality": "Nationality",
+      "birthDate": "Date of birth",
+      "situationMatrimoniale": "Marital status",
+      "situationMatrimonialeHint": "Used for income tax (family quotient)",
+      "categorie": "Category",
+      "echelon": "Step",
+      "departmentCode": "Department code",
+      "dateEmbauche": "Hire date",
+      "numCnps": "CNPS number",
+      "cnpsTaken": "This CNPS number is already assigned to another employee",
+      "modePaiement": "Payment method",
+      "compteBancaire": "Bank account",
+      "numMobileMoney": "Mobile Money number",
+      "operateurMm": "Operator"
+    },
+    "gender": {
+      "MALE": "Male",
+      "FEMALE": "Female",
+      "OTHER": "Other"
+    },
+    "maritalStatus": {
+      "SINGLE": "Single",
+      "MARRIED": "Married",
+      "DIVORCED": "Divorced",
+      "WIDOWED": "Widowed"
+    },
+    "operator": {
+      "MTN": "MTN",
+      "ORANGE": "Orange"
+    },
+    "submit": "Create employee",
+    "success": "Employee created",
+    "summaryEmail": "Email"
+  },
+  "detail": {
+    "payrollReadiness": {
+      "title": "Incomplete payroll data",
+      "subtitle": "This information is required to produce a compliant payslip.",
+      "completeData": "Complete",
+      "addContract": "Add a contract",
+      "items": {
+        "cnps": "CNPS number",
+        "maritalStatus": "Marital status (income tax)",
+        "contract": "Active contract",
+        "position": "Job title on contract"
+      }
+    },
+    "hero": {
+      "salary": "Base salary",
+      "noContract": "No active contract",
+      "leaveBalance": "Leave balance",
+      "daysUnit": "days",
+      "acquired": "acquired",
+      "registered": "registered",
+      "performance": "Performance",
+      "noReview": "No review yet",
+      "trainings": "Trainings",
+      "completed": "completed",
+      "ongoing": "ongoing"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "identity": "Identity",
+      "contracts": "Contracts",
+      "dependents": "Dependents",
+      "leaves": "Leave balances"
+    },
+    "overview": {
+      "personalInfo": "Personal information",
+      "personalEdit": "Edit",
+      "fields": {
+        "firstName": "First name",
+        "lastName": "Last name",
+        "birthDate": "Date of birth",
+        "gender": "Gender",
+        "nationality": "Nationality",
+        "phone": "Phone",
+        "email": "Personal email",
+        "bank": "Bank",
+        "mobileMoney": "Mobile money"
+      },
+      "timeline": "Career timeline",
+      "timelineEmpty": "No event recorded yet.",
+      "hierarchy": "Hierarchy",
+      "noManager": "No manager assigned",
+      "managerLabel": "Direct manager",
+      "skills": "Key skills",
+      "skillsEmpty": "No skill assessed yet.",
+      "skillTarget": "target",
+      "documents": "Documents",
+      "documentsEmpty": "No document attached.",
+      "documentsUpload": "Upload",
+      "documentsUploading": "Uploading…",
+      "documentsCategory": "Category",
+      "documentsLabel": "Label (optional)",
+      "documentsSubmit": "Attach",
+      "documentsCancel": "Cancel",
+      "documentsSuccess": "Document attached",
+      "documentCategories": {
+        "CONTRACT": "Contract",
+        "ID": "ID document",
+        "MEDICAL": "Medical",
+        "CV": "Resume",
+        "DIPLOMA": "Diploma",
+        "GENERAL": "General"
+      }
+    },
+    "eventType": {
+      "HIRE": "Hire",
+      "CONTRACT": "Contract",
+      "REVIEW": "Performance review"
+    },
+    "actions": {
+      "edit": "Edit",
+      "suspend": "Suspend",
+      "reactivate": "Reactivate",
+      "terminate": "Terminate"
+    },
+    "identity": {
+      "matricule": "Code",
+      "actor": "Actor ID",
+      "department": "Department",
+      "hireDate": "Hire date",
+      "categorie": "Category",
+      "echelon": "Step",
+      "numCnps": "CNPS number",
+      "modePaiement": "Payment method",
+      "compteBancaire": "Bank account",
+      "mobileMoney": "Mobile Money"
+    },
+    "contracts": {
+      "addNew": "New contract",
+      "addAmendment": "Amendment",
+      "viewDetail": "View detail",
+      "history": "History",
+      "noContracts": "No contract recorded.",
+      "columns": {
+        "type": "Type",
+        "position": "Position",
+        "period": "Period",
+        "dateDebut": "Start",
+        "dateFin": "End",
+        "salary": "Salary",
+        "trial": "Probation",
+        "status": "Status"
+      }
+    },
+    "dependents": {
+      "addNew": "New dependent",
+      "noDependents": "No dependent recorded.",
+      "columns": {
+        "name": "Name",
+        "birthDate": "Born",
+        "relationship": "Relationship"
+      }
+    },
+    "leaves": {
+      "noBalances": "No leave balance for this year.",
+      "columns": {
+        "type": "Type",
+        "acquired": "Acquired",
+        "taken": "Taken",
+        "remaining": "Balance"
+      }
+    }
+  },
+  "actions": {
+    "terminate": {
+      "title": "Terminate employee",
+      "subtitle": "This action is permanent. Future approved leaves will be cancelled.",
+      "date": "Effective date",
+      "reason": "Reason",
+      "confirm": "Terminate",
+      "success": "Employee terminated"
+    },
+    "suspend": {
+      "title": "Suspend employee",
+      "subtitle": "The employee keeps their roles but cannot sign in.",
+      "reason": "Reason",
+      "confirm": "Suspend",
+      "success": "Employee suspended"
+    },
+    "reactivate": {
+      "title": "Reactivate employee",
+      "subtitle": "The employee will regain access to their workspace.",
+      "confirm": "Reactivate",
+      "success": "Employee reactivated"
+    },
+    "addContract": {
+      "title": "New contract",
+      "confirm": "Create contract",
+      "success": "Contract created"
+    },
+    "addDependent": {
+      "title": "New dependent",
+      "confirm": "Save",
+      "success": "Dependent saved"
+    }
+  },
+  "edit": {
+    "title": "Edit employee",
+    "subtitle": "Update administrative data · only editable fields are shown",
+    "sections": {
+      "admin": "Administrative identification",
+      "paiement": "Salary payment method"
+    },
+    "sidebar": {
+      "title": "Employee being edited",
+      "salaryWarning": "⚠ To change the salary, create a contract amendment via \"New contract\"."
+    },
+    "submit": "Update",
+    "success": "Employee updated",
+    "draft": "Save draft",
+    "draftSaved": "Draft saved"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "title": "Skills",
+  "subtitle": "Referential, mapping and development plans.",
+  "kpi": {
+    "totalSkills": "Skills",
+    "totalEvaluated": "Evaluated",
+    "rareSkills": "Rare skills",
+    "averageScore": "Avg. score"
+  },
+  "kpiSub": {
+    "categories": "{count} categories",
+    "perEmployee": "{ratio} per employee",
+    "lessThan3": "< 3 internal experts",
+    "scale": "out of 5"
+  },
+  "filters": {
+    "all": "All",
+    "uncategorized": "Uncategorized"
+  },
+  "cartography": {
+    "title": "Map · Top skills",
+    "subtitle": "Coverage & average level",
+    "empty": "No skill in the referential.",
+    "employeesShort": "{count} evaluated",
+    "level": "level"
+  },
+  "experts": {
+    "title": "Internal experts ★★★★★",
+    "empty": "No expert yet."
+  },
+  "gap": {
+    "title": "Gap analysis",
+    "subtitle": "Target vs current level",
+    "empty": "No gap to report.",
+    "columns": {
+      "skill": "Skill",
+      "category": "Category",
+      "target": "Target",
+      "actual": "Current",
+      "gap": "Gap",
+      "toTrain": "To train",
+      "evaluated": "Evaluated"
+    }
+  },
+  "skillTabs": {
+    "cartography": "Map",
+    "list": "Referential",
+    "gap": "Gap"
+  },
+  "mine": {
+    "title": "My skills",
+    "subtitle": "Your competency profile, levels and growth areas.",
+    "empty": "No skill assessed yet. Your manager will fill in your profile.",
+    "noEmployee": "No employee record linked to your account. Contact your HR admin.",
+    "met": "Met",
+    "matrixTitle": "Competency matrix",
+    "skillCount": "{count} skill(s)",
+    "gapTitle": "Growth areas",
+    "gapSubtitle": "Skills below the expected level — to strengthen (training, coaching).",
+    "assessedHint": "Your levels are assessed by your manager / HR during reviews. The bar shows your current level; the ringed marker is the expected target.",
+    "kpi": {
+      "count": "Skills",
+      "avg": "Average level",
+      "mastered": "Mastered",
+      "gaps": "To strengthen"
+    },
+    "hero": {
+      "proficiency": "Overall proficiency",
+      "readiness": "Skills at expected level",
+      "readinessHint": "{mastered} of {total} skills meet the target",
+      "lastEval": "Last assessment",
+      "skillsAssessed": "Skills assessed"
+    }
+  },
+  "list": {
+    "title": "Referential",
+    "empty": "No skill defined yet.",
+    "columns": {
+      "name": "Skill",
+      "category": "Category",
+      "evaluated": "Evaluated",
+      "average": "Avg. level"
+    }
+  },
+  "new": {
+    "title": "Add a skill",
+    "subtitle": "Enrich the organization's skill referential.",
+    "submit": "Create skill",
+    "success": "Skill created.",
+    "sectionTitle": "Skill information",
+    "sectionSubtitle": "The name must be unique (case-insensitive).",
+    "duplicate": "A skill with this name already exists.",
+    "minLength": "At least {min} characters.",
+    "fields": {
+      "name": "Skill name",
+      "namePlaceholder": "e.g. React Native, Sales negotiation, Project management",
+      "nameHint": "A clear, concise name reusable across employees.",
+      "categorie": "Category",
+      "categoriePlaceholder": "e.g. Technical, Management, Soft skills",
+      "categoryHint": "Groups skills for the cartography and gap analysis.",
+      "description": "Description",
+      "descriptionPlaceholder": "Describe the skill, its scope and what it covers."
+    },
+    "preview": {
+      "title": "Preview",
+      "empty": "Type a name to preview.",
+      "uncategorized": "Uncategorized"
+    },
+    "scale": {
+      "title": "Mastery scale",
+      "subtitle": "Levels used during assessments.",
+      "l1": "Awareness — first exposure to the skill",
+      "l2": "Beginner — supervised practice",
+      "l3": "Autonomous — regular practice on their own",
+      "l4": "Advanced — deep mastery, can mentor others",
+      "l5": "Expert — reference, transmits and improves the practice"
+    },
+    "tips": {
+      "title": "Best practices",
+      "t1": "Prefer a know-how oriented name over a single tool.",
+      "t2": "Reuse existing categories for a consistent cartography.",
+      "t3": "Avoid duplicates: check the referential before creating."
+    }
+  },
+  "detail": {
+    "back": "Back",
+    "subtitlePage": "Detailed skill record",
+    "categorie": "Category",
+    "description": "Description",
+    "employees": "Evaluated",
+    "averageActual": "Avg. level",
+    "averageTarget": "Avg. target",
+    "experts": "Experts (level 5)",
+    "masteryTitle": "Average mastery vs target",
+    "gapLabel": "Gap",
+    "mastered": "{met} of {total} at target level",
+    "targetMarker": "Target",
+    "distributionTitle": "Level distribution",
+    "distributionSub": "Number of employees per current level",
+    "evaluationsTitle": "All assessments",
+    "evaluationsEmpty": "No employee evaluated for this skill.",
+    "addAssessment": "Assess an employee",
+    "addSuccess": "Assessment recorded.",
+    "columns": {
+      "employee": "Employee",
+      "actual": "Current",
+      "target": "Target",
+      "gap": "Gap",
+      "date": "Evaluated on"
+    }
+  },
+  "assessment": {
+    "title": "Skill assessment",
+    "fields": {
+      "employee": "Employee",
+      "skill": "Skill",
+      "actual": "Current level (1-5)",
+      "target": "Target level (1-5)",
+      "date": "Assessment date"
+    }
+  }
+}

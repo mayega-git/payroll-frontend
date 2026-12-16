@@ -1,0 +1,32 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-04 : Gérer les contrats de travail
+
+|Admin RH : Système HRM|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Admin RH : Système HRM|
+start
+:Choisir l'employé et l'opération;
+if (Nouveau contrat ?) then (oui)
+  if (Contrat actif existant ?) then (oui)
+    :Signaler : un seul contrat actif;
+    stop
+  else (non)
+  endif
+  :Saisir type (CDI, CDD, stage, intérim),
+  salaire, avantages et période d'essai;
+  :Créer le contrat;
+  :Joindre le document du contrat;
+else (non)
+  if (Renouveler un CDD ?) then (oui)
+    :Saisir la nouvelle date de fin;
+    :Prolonger le contrat;
+  else (non : résilier)
+    :Saisir le motif;
+    :Terminer le contrat;
+  endif
+endif
+:Consulter les contrats de l'employé;
+stop
+@enduml

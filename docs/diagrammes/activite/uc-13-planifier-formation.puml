@@ -1,0 +1,19 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-13 : Planifier une formation
+
+|DRH : Système HRM|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|DRH : Système HRM|
+start
+repeat
+  :Saisir intitulé, organisme, dates,
+  coût, nombre de places et lieu;
+  :Contrôler les données saisies;
+backward :Signaler les erreurs;
+repeat while (Données valides ?) is (non) not (oui)
+:Enregistrer la formation (Planifiée);
+:Consulter le catalogue;
+stop
+@enduml

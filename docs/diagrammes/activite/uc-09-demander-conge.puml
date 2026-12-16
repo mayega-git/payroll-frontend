@@ -1,0 +1,22 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-09 : Soumettre une demande de congé
+
+|Employé : Système HRM|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Employé : Système HRM|
+start
+:Saisir le type de congé,
+les dates et le motif;
+:Calculer le nombre de jours ouvrables;
+if (Solde suffisant ?) then (oui)
+else (non)
+  :Signaler : solde insuffisant;
+  stop
+endif
+:Désigner le manager comme valideur;
+:Enregistrer la demande (En attente);
+:Informer le manager;
+stop
+@enduml

@@ -1,0 +1,24 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-03 : Résilier un employé
+
+|Admin RH : Système HRM|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Admin RH : Système HRM|
+start
+:Choisir l'employé;
+if (Employé actif ou suspendu ?) then (oui)
+else (non)
+  :Signaler : résiliation impossible;
+  stop
+endif
+:Saisir la date de fin et le motif
+(démission, licenciement, fin de CDD);
+:Terminer le contrat actif;
+:Passer l'employé au statut Résilié;
+:Exclure l'employé des
+prochains cycles de paie;
+:Consulter l'historique conservé;
+stop
+@enduml

@@ -1,0 +1,25 @@
+@startuml
+!include ../_style-activite.iuml
+title UC-07 : Valider la paie
+
+|Comptable / DAF : Système Payroll|
+' second couloir vide : sans lui PlantUML masque l'en-tete du couloir unique
+|vide| <color:white>.</color>
+|Comptable / DAF : Système Payroll|
+start
+:Consulter le résumé et les bulletins;
+if (Paie calculée ?) then (oui)
+else (non)
+  :Signaler : validation impossible;
+  stop
+endif
+if (Corrections nécessaires ?) then (oui)
+  :Rejeter la paie avec un motif;
+  :Renvoyer la paie en préparation;
+else (non)
+  :Valider la paie (statut Validée);
+  :Enregistrer les écritures comptables;
+  :Émettre les ordres de paiement;
+endif
+stop
+@enduml

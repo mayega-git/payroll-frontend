@@ -1,0 +1,25 @@
+# Pipeline de deploiement du front Payroll : payroll-front.
+#
+# Tout le contenu du pipeline vit dans ci/modele-service.yml du depot
+# stsafack/yowyob-deploy-agent : le modele traite UN service par depot
+# (jobs `construire-image` et `deployer-developpement` avec `Dockerfile`).
+#
+# Voir CAHIER.md dans yowyob/yowyob-deploy-agent.
+
+include:
+  - project: 'stsafack/yowyob-deploy-agent'
+    ref: main
+    file: '/ci/modele-service.yml'
+
+variables:
+  SERVICE: payroll-front
+  DOSSIER_DEV: /home/gi/payroll-front
+  CONTENEUR: payroll-front
+  SONDE_DEV: https://payroll.yowyob.com/
+  COMPOSE: deploy/docker-compose.payroll.yml
+  SERVICE_COMPOSE: payroll-front
+
+deployer-developpement:
+  environment:
+    name: developpement-payroll
+    url: https://payroll.yowyob.com/

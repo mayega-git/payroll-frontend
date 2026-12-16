@@ -1,0 +1,155 @@
+{
+  "status": {
+    "PENDING": "Pending",
+    "APPROVED": "Approved",
+    "REJECTED": "Rejected",
+    "CANCELLED": "Cancelled"
+  },
+  "queue": {
+    "title": "Pending leaves",
+    "subtitle": "Approval queue for managers and HR admins.",
+    "consoleTitle": "Leave management",
+    "consoleSubtitle": "Employee requests to review, approve or reject.",
+    "empty": "No pending request. 🎉",
+    "emptyFiltered": "No request in this category.",
+    "searchPlaceholder": "Search an employee, a matricule…",
+    "viewDetail": "View detail",
+    "startsIn": "Starts in {n}d",
+    "startsToday": "Starts today",
+    "started": "Already started",
+    "filters": {
+      "toProcess": "To process",
+      "all": "All"
+    },
+    "kpi": {
+      "pending": "To process",
+      "pendingSub": "pending requests",
+      "daysPending": "Days pending",
+      "daysPendingSub": "total to arbitrate",
+      "approved": "Approved",
+      "approvedSub": "total",
+      "rejected": "Rejected",
+      "rejectedSub": "total"
+    },
+    "columns": {
+      "employee": "Employee",
+      "type": "Type",
+      "period": "Period",
+      "days": "Days",
+      "submitted": "Submitted",
+      "reason": "Reason",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "queuedOffline": "Action saved — will sync when the connection returns"
+  },
+  "my": {
+    "title": "My leaves",
+    "subtitle": "Balances, requests and history of your time off.",
+    "new": "New request",
+    "empty": "No request yet. Click \"New request\" to start.",
+    "noEmployee": "No employee record linked to your account. Contact your HR admin.",
+    "viewDetail": "View details",
+    "cancel": "Cancel",
+    "columns": {
+      "type": "Type",
+      "period": "Period",
+      "days": "Days",
+      "status": "Status",
+      "actions": ""
+    },
+    "filters": {
+      "all": "All",
+      "PENDING": "Pending",
+      "APPROVED": "Approved",
+      "REJECTED": "Rejected",
+      "CANCELLED": "Cancelled"
+    },
+    "hero": {
+      "badge": "Annual leave balance",
+      "remaining": "Days available",
+      "acquired": "Accrued",
+      "taken": "Taken",
+      "accrual": "≈ {rate} days accrued each month",
+      "nextLeave": "Next time off",
+      "nextLeaveNone": "No upcoming time off",
+      "startsIn": "in {n} d",
+      "startsToday": "today"
+    },
+    "kpi": {
+      "available": "Annual balance available",
+      "availableSub": "days · {year}",
+      "taken": "Days taken",
+      "takenSub": "approved · {year}",
+      "pending": "Pending requests",
+      "pendingSub": "under review",
+      "upcoming": "Upcoming time off",
+      "upcomingSub": "approved"
+    },
+    "balances": {
+      "title": "My balances {year}",
+      "acquired": "Accrued",
+      "taken": "Taken",
+      "remaining": "Remaining",
+      "days": "d",
+      "empty": "No leave balance for {year}."
+    },
+    "upcoming": {
+      "title": "Upcoming",
+      "empty": "No approved upcoming time off.",
+      "daysCount": "{n} d"
+    },
+    "history": {
+      "title": "My request history"
+    },
+    "form": {
+      "balanceRemaining": "{n} days available",
+      "insufficient": "Insufficient balance: {requested} days requested for {available} days available.",
+      "unpaidNote": "Unpaid leave is not paid: the days are deducted from that month's payroll.",
+      "noBalanceNote": "This leave type is not deducted from your annual leave balance."
+    }
+  },
+  "new": {
+    "title": "New leave request",
+    "subtitle": "Double-check your dates before submission — your manager will review.",
+    "fields": {
+      "type": "Leave type",
+      "dateDebut": "Start date",
+      "dateFin": "End date",
+      "motif": "Reason (optional)",
+      "duration": "Duration (working days)"
+    },
+    "submit": "Submit request",
+    "success": "Request submitted",
+    "hint": "Sundays and Cameroon public holidays are excluded (working days: Monday to Saturday).",
+    "maternityMax": "Maternity leave cannot exceed 14 weeks (98 calendar days).",
+    "paternityMax": "Paternity leave cannot exceed 3 working days.",
+    "queuedOffline": "Request saved — will sync when the connection returns"
+  },
+  "detail": {
+    "title": "Leave request",
+    "submittedBy": "Submitted by",
+    "validatedBy": "Reviewer",
+    "validatedAt": "Reviewed at",
+    "comment": "Reviewer comment",
+    "actions": {
+      "approve": "Approve",
+      "reject": "Reject",
+      "cancel": "Cancel request"
+    },
+    "reject": {
+      "title": "Reject request",
+      "subtitle": "Provide a clear reason — it will be sent to the employee.",
+      "comment": "Comment",
+      "confirm": "Reject"
+    },
+    "cancel": {
+      "title": "Cancel request",
+      "subtitle": "This is permanent. The leave balance will not be debited.",
+      "confirm": "Cancel request"
+    },
+    "approveSuccess": "Request approved",
+    "rejectSuccess": "Request rejected",
+    "cancelSuccess": "Request cancelled"
+  }
+}

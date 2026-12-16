@@ -1,0 +1,161 @@
+{
+  "nav": {
+    "wordmark": "KSM Paie",
+    "engine": "Moteur",
+    "compliance": "Conformité",
+    "screen": "Le produit",
+    "faq": "FAQ",
+    "login": "Se connecter"
+  },
+  "hero": {
+    "kicker": "Paie · Cameroun / CEMAC",
+    "title1": "La paie camerounaise,",
+    "titleAccent": "calculée juste.",
+    "title2": "À chaque fois.",
+    "subtitle": "Un moteur de paie qui parle CNPS, IRPP, CAC et CFC. Chaque bulletin est calculé selon la réglementation locale, puis payé par virement ou Mobile Money — sans tableur parallèle."
+  },
+  "stats": {
+    "compliance": {
+      "value": "100%",
+      "label": "barèmes CNPS & fiscaux locaux"
+    },
+    "channels": {
+      "value": "MoMo",
+      "label": "virement ou Mobile Money"
+    },
+    "languages": {
+      "value": "FR/EN",
+      "label": "bilingue, salaires en XAF"
+    }
+  },
+  "engine": {
+    "kicker": "Le moteur",
+    "title": "Du brut au net, selon la loi",
+    "subtitle": "Les barèmes, plafonds et taux ne sont pas des options : ils sont le cœur du calcul. Chaque bulletin détaille les bases et montants appliqués.",
+    "flow": {
+      "gross": "Salaire brut",
+      "cnps": "− CNPS",
+      "irpp": "− IRPP",
+      "cacCfc": "− CAC / CFC",
+      "net": "Net à payer"
+    },
+    "foot": "Barèmes et plafonds maintenus à jour — vos bulletins suivent la loi."
+  },
+  "compliance": {
+    "kicker": "Conformité locale",
+    "title": "Une paie qui parle votre réglementation",
+    "subtitle": "Les plateformes globales traitent le Cameroun comme une exception. Ici, c'est le cœur du produit.",
+    "items": {
+      "cnps": {
+        "title": "CNPS native",
+        "desc": "Cotisations calculées selon les plafonds et taux en vigueur, prêtes pour vos déclarations."
+      },
+      "tax": {
+        "title": "IRPP, CAC, CFC intégrés",
+        "desc": "Barèmes fiscaux locaux appliqués automatiquement à chaque bulletin, sans tableur parallèle."
+      },
+      "momo": {
+        "title": "Paiement Mobile Money",
+        "desc": "MTN MoMo, Orange Money ou virement bancaire : chaque employé est payé sur son canal."
+      },
+      "retro": {
+        "title": "Régularisations rétroactives",
+        "desc": "Rappels de salaire recalculés proprement sur les périodes passées, tracés dans l'historique."
+      },
+      "settlement": {
+        "title": "Soldes de tout compte",
+        "desc": "Départs gérés de bout en bout : prorata, congés non pris, documents de sortie."
+      }
+    }
+  },
+  "screenSection": {
+    "kicker": "En images",
+    "title": "La page où la paie se calcule",
+    "subtitle": "Pas de promesse abstraite — l'écran réel du cycle de paie que vos équipes utilisent.",
+    "caption": "Employés × brut → cotisations → net, en un cycle."
+  },
+  "screen": {
+    "chrome": "ksm-paie · Cycle",
+    "kicker": "Espace paie",
+    "title": "Cycle de paie — Juin 2026",
+    "status": "Calcul terminé",
+    "colEmployee": "Employé",
+    "colGross": "Brut",
+    "colCnps": "CNPS",
+    "colTax": "IRPP",
+    "colNet": "Net à payer",
+    "totalLabel": "Total net · 128 employés"
+  },
+  "why": {
+    "kicker": "La différence",
+    "title": "Pourquoi KSM Paie",
+    "items": {
+      "local": {
+        "title": "Conçu pour la réglementation locale",
+        "desc": "Barèmes, plafonds et déclarations sont le socle du moteur, pas des plugins ajoutés après coup."
+      },
+      "autonomous": {
+        "title": "Utilisable seul ou avec le RH",
+        "desc": "Mode paie autonome : importez vos employés et lancez vos cycles. Ou branchez-le à KSM HRM pour partager les dossiers."
+      },
+      "audit": {
+        "title": "Traçable et sécurisé",
+        "desc": "Chaque calcul est détaillé et journalisé. Accès par permissions vérifiées, données isolées par organisation."
+      }
+    }
+  },
+  "faq": {
+    "kicker": "Questions",
+    "title": "Questions fréquentes",
+    "items": {
+      "q1": {
+        "q": "La paie est-elle vraiment conforme à la réglementation camerounaise ?",
+        "a": "Oui. Les barèmes IRPP, CAC, CFC et les cotisations CNPS sont intégrés au moteur de calcul et maintenus à jour. Chaque bulletin détaille les bases, taux et montants appliqués."
+      },
+      "q2": {
+        "q": "Peut-on utiliser la paie sans le module RH ?",
+        "a": "Oui. KSM Paie fonctionne en mode autonome : vous importez vos employés (CSV) et lancez vos cycles, sans activer le reste."
+      },
+      "q3": {
+        "q": "Comment les salaires sont-ils versés ?",
+        "a": "Au choix par employé : MTN Mobile Money, Orange Money ou virement bancaire. Le canal de paiement est enregistré sur chaque dossier."
+      },
+      "q4": {
+        "q": "Comment migrer depuis Excel ou un autre outil ?",
+        "a": "Un import guidé (CSV) reprend vos employés et éléments de paie. Votre historique reste consultable dès le premier cycle."
+      },
+      "q5": {
+        "q": "La plateforme est-elle disponible en anglais ?",
+        "a": "Oui, l'interface est intégralement bilingue français / anglais ; chaque utilisateur choisit sa langue."
+      }
+    }
+  },
+  "cta": {
+    "title": "Prêt à fiabiliser votre paie ?",
+    "subtitle": "Connectez-vous à votre espace, ou contactez-nous pour ouvrir celui de votre organisation.",
+    "button": "Se connecter",
+    "secondary": "Voir le moteur"
+  },
+  "footer": {
+    "tagline": "Le moteur de paie pour le Cameroun et la CEMAC.",
+    "copyright": "© {year} KSM Human Ressource Management. Tous droits réservés.",
+    "product": "Produit",
+    "account": "Compte",
+    "linkEngine": "Le moteur",
+    "linkCompliance": "Conformité",
+    "linkLogin": "Se connecter"
+  },
+  "livePayslip": {
+    "title": "Bulletin de paie",
+    "ref": "№ 2026-06 · MUFID Union",
+    "gross": "Salaire brut",
+    "cnps": "CNPS (PVID 4,2%)",
+    "irpp": "IRPP",
+    "cacCfc": "CAC · CFC",
+    "net": "Net à payer",
+    "momo": "Virement MTN MoMo",
+    "sent": "Envoyé",
+    "badge": "Conforme CNPS",
+    "caption": "Calculé, conforme, envoyé — sans quitter l'écran."
+  }
+}

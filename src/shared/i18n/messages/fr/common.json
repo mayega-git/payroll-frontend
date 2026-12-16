@@ -1,0 +1,69 @@
+{
+  "appName": "KSM HRM",
+  "appNamePaie": "KSM Paie",
+  "tagline": "Human Ressource Management",
+  "actions": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "submit": "Soumettre",
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "validate": "Valider",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "export": "Exporter",
+    "import": "Importer",
+    "download": "Télécharger",
+    "upload": "Téléverser",
+    "view": "Voir",
+    "close": "Fermer",
+    "loading": "Chargement…"
+  },
+  "status": {
+    "active": "Actif",
+    "inactive": "Inactif",
+    "pending": "En attente",
+    "approved": "Approuvé",
+    "rejected": "Rejeté",
+    "draft": "Brouillon",
+    "submitted": "Soumis",
+    "validated": "Validé",
+    "cancelled": "Annulé",
+    "terminated": "Résilié",
+    "suspended": "Suspendu"
+  },
+  "language": {
+    "french": "Français",
+    "english": "Anglais",
+    "switchTo": "Changer la langue"
+  },
+  "comingSoon": {
+    "badge": "Bientôt disponible",
+    "pill": "Bientôt",
+    "body": "Cette fonctionnalité sera disponible dans une prochaine version. L'équipe travaille dessus.",
+    "backToDashboard": "Retour au tableau de bord"
+  },
+  "offline": {
+    "title": "Hors ligne",
+    "message": "Vous consultez des données locales. Certaines actions restent indisponibles jusqu'au retour de la connexion.",
+    "backOnline": "Connexion rétablie",
+    "queued": "Enregistré — sera synchronisé au retour de la connexion"
+  },
+  "sync": {
+    "pending": "{n} écriture(s) en attente de synchronisation",
+    "rejected": "{n} écriture(s) refusée(s)"
+  },
+  "wrongApp": {
+    "hrmMessage": "Votre espace se trouve dans l'application Paie.",
+    "goToPayroll": "Accéder à l'application Paie",
+    "payrollMessage": "Votre espace se trouve dans l'application HRM.",
+    "goToHrm": "Accéder à l'application HRM"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "wordmark": "KSM HRM",
+    "modules": "Modules",
+    "workspaces": "Espaces",
+    "why": "Pourquoi nous",
+    "faq": "FAQ",
+    "login": "Se connecter"
+  },
+  "hero": {
+    "eyebrow": "Plateforme RH · CEMAC",
+    "title": "Toute la vie RH, à <hl>un seul endroit</hl>.",
+    "sub": "Dossiers, congés, pointages, recrutement, formation, notes de frais, médecine du travail — douze modules, un foyer bilingue, un espace par rôle.",
+    "signin": "Se connecter",
+    "browse": "Parcourir les modules"
+  },
+  "sommaire": {
+    "kick": "Sommaire",
+    "title": "Douze modules, lus comme un sommaire.",
+    "m1t": "Dossiers employés", "m1d": "Fiches complètes, documents, contrats et compétences — une source de vérité par personne.",
+    "m2t": "Congés & absences", "m2d": "Demandes, validations et soldes, avec les calendriers de jours fériés locaux intégrés.",
+    "m3t": "Pointages", "m3d": "Feuilles de temps, périodes et heures supplémentaires — directement vers la paie.",
+    "m4t": "Recrutement", "m4d": "Offres, candidats, entretiens et tâches d'intégration dans un seul pipeline.",
+    "m5t": "Formations", "m5d": "Catalogue, budgets et inscriptions pour faire grandir les compétences.",
+    "m6t": "Notes de frais", "m6d": "Notes, files de validation et remboursements, traçables de bout en bout.",
+    "m7t": "Médecine du travail", "m7d": "Visites, avis d'aptitude et certificats, gérés par le médecin du travail.",
+    "m8t": "Entretiens & objectifs", "m8d": "Évaluations, objectifs et entretiens individuels pour garder le cap."
+  },
+  "roles": {
+    "kick": "Espaces par rôle",
+    "title": "Chacun arrive là où il doit être.",
+    "r1n": "A · Employé", "r1t": "Employé", "r1d": "Libre-service : bulletins, demandes de congé, frais et dossier personnel.",
+    "r1a": "Bulletins", "r1b": "Congés", "r1c": "Frais",
+    "r2n": "B · RH", "r2t": "Administration RH", "r2d": "Dossiers, validations, recrutement et reporting sur toute l'entreprise.",
+    "r2a": "Validations", "r2b": "Recrutement", "r2c": "Rapports",
+    "r3n": "C · Admin", "r3t": "Super Admin", "r3d": "Locataires, rôles, permissions et audit sur chaque organisation.",
+    "r3a": "Rôles", "r3b": "Audit", "r3c": "Locataires"
+  },
+  "why": {
+    "kick": "Pourquoi KSM",
+    "title": "Local par conception, pas par traduction.",
+    "w1t": "Contexte CEMAC", "w1d": "Règles du travail, jours fériés et liens paie pensés pour le Cameroun et la région.",
+    "w2t": "Bilingue, nativement", "w2d": "Français et anglais côte à côte — chaque écran, chaque document, par utilisateur.",
+    "w3t": "Clarté des rôles", "w3d": "Des permissions multi-tenant qui restent lisibles quand l'entreprise grandit."
+  },
+  "faq": {
+    "kick": "FAQ", "title": "Questions fréquentes.",
+    "q1": "Est-ce relié à la paie ?",
+    "a1": "Oui — pointages, congés et contrats alimentent KSM Paie directement, le brut est toujours synchronisé.",
+    "q2": "Chaque rôle a-t-il son propre espace ?",
+    "a2": "Employés, RH et admins disposent chacun d'un espace adapté, protégé par des permissions multi-tenant.",
+    "q3": "Est-ce bilingue ?",
+    "a3": "Chaque écran et document est disponible en français et en anglais, au choix de l'utilisateur."
+  },
+  "finale": {
+    "kick": "Commencer",
+    "title": "Réunissez toute la RH à <hl>un seul endroit</hl>.",
+    "signin": "Se connecter", "browse": "Parcourir les modules"
+  },
+  "footer": {
+    "tag": "La plateforme RH des PME de la zone CEMAC. Douze modules, un foyer bilingue.",
+    "product": "Produit", "account": "Compte",
+    "linkModules": "Modules", "linkWorkspaces": "Espaces", "linkWhy": "Pourquoi nous",
+    "signin": "Se connecter", "forgot": "Mot de passe oublié",
+    "copyright": "© {year} KSM HRM — YowYob. FR / EN."
+  }
+}

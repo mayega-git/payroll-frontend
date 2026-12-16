@@ -404,6 +404,7 @@ export function PayrollRunDetail({ runId }: { runId: string }) {
             <EntriesTable
               entries={entries}
               employeesById={employeesById}
+              employeesSettled={!employeesQuery.isPending && !employeesQuery.isError}
               loading={entriesQuery.isLoading}
               t={t}
               locale={locale}
@@ -501,6 +502,7 @@ function TotalTile({
 function EntriesTable({
   entries,
   employeesById,
+  employeesSettled,
   loading,
   t,
   locale,
@@ -510,6 +512,7 @@ function EntriesTable({
 }: {
   entries: PayrollEntryResponse[];
   employeesById: Map<string, EmployeeResponse>;
+  employeesSettled: boolean;
   loading: boolean;
   t: ReturnType<typeof useTranslations<"payroll">>;
   locale: "fr" | "en";
@@ -549,7 +552,6 @@ function EntriesTable({
             // Avoid flashing "Salarié inconnu" during the employees-query cold load:
             // the roster can 500 transiently, so prefer a neutral placeholder until
             // React Query either resolves or stops retrying with real data missing.
-            const employeesSettled = !employeesQuery.isPending && !employeesQuery.isError;
             const name =
               emp?.actorDisplayName ??
               emp?.matricule ??

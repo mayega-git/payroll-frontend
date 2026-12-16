@@ -202,6 +202,9 @@ const ACTION_LABEL: Record<PayrollRunAction, string> = {
 };
 
 function CurrentCycleCard({ data, locale, t }: { data: DashboardData; locale: "fr" | "en"; t: T }) {
+  // Validation/approval is HR-admin only: never label the CTA "Validate" for a payroll
+  // manager — they open the cycle to recalculate, not to validate.
+  const canValidate = useCan("hrm:payroll:validate");
   if (!data.current || !data.kpis) {
     return (
       <Card className="flex flex-col items-center gap-3 px-6 py-12 text-center">
@@ -221,9 +224,6 @@ function CurrentCycleCard({ data, locale, t }: { data: DashboardData; locale: "f
 
   const run = data.current;
   const stepper = payrollStepperState(run.status);
-  // Validation/approval is HR-admin only: never label the CTA "Validate" for a payroll
-  // manager — they open the cycle to recalculate, not to validate.
-  const canValidate = useCan("hrm:payroll:validate");
   const rawAction = nextPayrollAction(run.status);
   const action = rawAction && !canValidate ? null : rawAction;
   const tone = payrollStatusTone(run.status);

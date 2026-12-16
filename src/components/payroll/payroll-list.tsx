@@ -520,33 +520,41 @@ function DonutCenter({
   const thick = 22;
   const r = (size - thick) / 2;
   const cx = size / 2, cy = size / 2;
-  let offset = 0;
   const sum = slices.reduce((a, b) => a + b.pct, 0) || 1;
+  const len = 2 * Math.PI * r;
+  const segments = slices.reduce<
+    Array<{ color: string; dash: string; dashOffset: number }>
+  >((acc, s) => {
+    const prevOffset = acc.length === 0 ? 0 : acc[acc.length - 1]!.dashOffset * -1;
+    const prevLen =
+      acc.length === 0 ? 0 : Number(acc[acc.length - 1]!.dash.split(" ")[0] ?? 0);
+    const offset = prevOffset + prevLen;
+    const frac = s.pct / sum;
+    acc.push({
+      color: s.color,
+      dash: `${frac * len} ${len - frac * len}`,
+      dashOffset: -offset,
+    });
+    return acc;
+  }, []);
   return (
     <div className="relative" style={{ width: size, height: size }}>
       <svg viewBox={`0 0 ${size} ${size}`} className="h-full w-full -rotate-90">
         <circle cx={cx} cy={cy} r={r} fill="none" stroke="#F3F4F6" strokeWidth={thick} />
-        {slices.map((s, idx) => {
-          const frac = s.pct / sum;
-          const len = 2 * Math.PI * r;
-          const dash = `${frac * len} ${len - frac * len}`;
-          const dashOffset = -offset;
-          offset += frac * len;
-          return (
-            <circle
-              key={idx}
-              cx={cx}
-              cy={cy}
-              r={r}
-              fill="none"
-              stroke={s.color}
-              strokeWidth={thick}
-              strokeDasharray={dash}
-              strokeDashoffset={dashOffset}
-              strokeLinecap="butt"
-            />
-          );
-        })}
+        {segments.map((seg, idx) => (
+          <circle
+            key={idx}
+            cx={cx}
+            cy={cy}
+            r={r}
+            fill="none"
+            stroke={seg.color}
+            strokeWidth={thick}
+            strokeDasharray={seg.dash}
+            strokeDashoffset={seg.dashOffset}
+            strokeLinecap="butt"
+          />
+        ))}
       </svg>
       <div className="absolute inset-0 grid place-items-center text-center">
         <div>

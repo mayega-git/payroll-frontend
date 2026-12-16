@@ -65,21 +65,19 @@ export function Declarations() {
   );
 
   // Default to the most recent calculated run once loaded.
-  React.useEffect(() => {
-    if (!runId && runs.length > 0) setRunId(runs[0].id);
-  }, [runs, runId]);
+  const activeRunId = runId || runs[0]?.id || "";
 
   const declarationQuery = useQuery({
-    queryKey: ["hrm", "payroll", "declaration", type, runId],
+    queryKey: ["hrm", "payroll", "declaration", type, activeRunId],
     queryFn: () =>
       apiFetch<DeclarationResponse>(
-        `/api/hrm/payroll/declarations?type=${type}&runId=${runId}`,
+        `/api/hrm/payroll/declarations?type=${type}&runId=${activeRunId}`,
       ),
-    enabled: Boolean(runId),
+    enabled: Boolean(activeRunId),
   });
 
   const doc = declarationQuery.data;
-  const selectedRun = runs.find((r) => r.id === runId) ?? null;
+  const selectedRun = runs.find((r) => r.id === activeRunId) ?? null;
 
   return (
     <>
@@ -91,7 +89,7 @@ export function Declarations() {
           <div className="flex items-center gap-2 rounded-[11px] border border-line bg-white px-3 py-1.5 shadow-xs-brand">
             <Building2 className="h-4 w-4 text-ink-3" />
             <select
-              value={runId}
+              value={activeRunId}
               onChange={(e) => setRunId(e.target.value)}
               className="bg-transparent text-[13px] font-semibold text-ink outline-none"
               aria-label={t("declarations.period")}

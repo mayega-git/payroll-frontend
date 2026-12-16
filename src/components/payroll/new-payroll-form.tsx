@@ -45,7 +45,7 @@ export function NewPayrollForm() {
   const orgId = session?.workspace?.organizationId;
   const locale = (session?.user as { locale?: string })?.locale ?? "fr";
 
-  const periode = React.useMemo(currentPeriode, []);
+  const periode = React.useMemo(() => currentPeriode(), []);
   const [step, setStep] = React.useState<1 | 2>(1);
   const [agencyId, setAgencyId] = React.useState("");
   const [selected, setSelected] = React.useState<Set<string>>(new Set());

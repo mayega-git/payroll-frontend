@@ -10,9 +10,11 @@ Application Next.js 16 autonome pour la gestion de la paie (**Payroll**).
 
 ## Commandes
 
-Depuis la racine du dépôt :
-- `npm run dev:payroll` : démarrer en développement (port 3001)
-- `npm run build:payroll` : build de production
-
-Ou directement dans `apps/payroll/` :
-- `npm run dev` / `npm run build` / `npm run typecheck` / `npm run lint`
+Depuis ce dossier (`payroll-frontend/`) :
+- `npm install` : installer les dépendances
+- `npm run dev` : démarrer en développement sur le port **3001** (`http://localhost:3001`)
+- `npm run build` : build de production (sortie `standalone`)
+- `npm run start` : démarrer le build de production
+- `npm run typecheck` : vérification TypeScript (`tsc --noEmit`)
+- `npm run lint` : vérification ESLint
+- `npm run format` : formatage Prettier

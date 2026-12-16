@@ -34,6 +34,11 @@ const NAV_LIMIT = 8;
 const EMPLOYEE_LIMIT = 8;
 
 export function GlobalSearch({ open, onClose }: { open: boolean; onClose: () => void }) {
+  if (!open) return null;
+  return <GlobalSearchDialog onClose={onClose} />;
+}
+
+function GlobalSearchDialog({ onClose }: { onClose: () => void }) {
   const t = useTranslations("shell");
   const { session } = useSession();
   const pathname = usePathname();
@@ -79,7 +84,7 @@ export function GlobalSearch({ open, onClose }: { open: boolean; onClose: () => 
   const employeesQuery = useQuery({
     queryKey: ["hrm", "employees"],
     queryFn: () => apiFetch<EmployeeResponse[]>("/api/hrm/employees"),
-    enabled: open && canSearchEmployees,
+    enabled: canSearchEmployees,
     staleTime: 120_000,
   });
 
@@ -106,30 +111,18 @@ export function GlobalSearch({ open, onClose }: { open: boolean; onClose: () => 
     [navResults, employeeResults],
   );
 
-  // Reset state whenever the palette opens, and focus the input.
-  React.useEffect(() => {
-    if (open) {
-      setQuery("");
-      setActiveIndex(0);
-      const id = window.setTimeout(() => inputRef.current?.focus(), 20);
-      return () => window.clearTimeout(id);
-    }
-  }, [open]);
+  const safeActiveIndex = activeIndex >= flatResults.length ? 0 : activeIndex;
 
-  // Keep the highlighted row within bounds as results change.
+  // Focus the input and lock background scroll while open.
   React.useEffect(() => {
-    setActiveIndex((i) => (i >= flatResults.length ? 0 : i));
-  }, [flatResults.length]);
-
-  // Lock background scroll while open.
-  React.useEffect(() => {
-    if (!open) return;
+    const id = window.setTimeout(() => inputRef.current?.focus(), 20);
     const previous = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
+      window.clearTimeout(id);
       document.body.style.overflow = previous;
     };
-  }, [open]);
+  }, []);
 
   const go = React.useCallback(
     (result: Result) => {
@@ -150,15 +143,13 @@ export function GlobalSearch({ open, onClose }: { open: boolean; onClose: () => 
       );
     } else if (e.key === "Enter") {
       e.preventDefault();
-      const target = flatResults[activeIndex];
+      const target = flatResults[safeActiveIndex];
       if (target) go(target);
     } else if (e.key === "Escape") {
       e.preventDefault();
       onClose();
     }
   }
-
-  if (!open) return null;
 
   const isLoading = canSearchEmployees && employeesQuery.isLoading && !!q;
   const hasResults = flatResults.length > 0;
@@ -207,7 +198,7 @@ export function GlobalSearch({ open, onClose }: { open: boolean; onClose: () => 
                 return (
                   <Row
                     key={result.href}
-                    active={activeIndex === i}
+                    active={safeActiveIndex === i}
                     onMouseEnter={() => setActiveIndex(i)}
                     onClick={() => go(result)}
                   >
@@ -229,7 +220,7 @@ export function GlobalSearch({ open, onClose }: { open: boolean; onClose: () => 
                 return (
                   <Row
                     key={e.id}
-                    active={activeIndex === index}
+                    active={safeActiveIndex === index}
                     onMouseEnter={() => setActiveIndex(index)}
                     onClick={() => go(result)}
                   >

@@ -37,20 +37,27 @@ export function SelectContextForm() {
 
   React.useEffect(() => {
     if (typeof window === "undefined") return;
-    const token = sessionStorage.getItem("hrm.selectionToken");
-    const cached = sessionStorage.getItem("hrm.discoveryContexts");
-    if (!token) {
-      router.replace("/login");
-      return;
-    }
-    setSelectionToken(token);
-    if (cached) {
-      try {
-        setContexts(JSON.parse(cached) as Context[]);
-      } catch {
+    let cancelled = false;
+    queueMicrotask(() => {
+      if (cancelled) return;
+      const token = sessionStorage.getItem("hrm.selectionToken");
+      const cached = sessionStorage.getItem("hrm.discoveryContexts");
+      if (!token) {
         router.replace("/login");
+        return;
       }
-    }
+      setSelectionToken(token);
+      if (cached) {
+        try {
+          setContexts(JSON.parse(cached) as Context[]);
+        } catch {
+          router.replace("/login");
+        }
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
   }, [router]);
 
   async function submit() {

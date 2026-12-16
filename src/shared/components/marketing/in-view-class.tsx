@@ -22,14 +22,19 @@ export function InViewClass({
 
   React.useEffect(() => {
     if (typeof window === "undefined") return;
-    if (window.matchMedia("(prefers-reduced-motion:reduce)").matches) {
-      setActive(true);
-      return;
-    }
+    let cancelled = false;
     const node = ref.current;
-    if (!node || typeof IntersectionObserver === "undefined") {
-      setActive(true);
-      return;
+    if (
+      window.matchMedia("(prefers-reduced-motion:reduce)").matches ||
+      !node ||
+      typeof IntersectionObserver === "undefined"
+    ) {
+      queueMicrotask(() => {
+        if (!cancelled) setActive(true);
+      });
+      return () => {
+        cancelled = true;
+      };
     }
     const obs = new IntersectionObserver(
       (entries) => {
@@ -43,7 +48,10 @@ export function InViewClass({
       { threshold: 0.35 },
     );
     obs.observe(node);
-    return () => obs.disconnect();
+    return () => {
+      cancelled = true;
+      obs.disconnect();
+    };
   }, []);
 
   return (

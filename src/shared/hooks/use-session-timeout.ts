@@ -20,7 +20,6 @@ export function useSessionTimeout(
 
   React.useEffect(() => {
     if (!session) {
-      setRemaining(null);
       return;
     }
     const update = () => {
@@ -43,10 +42,13 @@ export function useSessionTimeout(
         onWarn?.();
       }
     };
-    update();
+    const initId = window.setTimeout(update, 0);
     const id = window.setInterval(update, 5000);
-    return () => window.clearInterval(id);
+    return () => {
+      window.clearTimeout(initId);
+      window.clearInterval(id);
+    };
   }, [session, warnBeforeSeconds, onWarn, onExpire, setSession]);
 
-  return remaining;
+  return session ? remaining : null;
 }

@@ -28,5 +28,37 @@ export default async function PayrollHome({ params }: PageProps<"/[locale]">) {
     redirect({ href: "/payroll-manager/dashboard", locale });
   }
 
-  return <Landing />;
+  const build = process.env.NEXT_PUBLIC_BUILD_NUMBER;
+
+  return (
+    <>
+      <Landing />
+      {build && (
+        <span
+          title={`Build #${build}`}
+          style={{
+            position: "fixed",
+            top: 12,
+            left: 12,
+            zIndex: 9999,
+            width: 32,
+            height: 32,
+            borderRadius: "50%",
+            background: "#1a1a1a",
+            color: "#fff",
+            fontSize: 11,
+            fontWeight: 700,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            boxShadow: "0 2px 8px rgba(0,0,0,.35)",
+            userSelect: "none",
+            cursor: "default",
+          }}
+        >
+          {build}
+        </span>
+      )}
+    </>
+  );
 }

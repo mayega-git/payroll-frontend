@@ -15,39 +15,31 @@
 export type RoleSlug =
   | "admin"
   | "hr-admin"
+  | "hr-director"
   | "payroll-manager"
   | "employee"
   | "manager"
-  // Dormant: out of the canonical 3-role set. No KSM role code maps here anymore,
-  // so these workspaces are unreachable. Kept in the union (and in sidebar.ts) only
-  // until their route trees are physically removed in a later cleanup.
+  // "doctor" is active for OCCUPATIONAL_DOCTOR; "controller" remains dormant until removed.
   | "doctor"
   | "controller";
 
 /**
- * KSM role code → frontend URL slug.
- *
- * CANONICAL SET — the business uses exactly three operational roles plus the
- * organisation's super admin:
- *   • EMPLOYEE        → employee         (self-service ; accounts created by the AdminRH)
- *   • HR_ADMIN        → hr-admin         ("AdminRH")
- *   • PAYROLL_MANAGER → payroll-manager  ("Gestionnaire de paie")
- *   • SUPER_ADMIN     → admin            (super admin of the organisation)
+ * KSM role code -> frontend URL slug.
  *
  * `PAYROLL_ADMIN` / `PAYROLL_EMPLOYEE` are the standalone-payroll variants of the
- * Payroll-manager / Employee workspaces (same roles, payroll-only tenants) — they
+ * Payroll-manager / Employee workspaces (same roles, payroll-only tenants) -- they
  * do NOT introduce a new workspace.
  *
- * Any other historical code (HR_DIRECTOR, HR_MANAGER, MANAGER, RECRUITER,
- * HR_CONTROLLER, ACCOUNTANT, …) is intentionally NOT mapped: those functions are
- * out of scope and must not surface a workspace. A session carrying only such a
- * code falls back to permission inference below.
+ * Unmapped historical codes (`RECRUITER`, `ACCOUNTANT`, ...) fall back to
+ * permission inference below (`inferRoleSlugFromPermissions` /
+ * `hasPayrollWorkspaceAccess`).
  */
 export const ROLE_CODE_TO_SLUG: Record<string, RoleSlug> = {
   SUPER_ADMIN: "admin",
   ORGANIZATION_ADMIN: "admin",
   OWNER: "admin",
   HR_ADMIN: "hr-admin",
+  HR_DIRECTOR: "hr-director",
   PAYROLL_MANAGER: "payroll-manager",
   PAYROLL_ADMIN: "payroll-manager",
   OCCUPATIONAL_DOCTOR: "doctor",
@@ -55,6 +47,21 @@ export const ROLE_CODE_TO_SLUG: Record<string, RoleSlug> = {
   PAYROLL_EMPLOYEE: "employee",
   MANAGER: "manager",
 };
+
+/**
+ * KSM serialises scoped role assignments with a `#SCOPE` suffix (e.g.
+ * `HR_DIRECTOR#ORGANIZATION:<uuid>` or `SUPER_ADMIN#TENANT`). Strip everything
+ * from the first `#` before matching against bare role codes.
+ */
+export function normalizeRoleCode(code: string): string {
+  const idx = code.indexOf("#");
+  return idx === -1 ? code : code.slice(0, idx);
+}
+
+/** Resolve a single KSM role code (with or without `#SCOPE` suffix) to its slug. */
+export function roleCodeToSlug(code: string): RoleSlug | undefined {
+  return ROLE_CODE_TO_SLUG[normalizeRoleCode(code)];
+}
 
 /**
  * "Comptes de gestion" — the privileged, NON-employee functions the super admin
@@ -141,6 +148,7 @@ export function canSelfServicePassword(
 export const MIGRATED_ROLES: ReadonlySet<RoleSlug> = new Set<RoleSlug>([
   "employee",
   "hr-admin",
+  "hr-director",
   "payroll-manager",
   "manager",
   "doctor",
@@ -151,29 +159,40 @@ export const MIGRATED_ROLES: ReadonlySet<RoleSlug> = new Set<RoleSlug>([
 /** Least-privilege fallback when a session carries no recognised role. */
 export const DEFAULT_ROLE_SLUG: RoleSlug = "employee";
 
+function collectMappedSlugs(
+  roles: readonly string[] | undefined | null,
+  permissions?: readonly string[] | undefined | null,
+): Set<RoleSlug> {
+  const fromRoles = new Set<RoleSlug>();
+  for (const code of roles ?? []) {
+    const slug = roleCodeToSlug(code);
+    if (slug) fromRoles.add(slug);
+  }
+  // Fall back to permission inference when no privileged role matched (e.g.
+  // scoped-only users with empty roles, or unmapped function codes such as
+  // RECRUITER alongside EMPLOYEE).
+  const hasPrivilegedFromRoles = [...fromRoles].some((s) => s !== "employee");
+  if (!hasPrivilegedFromRoles) {
+    fromRoles.add(inferRoleSlugFromPermissions(permissions));
+  }
+  return fromRoles;
+}
+
 /**
- * Resolve the active role slug from a list of KSM role codes. With one role per
- * account this is effectively `roles[0]`, but we scan defensively.
+ * Resolve the active role slug from a list of KSM role codes.
  *
- * If `roles` is empty (KSM's `discover-contexts` currently fails to populate
- * `UserOrganizationAccess.roleCodes` for users whose only org membership comes
- * from a `roles_core.user_role_assignment` — i.e. scoped-only users without a
- * business_actor_profile in the org), we infer the slug from the permissions
- * granted to the session. Each role template carries a permission set with
- * distinctive markers, listed below in *decreasing privilege* order so a user
- * with two overlapping role patterns is mapped to the more privileged one.
- *
- * Falls back to the least-privileged view (`employee`) when nothing matches.
+ * Role codes may carry a `#SCOPE` suffix (`HR_DIRECTOR#ORGANIZATION:<uuid>`,
+ * `SUPER_ADMIN#TENANT`), which is stripped via {@link roleCodeToSlug}. When no
+ * privileged role code maps directly (e.g. scoped-only users without a
+ * business_actor_profile, or unmapped roles such as `RECRUITER`), falls back to
+ * {@link inferRoleSlugFromPermissions}.
  */
 export function roleSlug(
   roles: readonly string[] | undefined | null,
   permissions?: readonly string[] | undefined | null,
 ): RoleSlug {
-  for (const code of roles ?? []) {
-    const slug = ROLE_CODE_TO_SLUG[code];
-    if (slug) return slug;
-  }
-  return inferRoleSlugFromPermissions(permissions);
+  const fromRoles = collectMappedSlugs(roles, permissions);
+  return SLUG_PRIORITY.find((s) => fromRoles.has(s)) ?? DEFAULT_ROLE_SLUG;
 }
 
 /**
@@ -195,6 +214,7 @@ export function inferRoleSlugFromPermissions(
   if (has("hrm:payroll:run")) return "payroll-manager";
   if (has("hrm:leave:approve")) return "manager";
   if (has("hrm:medical:create")) return "doctor";
+  if (has("hrm:training:create", "hrm:budget:create")) return "hr-director";
   return "employee";
 }
 
@@ -210,6 +230,7 @@ export function isMigratedRole(slug: RoleSlug): boolean {
 const SLUG_PRIORITY: readonly RoleSlug[] = [
   "admin",
   "hr-admin",
+  "hr-director",
   "payroll-manager",
   "manager",
   "controller",
@@ -233,12 +254,7 @@ export function entitledSlugs(
   roles: readonly string[] | undefined | null,
   permissions?: readonly string[] | undefined | null,
 ): RoleSlug[] {
-  const fromRoles = new Set<RoleSlug>();
-  for (const code of roles ?? []) {
-    const slug = ROLE_CODE_TO_SLUG[code];
-    if (slug) fromRoles.add(slug);
-  }
-  if (fromRoles.size === 0) fromRoles.add(inferRoleSlugFromPermissions(permissions));
+  const fromRoles = collectMappedSlugs(roles, permissions);
 
   // Migrated, switchable privileged spaces the user holds (employee excluded).
   const privileged = SLUG_PRIORITY.filter(
@@ -311,4 +327,40 @@ export function roleHomePath(
 ): string {
   const slug = defaultSlug(roles, permissions);
   return isMigratedRole(slug) ? `/${slug}/dashboard` : "/dashboard";
+}
+
+/** Resolve the counterpart app's base origin when crossing between HRM (3002) and Payroll (3001). */
+export function resolveCrossAppOrigin(
+  targetIsPayroll: boolean,
+  currentOrigin: string,
+  configuredUrl?: string | null,
+): string {
+  const trimmed = configuredUrl?.trim().replace(/\/$/, "");
+  if (trimmed) return trimmed;
+  if (targetIsPayroll) {
+    return currentOrigin.replace("://hrm.", "://payroll.").replace(":3002", ":3001");
+  }
+  return currentOrigin.replace("://payroll.", "://hrm.").replace(":3001", ":3002");
+}
+
+/** Determine whether a user's post-login landing path belongs to this app or the sibling app. */
+export function resolveLandingDestination(
+  roles: readonly string[] | undefined | null,
+  permissions: readonly string[] | undefined | null,
+  isPaieApp: boolean,
+): { home: string; crossApp: boolean } {
+  const home = roleHomePath(roles, permissions);
+  if (home === "/dashboard") {
+    return { home: isPaieApp ? "/payroll-manager/dashboard" : "/dashboard", crossApp: false };
+  }
+  if (!isPaieApp) {
+    return { home, crossApp: home.startsWith("/payroll-manager") };
+  }
+  if (home.startsWith("/payroll-manager")) {
+    return { home, crossApp: false };
+  }
+  if (hasPayrollWorkspaceAccess(permissions)) {
+    return { home: "/payroll-manager/dashboard", crossApp: false };
+  }
+  return { home, crossApp: true };
 }

@@ -2,20 +2,22 @@
 
 import { useQuery } from "@tanstack/react-query";
 
+import { useSession } from "@ksm/shared/components/providers/session-provider";
 import { isPaieApp } from "@ksm/shared/components/ui/app-brand";
 import { apiFetch } from "@ksm/shared/lib/api-client";
 import type { OrganizationServicesResponse } from "@ksm/shared/server/ksm/modules/organization";
 
 /**
- * Platform services the current organization is subscribed to. Only queried in the payroll build
- * (the sole place that needs to tell a standalone-payroll tenant from an HRM+Payroll one); cached
- * for the session.
+ * Platform services the current organization is subscribed to. Scoped by organizationId so
+ * switching organizations never serves stale service flags from the previous organization's cache.
  */
 export function useOrgServices() {
+  const { session } = useSession();
+  const orgId = session?.workspace?.organizationId ?? null;
   return useQuery({
-    queryKey: ["org", "services"],
+    queryKey: ["org", "services", orgId],
     queryFn: () => apiFetch<OrganizationServicesResponse>("/api/organization/services"),
-    enabled: isPaieApp,
+    enabled: isPaieApp && Boolean(orgId),
     staleTime: 5 * 60 * 1000,
   });
 }

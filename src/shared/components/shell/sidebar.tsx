@@ -1,7 +1,7 @@
 "use client";
 
 import { Check, ChevronsUpDown, LogOut } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import * as React from "react";
 
 import { useSession } from "@ksm/shared/components/providers/session-provider";
@@ -10,11 +10,18 @@ import { clearServiceWorkerCaches } from "@ksm/shared/components/pwa/service-wor
 import { clearPersistedQueryCache } from "@ksm/shared/lib/query-persistence";
 import { AppBrand, isPaieApp } from "@ksm/shared/components/ui/app-brand";
 import { Avatar } from "@ksm/shared/components/ui/avatar";
+import { clientEnv } from "@ksm/shared/env";
 import { useCan } from "@ksm/shared/hooks/use-can";
 import { useOrgServiceCodes } from "@ksm/shared/hooks/use-org-services";
 import { Link, usePathname, useRouter } from "@ksm/shared/i18n/navigation";
 import { apiFetch } from "@ksm/shared/lib/api-client";
-import { activeSlugFromPath, entitledSlugs, isMigratedRole, type RoleSlug } from "@ksm/shared/lib/roles";
+import {
+  activeSlugFromPath,
+  entitledSlugs,
+  isMigratedRole,
+  resolveCrossAppOrigin,
+  type RoleSlug,
+} from "@ksm/shared/lib/roles";
 import { type NavItem, type NavSection, sidebarForRole } from "@ksm/shared/lib/sidebar";
 import { cn } from "@ksm/shared/lib/utils";
 
@@ -22,6 +29,7 @@ export function Sidebar() {
   const t = useTranslations("shell");
   const tCommon = useTranslations("common");
   const tTopbar = useTranslations("shell.topbar");
+  const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
   const { session, setSession } = useSession();
@@ -51,6 +59,16 @@ export function Sidebar() {
     [rawSections, prefix],
   );
   const homeHref = withRolePrefix(prefix, "/dashboard");
+  const slugIsPayroll = slug === "payroll-manager";
+  const currentOrigin = typeof window !== "undefined" ? window.location.origin : clientEnv.NEXT_PUBLIC_APP_URL;
+  const crossAppOrigin =
+    slugIsPayroll !== isPaieApp
+      ? resolveCrossAppOrigin(
+          slugIsPayroll,
+          currentOrigin,
+          slugIsPayroll ? process.env.NEXT_PUBLIC_PAYROLL_APP_URL : process.env.NEXT_PUBLIC_HRM_APP_URL,
+        )
+      : null;
 
   async function logout() {
     try {
@@ -101,10 +119,12 @@ export function Sidebar() {
               const needsCross = targetIsPayroll ? !isPaieApp : isPaieApp;
               if (needsCross && typeof window !== "undefined") {
                 const origin = window.location.origin;
-                const cross = targetIsPayroll
-                  ? origin.replace("://hrm.", "://payroll.").replace(":3002", ":3001")
-                  : origin.replace("://payroll.", "://hrm.").replace(":3001", ":3002");
-                window.location.assign(`${cross}/${target}/dashboard`);
+                const cross = resolveCrossAppOrigin(
+                  targetIsPayroll,
+                  origin,
+                  targetIsPayroll ? process.env.NEXT_PUBLIC_PAYROLL_APP_URL : process.env.NEXT_PUBLIC_HRM_APP_URL,
+                );
+                window.location.assign(`${cross}/${locale}/${target}/dashboard`);
                 return;
               }
               router.push(`/${target}/dashboard`);
@@ -122,6 +142,8 @@ export function Sidebar() {
             section={section}
             t={t}
             pathname={pathname}
+            locale={locale}
+            crossAppOrigin={crossAppOrigin}
           />
         ))}
       </nav>
@@ -158,10 +180,14 @@ function SidebarSection({
   section,
   t,
   pathname,
+  locale,
+  crossAppOrigin,
 }: {
   section: NavSection;
   t: ReturnType<typeof useTranslations<"shell">>;
   pathname: string;
+  locale: string;
+  crossAppOrigin: string | null;
 }) {
   // Filter the section's items by the current user's permissions
   const visibleItems = section.items.filter((item) => {
@@ -180,7 +206,14 @@ function SidebarSection({
         </p>
       )}
       {visibleItems.map((item) => (
-        <SidebarItem key={item.href} item={item} active={isActive(pathname, item.href)} t={t} />
+        <SidebarItem
+          key={item.href}
+          item={item}
+          active={isActive(pathname, item.href)}
+          t={t}
+          locale={locale}
+          crossAppOrigin={crossAppOrigin}
+        />
       ))}
     </div>
   );
@@ -190,10 +223,14 @@ function SidebarItem({
   item,
   active,
   t,
+  locale,
+  crossAppOrigin,
 }: {
   item: NavItem;
   active: boolean;
   t: ReturnType<typeof useTranslations<"shell">>;
+  locale: string;
+  crossAppOrigin: string | null;
 }) {
   const tCommon = useTranslations("common.comingSoon");
   const can = useCan(item.permission ?? "");
@@ -204,17 +241,15 @@ function SidebarItem({
   // Hide when the org holds the named service (e.g. an HRM+Payroll org hides payroll-only screens).
   if (item.hideWhenService && orgServiceCodes?.includes(item.hideWhenService)) return null;
   const Icon = item.icon;
-  return (
-    <Link
-      href={item.href}
-      className={cn(
-        "relative flex min-h-[44px] w-full items-center gap-[11px] rounded-[12px] px-3 py-3 text-[13.5px] font-medium tracking-tight transition-colors duration-150",
-        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500/40",
-        !active && "text-ink-2 hover:bg-black/[0.04] hover:text-ink",
-        active &&
-          "bg-orange-50 font-semibold text-orange-700 before:absolute before:left-0 before:top-1/2 before:h-5 before:w-[3px] before:-translate-y-1/2 before:rounded-full before:bg-orange-500 before:content-['']",
-      )}
-    >
+  const cls = cn(
+    "relative flex min-h-[44px] w-full items-center gap-[11px] rounded-[12px] px-3 py-3 text-[13.5px] font-medium tracking-tight transition-colors duration-150",
+    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500/40",
+    !active && "text-ink-2 hover:bg-black/[0.04] hover:text-ink",
+    active &&
+      "bg-orange-50 font-semibold text-orange-700 before:absolute before:left-0 before:top-1/2 before:h-5 before:w-[3px] before:-translate-y-1/2 before:rounded-full before:bg-orange-500 before:content-['']",
+  );
+  const inner = (
+    <>
       <Icon className="relative h-[18px] w-[18px] shrink-0" />
       <span className="relative">{t(item.labelKey)}</span>
       {item.comingSoon && (
@@ -227,6 +262,19 @@ function SidebarItem({
           {tCommon("pill")}
         </span>
       )}
+    </>
+  );
+
+  if (crossAppOrigin) {
+    return (
+      <a href={`${crossAppOrigin}/${locale}${item.href}`} className={cls}>
+        {inner}
+      </a>
+    );
+  }
+  return (
+    <Link href={item.href} className={cls}>
+      {inner}
     </Link>
   );
 }

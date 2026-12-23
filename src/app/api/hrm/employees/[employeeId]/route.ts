@@ -22,7 +22,17 @@ export async function GET(
       const data = await employeesApi.getEmployee(employeeId, session);
       return Response.json({ ok: true, data });
     }
-    const local = await payrollEmployeesApi.getPayrollEmployee(employeeId, session);
+    const list = await payrollEmployeesApi.listPayrollEmployees(
+      session,
+      session.workspace?.organizationId,
+    );
+    const local = list.find((e) => e.id === employeeId);
+    if (!local) {
+      return Response.json(
+        { ok: false, status: 404, errorCode: "EMPLOYEE_NOT_FOUND", message: "Employee not found" },
+        { status: 404 },
+      );
+    }
     return Response.json({ ok: true, data: payrollEmployeesApi.toEmployeeResponse(local) });
   });
 }

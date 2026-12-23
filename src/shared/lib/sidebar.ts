@@ -143,8 +143,8 @@ const HR_ADMIN_SECTIONS: NavSection[] = [
     labelKey: "sections.pilotage",
     items: [
       { href: "/dashboard", labelKey: "nav.dashboard", icon: LayoutDashboard },
-      { href: "/analytics", labelKey: "nav.analytics", icon: ChartLine, comingSoon: true },
-      { href: "/kpi", labelKey: "nav.kpi", icon: Gauge, comingSoon: true },
+      { href: "/analytics", labelKey: "nav.analytics", icon: ChartLine, permission: "hrm:kpi:read" },
+      { href: "/kpi", labelKey: "nav.kpi", icon: Gauge, permission: "hrm:kpi:read" },
     ],
   },
   {
@@ -239,6 +239,95 @@ const HR_ADMIN_SECTIONS: NavSection[] = [
         icon: Stethoscope,
         permission: "hrm:medical:read",
       },
+      {
+        href: "/declarations",
+        labelKey: "nav.declarations",
+        icon: ShieldCheck,
+        permission: "hrm:declaration:read",
+      },
+    ],
+  },
+  {
+    labelKey: "sections.payroll",
+    items: [
+      {
+        href: "/payroll",
+        labelKey: "nav.payroll",
+        icon: Wallet,
+        permission: "hrm:payroll:read",
+      },
+    ],
+  },
+];
+
+// ──────────────────────────────────────────────────────────────────────────────
+// HR DIRECTOR — strategic HR (training, budgets, reviews, recruitment, KPI, read-only contracts/payroll)
+// ──────────────────────────────────────────────────────────────────────────────
+const HR_DIRECTOR_SECTIONS: NavSection[] = [
+  {
+    labelKey: "sections.pilotage",
+    items: [
+      { href: "/dashboard", labelKey: "nav.dashboard", icon: LayoutDashboard },
+      {
+        href: "/analytics",
+        labelKey: "nav.analytics",
+        icon: ChartLine,
+        permission: "hrm:kpi:read",
+      },
+      { href: "/kpi", labelKey: "nav.kpi", icon: Gauge, permission: "hrm:kpi:read" },
+    ],
+  },
+  {
+    labelKey: "sections.personnel",
+    items: [
+      {
+        href: "/employees",
+        labelKey: "nav.employees",
+        icon: Users,
+        permission: "hrm:employee:read",
+      },
+      {
+        href: "/contracts",
+        labelKey: "nav.contracts",
+        icon: FileText,
+        permission: "hrm:contract:read",
+      },
+      { href: "/skills", labelKey: "nav.skills", icon: Sparkles, permission: "hrm:skill:read" },
+      {
+        href: "/recruitment",
+        labelKey: "nav.recruitment",
+        icon: Briefcase,
+        permission: "hrm:recruitment:read",
+      },
+      {
+        href: "/recruitment/onboarding",
+        labelKey: "nav.onboarding",
+        icon: CheckSquare,
+        permission: "hrm:onboarding:read",
+      },
+    ],
+  },
+  {
+    labelKey: "sections.development",
+    items: [
+      { href: "/reviews", labelKey: "nav.reviews", icon: Target, permission: "hrm:review:read" },
+      {
+        href: "/trainings",
+        labelKey: "nav.trainings",
+        icon: GraduationCap,
+        permission: "hrm:training:read",
+      },
+      {
+        href: "/training-budgets",
+        labelKey: "nav.budget",
+        icon: ChartPie,
+        permission: "hrm:budget:read",
+      },
+    ],
+  },
+  {
+    labelKey: "sections.compliance",
+    items: [
       {
         href: "/declarations",
         labelKey: "nav.declarations",
@@ -546,6 +635,12 @@ const MANAGER_SECTIONS: NavSection[] = [
     labelKey: "sections.operations",
     items: [
       {
+        href: "/leaves",
+        labelKey: "nav.leaves",
+        icon: CalendarRange,
+        permission: "hrm:leave:approve",
+      },
+      {
         href: "/timesheets",
         labelKey: "nav.time",
         icon: Clock,
@@ -600,6 +695,7 @@ const ADMIN_SECTIONS: NavSection[] = [
 const SECTIONS_BY_ROLE: Record<RoleSlug, NavSection[]> = {
   employee: EMPLOYEE_SECTIONS,
   "hr-admin": HR_ADMIN_SECTIONS,
+  "hr-director": HR_DIRECTOR_SECTIONS,
   "payroll-manager": PAYROLL_MANAGER_SECTIONS,
   manager: MANAGER_SECTIONS,
   doctor: DOCTOR_SECTIONS,

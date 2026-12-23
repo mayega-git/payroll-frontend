@@ -6,10 +6,6 @@ import { requirePermissionRoute } from "@ksm/shared/server/handlers";
 import { hasPermission } from "@ksm/shared/server/permissions";
 import * as employeesApi from "@ksm/shared/server/ksm/modules/employees";
 import * as payrollEmployeesApi from "@ksm/shared/server/ksm/modules/payroll-employees";
-import {
-  createEmployeeOrchestrated,
-  type CreateEmployeeOrchestratedInput,
-} from "@ksm/shared/server/orchestration/create-employee";
 
 /**
  * Employee roster for the org. HRM tenants read it from hrm-core; standalone-payroll tenants
@@ -31,13 +27,5 @@ export async function GET(request: NextRequest) {
     // the payroll UI already consumes.
     const local = await payrollEmployeesApi.listPayrollEmployees(session, organizationId);
     return Response.json({ ok: true, data: local.map(payrollEmployeesApi.toEmployeeResponse) });
-  });
-}
-
-export async function POST(request: NextRequest) {
-  return requirePermissionRoute("hrm:employee:create", async (session) => {
-    const body = (await request.json()) as CreateEmployeeOrchestratedInput;
-    const result = await createEmployeeOrchestrated(body, session);
-    return Response.json({ ok: true, data: result }, { status: 201 });
   });
 }

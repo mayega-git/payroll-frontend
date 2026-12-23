@@ -21,6 +21,7 @@ import { Card } from "@ksm/shared/components/ui/card";
 import { Chip } from "@ksm/shared/components/ui/chip";
 import { IconTile } from "@ksm/shared/components/ui/icon-tile";
 import { useCan } from "@ksm/shared/hooks/use-can";
+import { useOrgServiceCodes } from "@ksm/shared/hooks/use-org-services";
 import { Link } from "@ksm/shared/i18n/navigation";
 import { apiFetch, BffApiError } from "@ksm/shared/lib/api-client";
 import { formatMoney, formatDate } from "@ksm/shared/lib/format";
@@ -640,6 +641,10 @@ function InlinePayslip({
 }) {
   const { session } = useSession();
   const canRun = useCan("hrm:payroll:run");
+  const canReadEmployees = useCan("hrm:employee:read");
+  const orgServiceCodes = useOrgServiceCodes();
+  const canLookupEmployee =
+    canReadEmployees || (orgServiceCodes !== null && !orgServiceCodes.includes("HRM"));
   const emailEnabled = canRun && isPayrollEmailable(runStatus);
 
   const entriesQuery = useQuery({
@@ -672,7 +677,8 @@ function InlinePayslip({
 
   const employeeQuery = useQuery({
     queryKey: ["hrm", "employee", firstEntry?.employeeId],
-    enabled: !!firstEntry?.employeeId,
+    enabled: !!firstEntry?.employeeId && canLookupEmployee,
+    retry: false,
     queryFn: () =>
       apiFetch<EmployeeResponse>(`/api/hrm/employees/${firstEntry!.employeeId}`),
   });

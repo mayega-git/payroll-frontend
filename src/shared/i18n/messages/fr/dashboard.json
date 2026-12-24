@@ -102,7 +102,7 @@
     "headline": "{actions} élément(s) en attente de votre part",
     "noProfile": {
       "title": "Aucun profil employé associé",
-      "body": "Votre compte ne dispose pas encore d'une fiche employé dans le système RH. Contactez votre administrateur RH pour qu'une fiche soit créée et liée à votre compte."
+      "body": "Votre compte ne dispose pas encore d'une fiche employé dans le système des Ressources Humaines. Contactez votre administrateur des Ressources Humaines pour qu'une fiche soit créée et liée à votre compte."
     },
     "actions": {
       "title": "À traiter",

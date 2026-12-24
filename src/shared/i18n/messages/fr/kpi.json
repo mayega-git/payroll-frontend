@@ -1,14 +1,14 @@
 {
-  "title": "Indicateurs RH",
-  "subtitle": "Suivi des indicateurs clés de performance RH",
+  "title": "Indicateurs des Ressources Humaines",
+  "subtitle": "Suivi des indicateurs clés de performance des Ressources Humaines",
   "analytics": {
-    "title": "Analytics RH",
+    "title": "Analytics des Ressources Humaines",
     "subtitle": "Tableau de bord analytique de l'organisation"
   },
   "loading": "Chargement des indicateurs…",
   "empty": {
     "title": "Aucun indicateur capturé",
-    "subtitle": "Enregistrez un premier snapshot pour suivre vos KPIs RH."
+    "subtitle": "Enregistrez un premier snapshot pour suivre vos KPIs des Ressources Humaines."
   },
   "metric": {
     "headcount": "Effectif actif / total",

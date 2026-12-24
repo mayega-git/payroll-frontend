@@ -21,13 +21,13 @@
       "leavesFoot": "8 to approve",
       "payroll": "Payroll mass",
       "payrollFoot": "January 2024",
-      "alerts": "HR alerts",
+      "alerts": "Human Resources alerts",
       "alertsFoot": "Action required"
     },
     "step": {
       "submitted": "Submitted",
       "manager": "Manager",
-      "hr": "HR",
+      "hr": "Human Resources",
       "paid": "Paid"
     },
     "table": {

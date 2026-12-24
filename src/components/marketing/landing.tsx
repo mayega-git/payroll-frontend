@@ -228,7 +228,6 @@ export async function Landing() {
                 <h4>{t("footer.account")}</h4>
                 <div className="lk">
                   <Link href="/login">{t("footer.signin")}</Link>
-                  <Link href="/forgot-password">{t("footer.forgot")}</Link>
                 </div>
               </div>
             </div>

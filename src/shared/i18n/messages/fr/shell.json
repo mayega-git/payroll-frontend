@@ -25,7 +25,7 @@
   "nav": {
     "administration": "Administration",
     "agencies": "Agences & sites",
-    "analytics": "Analytics RH",
+    "analytics": "Analytics des Ressources Humaines",
     "audit": "Journal d'audit",
     "budget": "Budget formation",
     "compliance": "Conformité",
@@ -92,7 +92,7 @@
   "workspaces": {
     "employee": "Espace employé",
     "manager": "Management d'équipe",
-    "hr-admin": "Administration RH",
+    "hr-admin": "Administration des Ressources Humaines",
     "payroll-manager": "Gestion de la paie",
     "doctor": "Médecine du travail",
     "controller": "Contrôle de gestion",

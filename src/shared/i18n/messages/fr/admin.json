@@ -1,15 +1,15 @@
 {
   "landing": {
-    "title": "Administration RH",
+    "title": "Administration des Ressources Humaines",
     "subtitle": "Gérez les accès : attribution des fonctions, comptes, rôles et journal d'audit.",
     "cards": {
       "roleAssignments": {
         "title": "Rôles & accès",
-        "description": "Attribuez AdminRH et Gestionnaire de paie aux comptes"
+        "description": "Attribuez Administrateur des Ressources Humaines et Gestionnaire de paie aux comptes"
       },
       "users": {
         "title": "Comptes de gestion",
-        "description": "Provisionnez les comptes AdminRH et paie, transmettez leurs accès"
+        "description": "Provisionnez les comptes Administrateur des Ressources Humaines et paie, transmettez leurs accès"
       },
       "audit": {
         "title": "Journal d'audit",
@@ -64,17 +64,17 @@
     "provisioned": "Rôles provisionnés",
     "empty": {
       "title": "Aucun rôle disponible",
-      "subtitle": "Provisionnez les rôles par défaut pour pouvoir attribuer AdminRH et Gestionnaire de paie.",
+      "subtitle": "Provisionnez les rôles par défaut pour pouvoir attribuer Administrateur des Ressources Humaines et Gestionnaire de paie.",
       "provision": "Provisionner les rôles par défaut"
     },
     "functions": {
       "HR_ADMIN": {
-        "title": "Administrateur RH",
-        "description": "Gestion opérationnelle complète du module RH"
+        "title": "Administrateur des Ressources Humaines",
+        "description": "Gestion opérationnelle complète du module des Ressources Humaines"
       },
       "HR_DIRECTOR": {
-        "title": "Directeur des RH",
-        "description": "Pilotage RH, formations, budgets et évaluations"
+        "title": "Directeur des Ressources Humaines",
+        "description": "Pilotage des Ressources Humaines, formations, budgets et évaluations"
       },
       "PAYROLL_MANAGER": {
         "title": "Gestionnaire de paie",
@@ -85,7 +85,7 @@
         "description": "Recrutement, candidatures et onboarding"
       },
       "HR_CONTROLLER": {
-        "title": "Contrôleur de gestion RH",
+        "title": "Contrôleur de gestion des Ressources Humaines",
         "description": "Indicateurs, reporting et contrôle de la masse salariale"
       },
       "OCCUPATIONAL_DOCTOR": {
@@ -125,7 +125,7 @@
       "governance": "Gouvernance"
     },
     "bannerTitle": "Source de vérité :",
-    "bannerText": "Ces données sont synchronisées dans tous vos documents RH dès l'enregistrement.",
+    "bannerText": "Ces données sont synchronisées dans tous vos documents des Ressources Humaines dès l'enregistrement.",
     "legalBannerText": "Ces données figurent sur vos bulletins de paie, contrats et déclarations fiscales. Toute modification prend effet immédiatement sur les prochains documents générés.",
     "contactBannerText": "L'email est normalisé en minuscules par organization_core. Il sert d'identifiant de contact dans les exports et les déclarations.",
     "uploadLogoLabel": "Cliquez ou glissez une image (PNG, JPG, SVG · max 2 Mo)",
@@ -252,9 +252,9 @@
   },
   "managementAccounts": {
     "title": "Comptes de gestion",
-    "subtitle": "Comptes privilégiés non liés à un employé (AdminRH, Gestionnaire de paie). Vous les provisionnez et transmettez leurs identifiants à la personne concernée.",
+    "subtitle": "Comptes privilégiés non liés à un employé (Administrateur des Ressources Humaines, Gestionnaire de paie). Vous les provisionnez et transmettez leurs identifiants à la personne concernée.",
     "new": "Créer un compte de gestion",
-    "employeeHint": "Les comptes des employés ne se créent pas ici : c'est l'AdminRH qui les crée, et chaque employé reçoit ses identifiants par email.",
+    "employeeHint": "Les comptes des employés ne se créent pas ici : c'est l'Administrateur des Ressources Humaines qui les crée, et chaque employé reçoit ses identifiants par email.",
     "empty": "Aucun compte de gestion pour l'instant.",
     "loadError": "Impossible de charger les comptes de gestion.",
     "columns": {

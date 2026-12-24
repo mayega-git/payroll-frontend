@@ -56,7 +56,7 @@
     "subtitle": "Déclarez vos heures, suivez leur validation et leur impact sur votre paie.",
     "new": "Nouvelle saisie",
     "empty": "Aucune saisie pour cette période.",
-    "noEmployee": "Aucune fiche employé associée à votre compte. Contactez votre administrateur RH.",
+    "noEmployee": "Aucune fiche employé associée à votre compte. Contactez votre administrateur des Ressources Humaines.",
     "period": "Période",
     "units": {
       "hours": "h",

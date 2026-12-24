@@ -140,7 +140,7 @@ export function cancelEnrollment(enrollmentId: string, session: AppSession) {
   );
 }
 
-// --- Self-service training requests (employee → manager/DRH approval) ---
+// --- Self-service training requests (employee → manager/Directeur des Ressources Humaines approval) ---
 
 export function requestTraining(
   body: { trainingId: string; employeeId: string; motivation?: string | null },

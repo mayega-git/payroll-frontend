@@ -1,0 +1,58 @@
+services:
+  web:
+    image: "${APP_IMAGE:-payroll-fronetnd:local}"
+    container_name: "${CONTAINER_NAME:-payroll-fronetnd}"
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      HOSTNAME: 0.0.0.0
+      PORT: 3000
+      # Sessions serveur (src/shared/server/session.ts) : le redis ci-dessous, prive a ce front.
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3000/ >/dev/null 2>&1 || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.payroll-fronetnd-web.rule=Host(`${APP_HOST:-demo.yowyob.com}`)"
+      - "traefik.http.routers.payroll-fronetnd-web.entrypoints=websecure"
+      - "traefik.http.routers.payroll-fronetnd-web.tls=true"
+      - "traefik.http.routers.payroll-fronetnd-web.tls.certresolver=letsencrypt"
+      - "traefik.http.services.payroll-fronetnd-web.loadbalancer.server.port=3000"
+      - "traefik.docker.network=yowyob"
+    networks:
+      - yowyob
+      - interne
+
+  redis:
+    image: redis:8.6.2-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    # Jamais sur le reseau partage : les sessions y seraient lisibles sans mot de passe.
+    networks:
+      - interne
+
+volumes:
+  redis-data:
+
+networks:
+  interne: {}
+  yowyob:
+    external: true
+    name: yowyob

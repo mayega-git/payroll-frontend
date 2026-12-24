@@ -52,7 +52,7 @@
     "confirm": "Reject and return",
     "cancel": "Cancel",
     "success": "Cycle rejected and sent back to the payroll manager",
-    "bannerTitle": "Cycle rejected by the HR administrator",
+    "bannerTitle": "Cycle rejected by the Human Resources administrator",
     "rejectedAt": "Rejected on {date}",
     "recalcHint": "Fix the flagged items then recalculate payroll to resubmit."
   },
@@ -60,7 +60,7 @@
     "emailAll": "Email all",
     "sending": "Sending…",
     "singleTooltip": "Email this payslip to the employee",
-    "disabledTooltip": "Email sending is unlocked once the HR admin validates the cycle",
+    "disabledTooltip": "Email sending is unlocked once the Human Resources admin validates the cycle",
     "singleSuccess": "Payslip sent to {email}",
     "bulkSuccess": "{count} payslips sent by email",
     "bulkPartial": "{sent} payslips sent, {failed} failure(s)",
@@ -77,8 +77,8 @@
       "deactivate": "Deactivate"
     },
     "hrmManaged": {
-      "title": "Employees managed by the HR module",
-      "body": "Your organization subscribes to the HR module: employee data is already available in the system and feeds payroll directly. CSV import is only needed for standalone-payroll organizations."
+      "title": "Employees managed by the Human Resources module",
+      "body": "Your organization subscribes to the Human Resources module: employee data is already available in the system and feeds payroll directly. CSV import is only needed for standalone-payroll organizations."
     },
     "legend": {
       "column": "Column",
@@ -106,10 +106,10 @@
       "compte": "Bank account or mobile-money number, per payment channel."
     },
     "source": {
-      "HRM": "Source: HR module",
-      "HRMHint": "Employees come from the HR module. Import a CSV to switch to standalone payroll mode.",
+      "HRM": "Source: Human Resources module",
+      "HRMHint": "Employees come from the Human Resources module. Import a CSV to switch to standalone payroll mode.",
       "LOCAL": "Source: local payroll data",
-      "LOCALHint": "The payroll engine uses the employees imported below, without depending on the HR module."
+      "LOCALHint": "The payroll engine uses the employees imported below, without depending on the Human Resources module."
     },
     "stats": {
       "total": "Total",
@@ -167,7 +167,7 @@
   "stepper": {
     "variables": "1 · Variables",
     "calculation": "2 · Calculation",
-    "review": "3 · HR Admin review",
+    "review": "3 · Human Resources Administrator review",
     "validation": "4 · Accountant approval",
     "payment": "5 · Payment"
   },
@@ -191,7 +191,7 @@
     "step": {
       "variables": "Variables",
       "calculation": "Calculation",
-      "review": "HR Admin review",
+      "review": "Human Resources Administrator review",
       "validation": "Accountant approval",
       "payment": "Payment"
     },
@@ -998,14 +998,6 @@
       "processing": "Processing…",
       "cancel": "Cancel"
     }
-  },
-  "account": {
-    "title": "My account",
-    "subtitle": "Manage the security of your access.",
-    "changeTitle": "Password",
-    "changeSubtitle": "Change your account password. Pick a strong password you don't use elsewhere.",
-    "managedTitle": "Password managed by your administrator",
-    "managedBody": "Your account belongs to an organisation. For security reasons, your password is reset by your organisation's administrator (super admin). Contact them to change it."
   },
   "crossApp": {
     "hrmDescription": "Payroll management is available in the Payroll application.",

@@ -71,8 +71,11 @@ export function Sidebar() {
       : null;
 
   async function logout() {
+    let portalLogout: string | null | undefined;
     try {
-      await apiFetch("/api/auth/logout", { method: "POST" });
+      ({ logoutUrl: portalLogout } = await apiFetch<{ logoutUrl?: string | null }>("/api/auth/logout", {
+        method: "POST",
+      }));
     } catch {
       // ignore — we still clear local state
     }
@@ -81,7 +84,9 @@ export function Sidebar() {
     clearServiceWorkerCaches();
     await clearPersistedQueryCache();
     setSession(null);
-    router.replace("/login");
+    // Le portail garde sa propre session : sans ce passage, « Connexion » reconnecterait aussitôt.
+    if (portalLogout) window.location.assign(portalLogout);
+    else router.replace("/login");
   }
 
   return (

@@ -2,7 +2,6 @@ import { setRequestLocale } from "next-intl/server";
 import { redirect } from "next/navigation";
 
 import { SessionProvider, type ClientSession } from "@ksm/shared/components/providers/session-provider";
-import { ForcePasswordChangeGate } from "@ksm/shared/components/auth/force-password-change-gate";
 import { HrmReconnectBanner } from "@ksm/shared/components/auth/hrm-reconnect-banner";
 import { OutboxSync } from "@ksm/shared/components/pwa/outbox-sync";
 import { Sidebar } from "@ksm/shared/components/shell/sidebar";
@@ -39,7 +38,6 @@ export default async function AppLayout({
           <div className="mx-auto w-full max-w-[1440px] px-9 py-8 pb-20">{children}</div>
         </main>
       </div>
-      <ForcePasswordChangeGate />
       <OutboxSync />
     </SessionProvider>
   );

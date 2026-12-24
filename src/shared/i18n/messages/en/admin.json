@@ -1,6 +1,6 @@
 {
   "landing": {
-    "title": "HR Administration",
+    "title": "Human Resources Administration",
     "subtitle": "Manage access: function assignments, accounts, roles and audit log.",
     "cards": {
       "roleAssignments": {
@@ -69,12 +69,12 @@
     },
     "functions": {
       "HR_ADMIN": {
-        "title": "HR Administrator",
-        "description": "Full operational management of the HR module"
+        "title": "Human Resources Administrator",
+        "description": "Full operational management of the Human Resources module"
       },
       "HR_DIRECTOR": {
-        "title": "HR Director",
-        "description": "HR steering, training, budgets and reviews"
+        "title": "Human Resources Director",
+        "description": "Human Resources steering, training, budgets and reviews"
       },
       "PAYROLL_MANAGER": {
         "title": "Payroll Manager",
@@ -85,7 +85,7 @@
         "description": "Recruitment, applications and onboarding"
       },
       "HR_CONTROLLER": {
-        "title": "HR Controller",
+        "title": "Human Resources Controller",
         "description": "Indicators, reporting and payroll cost control"
       },
       "OCCUPATIONAL_DOCTOR": {
@@ -125,7 +125,7 @@
       "governance": "Governance"
     },
     "bannerTitle": "Source of truth:",
-    "bannerText": "This data is synced across all your HR documents upon saving.",
+    "bannerText": "This data is synced across all your Human Resources documents upon saving.",
     "legalBannerText": "This data appears on your payslips, contracts and tax declarations. Any change takes effect immediately on the next generated documents.",
     "contactBannerText": "The email is normalized to lowercase by organization_core. It is used as a contact identifier in exports and declarations.",
     "uploadLogoLabel": "Click or drag an image (PNG, JPG, SVG · max 2 MB)",

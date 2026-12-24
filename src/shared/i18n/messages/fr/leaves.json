@@ -7,7 +7,7 @@
   },
   "queue": {
     "title": "Congés en attente",
-    "subtitle": "File d'approbation pour les managers et l'administration RH.",
+    "subtitle": "File d'approbation pour les managers et l'administration des Ressources Humaines.",
     "consoleTitle": "Gestion des congés",
     "consoleSubtitle": "Demandes des employés à examiner, approuver ou refuser.",
     "empty": "Aucune demande en attente. 🎉",
@@ -48,7 +48,7 @@
     "subtitle": "Soldes, demandes et historique de vos absences.",
     "new": "Nouvelle demande",
     "empty": "Aucune demande pour l'instant. Cliquez sur \"Nouvelle demande\" pour commencer.",
-    "noEmployee": "Aucune fiche employé associée à votre compte. Contactez votre administrateur RH.",
+    "noEmployee": "Aucune fiche employé associée à votre compte. Contactez votre administrateur des Ressources Humaines.",
     "viewDetail": "Voir le détail",
     "cancel": "Annuler",
     "columns": {

@@ -11,7 +11,7 @@ export type ApplicationStatus =
   | "OFFERED"
   | "REJECTED"
   | "HIRED";
-export type InterviewType = "RH" | "TECHNIQUE" | "FINAL";
+export type InterviewType = "Ressources Humaines" | "TECHNIQUE" | "FINAL";
 export type InterviewResult = "PENDING" | "PASS" | "FAIL";
 export type OnboardingTaskStatus = "PENDING" | "IN_PROGRESS" | "COMPLETED";
 

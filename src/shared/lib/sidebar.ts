@@ -21,7 +21,6 @@ import {
   Sparkles,
   Stethoscope,
   Target,
-  UserCog,
   Users,
   Wallet,
 } from "lucide-react";
@@ -136,7 +135,7 @@ const EMPLOYEE_SECTIONS: NavSection[] = [
 ];
 
 // ──────────────────────────────────────────────────────────────────────────────
-// HR ADMIN — full operational scope (includes former DRH, Manager, Recruiter)
+// HR ADMIN — full operational scope (includes former Directeur des Ressources Humaines, Manager, Recruiter)
 // ──────────────────────────────────────────────────────────────────────────────
 const HR_ADMIN_SECTIONS: NavSection[] = [
   {
@@ -434,9 +433,6 @@ const PAYROLL_MANAGER_SECTIONS: NavSection[] = [
         permission: "hrm:payroll:run",
       },
     ],
-  },
-  {
-    items: [{ href: "/account", labelKey: "nav.myAccount", icon: UserCog }],
   },
 ];
 

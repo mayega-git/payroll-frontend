@@ -5,6 +5,7 @@ import { Bell, HelpCircle, Search } from "lucide-react";
 import { useTranslations } from "next-intl";
 import * as React from "react";
 
+import { Link } from "@ksm/shared/i18n/navigation";
 import { useSession } from "@ksm/shared/components/providers/session-provider";
 import { GlobalSearch } from "@ksm/shared/components/shell/global-search";
 import { LocaleSwitcher } from "@ksm/shared/components/shell/locale-switcher";
@@ -97,13 +98,13 @@ export function Topbar({ notificationsCount }: TopbarProps) {
 
       <LocaleSwitcher />
 
-      <button
-        type="button"
+      <Link
+        href="/help"
         aria-label={t("help")}
         className="grid h-[38px] w-[38px] place-items-center rounded-[11px] border border-line bg-white text-ink-2 shadow-xs-brand transition-all duration-200 hover:-translate-y-px hover:border-line-strong hover:text-ink hover:shadow-sm-brand"
       >
         <HelpCircle className="h-[18px] w-[18px]" />
-      </button>
+      </Link>
 
       <button
         type="button"

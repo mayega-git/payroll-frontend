@@ -15,7 +15,7 @@
     "HIRED": "Embauché"
   },
   "interviewType": {
-    "RH": "RH",
+    "RH": "Ressources Humaines",
     "TECHNIQUE": "Technique",
     "FINAL": "Final"
   },
@@ -120,7 +120,7 @@
     },
     "convert": {
       "title": "Provisionner {name} comme employé",
-      "subtitle": "Saisissez les informations RH manquantes. Le matricule sera généré automatiquement.",
+      "subtitle": "Saisissez les informations des Ressources Humaines manquantes. Le matricule sera généré automatiquement.",
       "confirm": "Embaucher & créer",
       "success": "Employé créé · matricule {matricule}",
       "fields": {

@@ -104,7 +104,7 @@
     "request": {
       "cta": "Request a training",
       "title": "Request a training",
-      "subtitle": "Pick an open session and explain your need. Your manager / HR will approve it.",
+      "subtitle": "Pick an open session and explain your need. Your manager / Human Resources will approve it.",
       "sessionLabel": "Session",
       "sessionPlaceholder": "Select a session",
       "noSession": "No session open to requests.",

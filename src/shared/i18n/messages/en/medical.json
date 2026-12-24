@@ -113,8 +113,8 @@
   "mine": {
     "title": "My medical file",
     "subtitle": "Your fitness, your due dates and your certificates — in one place.",
-    "noEmployee": "No employee record linked to your account. Contact your HR admin.",
-    "disclaimer": "Your medical data is confidential and accessible only to occupational health / HR. Certificates you upload are submitted for validation.",
+    "noEmployee": "No employee record linked to your account. Contact your Human Resources admin.",
+    "disclaimer": "Your medical data is confidential and accessible only to occupational health / Human Resources. Certificates you upload are submitted for validation.",
     "visitsTitle": "Medical visits",
     "visitsEmpty": "No medical visit recorded.",
     "certificatesTitle": "Medical certificates",
@@ -134,10 +134,10 @@
     "upload": {
       "cta": "Upload a certificate",
       "title": "Upload a medical certificate",
-      "subtitle": "Upload your document (sick leave, fitness, vaccination…). It will be submitted to occupational health / HR.",
+      "subtitle": "Upload your document (sick leave, fitness, vaccination…). It will be submitted to occupational health / Human Resources.",
       "submit": "Submit",
       "cancel": "Cancel",
-      "success": "Certificate submitted. It will be reviewed by occupational health / HR.",
+      "success": "Certificate submitted. It will be reviewed by occupational health / Human Resources.",
       "types": {
         "ARRET_MALADIE": "Sick leave",
         "APTITUDE": "Fitness certificate",

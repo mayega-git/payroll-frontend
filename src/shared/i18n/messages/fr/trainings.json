@@ -104,7 +104,7 @@
     "request": {
       "cta": "Demander une formation",
       "title": "Demander une formation",
-      "subtitle": "Choisissez une session ouverte et expliquez votre besoin. Votre manager / la DRH validera.",
+      "subtitle": "Choisissez une session ouverte et expliquez votre besoin. Votre manager / la Directeur des Ressources Humaines validera.",
       "sessionLabel": "Session",
       "sessionPlaceholder": "Sélectionnez une session",
       "noSession": "Aucune session ouverte aux demandes.",

@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Enforce shared production infrastructure
+        run: bash scripts/check-production-compose.sh . docker-compose.prod.yml web payroll-fronetnd
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm install
+      # Le build genere les types de routes (PageProps, LayoutProps) : il precede le typage.
+      - run: npm run build
+        env:
+          # Valeurs factices, aucun appel pendant le build (comme dans le Dockerfile).
+          NEXT_PUBLIC_APP_URL: http://build.invalid
+          KSM_BASE_URL: http://build.invalid
+          KSM_CLIENT_ID: build
+          KSM_API_KEY: build
+          SESSION_SECRET: build_build_build_build_build_build_32
+      - run: npm run typecheck

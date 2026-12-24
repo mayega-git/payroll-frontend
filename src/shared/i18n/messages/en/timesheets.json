@@ -56,7 +56,7 @@
     "subtitle": "Declare your hours, track their approval and their impact on your pay.",
     "new": "New entry",
     "empty": "No entry for this period.",
-    "noEmployee": "No employee record linked to your account. Contact your HR admin.",
+    "noEmployee": "No employee record linked to your account. Contact your Human Resources admin.",
     "period": "Period",
     "units": {
       "hours": "h",

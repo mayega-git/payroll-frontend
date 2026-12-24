@@ -7,7 +7,7 @@
   },
   "queue": {
     "title": "Pending leaves",
-    "subtitle": "Approval queue for managers and HR admins.",
+    "subtitle": "Approval queue for managers and Human Resources admins.",
     "consoleTitle": "Leave management",
     "consoleSubtitle": "Employee requests to review, approve or reject.",
     "empty": "No pending request. 🎉",
@@ -48,7 +48,7 @@
     "subtitle": "Balances, requests and history of your time off.",
     "new": "New request",
     "empty": "No request yet. Click \"New request\" to start.",
-    "noEmployee": "No employee record linked to your account. Contact your HR admin.",
+    "noEmployee": "No employee record linked to your account. Contact your Human Resources admin.",
     "viewDetail": "View details",
     "cancel": "Cancel",
     "columns": {

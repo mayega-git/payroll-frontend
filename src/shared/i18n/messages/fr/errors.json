@@ -3,7 +3,7 @@
   "unauthorized": "Votre session a expiré. Veuillez vous reconnecter.",
   "forbidden": "Vous n'avez pas la permission d'effectuer cette action.",
   "organizationContextRequired": "Veuillez sélectionner une organisation pour continuer.",
-  "serviceNotSubscribed": "Le module RH n'est pas activé pour cette organisation.",
+  "serviceNotSubscribed": "Le module des Ressources Humaines n'est pas activé pour cette organisation.",
   "duplicateEmployee": "Un employé avec cette identité existe déjà.",
   "employeeNotFound": "Employé introuvable.",
   "insufficientLeaveBalance": "Solde de congés insuffisant.",

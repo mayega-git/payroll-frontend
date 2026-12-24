@@ -19,7 +19,7 @@ export const ERROR_CODES: Record<string, ErrorCodeDescriptor> = {
   FORBIDDEN: { i18nKey: "forbidden", actions: [{ kind: "toast", severity: "error" }] },
   ORGANIZATION_CONTEXT_REQUIRED: {
     i18nKey: "organizationContextRequired",
-    actions: [{ kind: "redirect", to: "/select-context" }],
+    actions: [{ kind: "redirect", to: "/login" }],
   },
   ORGANIZATION_SERVICE_NOT_SUBSCRIBED: {
     i18nKey: "serviceNotSubscribed",

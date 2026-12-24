@@ -6,7 +6,6 @@ import Redis from "ioredis";
 
 import { serverEnv } from "@ksm/shared/env";
 import type { AppSession } from "@ksm/shared/lib/types/auth";
-import type { DiscoveredContext } from "@ksm/shared/server/ksm/modules/auth";
 
 /**
  * Session is split in two for size reasons (a single user can hold dozens of
@@ -138,61 +137,4 @@ export async function destroySession(): Promise<void> {
     }
   }
   cookie.destroy();
-}
-
-/**
- * Connexion suspendue au second facteur. Le jeton du défi reste ici, côté serveur : le navigateur
- * ne reçoit qu'un identifiant aléatoire, et ce qu'il fallait pour finir la connexion (organisation
- * choisie, jeton de sélection) ne repasse pas par lui.
- */
-export type PendingMfaLogin = {
-  mfaToken: string;
-  channel: string;
-  origin: "login" | "select";
-  principal?: string;
-  clientOrgId?: string;
-  selectionToken?: string;
-  discoveredContext?: DiscoveredContext;
-};
-
-function mfaKey(id: string): string {
-  return `hrm:mfa:${id}`;
-}
-
-export async function savePendingMfa(pending: PendingMfaLogin, ttlSeconds: number): Promise<string> {
-  const id = newSid();
-  await redis().set(mfaKey(id), JSON.stringify(pending), "EX", Math.max(60, ttlSeconds));
-  return id;
-}
-
-export async function readPendingMfa(id: string): Promise<PendingMfaLogin | null> {
-  const raw = await redis().get(mfaKey(id));
-  return raw ? (JSON.parse(raw) as PendingMfaLogin) : null;
-}
-
-export async function clearPendingMfa(id: string): Promise<void> {
-  try {
-    await redis().del(mfaKey(id));
-  } catch {
-    // expire tout seul
-  }
-}
-
-/**
- * Partial update of an existing session (used after change-password to flip
- * forcePasswordChange off). No-op if the session is gone.
- */
-export async function patchSession(patch: Partial<AppSession>): Promise<void> {
-  const cookie = await getCookieSession();
-  if (!cookie.sid) return;
-  try {
-    const raw = await redis().get(sessionKey(cookie.sid));
-    if (!raw) return;
-    const current = JSON.parse(raw) as AppSession;
-    const next = { ...current, ...patch };
-    const ttl = serverEnv?.SESSION_TTL_SECONDS ?? 3600;
-    await redis().set(sessionKey(cookie.sid), JSON.stringify(next), "EX", ttl);
-  } catch {
-    // ignore
-  }
 }

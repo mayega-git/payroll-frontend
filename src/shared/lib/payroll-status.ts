@@ -75,7 +75,7 @@ export type PayrollStepKey = "variables" | "calculation" | "review" | "validatio
 
 /**
  * Maps a run status to the 5-step business stepper
- * (Variables → Calcul → Vérif. Admin RH → Approbation Comptable → Paiement).
+ * (Variables → Calcul → Vérif. Administrateur des Ressources Humaines → Approbation Comptable → Paiement).
  *
  * Each step carries the order at which it becomes "done"; it is "active" while
  * the run sits within the step's own range and "pending" before it is reached.

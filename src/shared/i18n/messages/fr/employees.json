@@ -79,7 +79,7 @@
       "bonASavoirText": "La création d'employé déclenche en cascade : génération du matricule, contrat initial, solde de congés (28 j) et création du compte avec envoi d'un email de bienvenue contenant les identifiants provisoires.",
       "etapesTitle": "Étapes du processus",
       "etape1": "1 · Saisie administrative",
-      "etape2": "2 · Validation DRH",
+      "etape2": "2 · Validation Directeur des Ressources Humaines",
       "etape3": "3 · Onboarding planifié",
       "etape4": "4 · Premier jour"
     },
@@ -105,7 +105,7 @@
     },
     "steps": {
       "identity": "Identité",
-      "hr": "RH",
+      "hr": "Ressources Humaines",
       "compensation": "Rémunération",
       "summary": "Récapitulatif"
     },

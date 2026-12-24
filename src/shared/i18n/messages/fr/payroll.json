@@ -52,7 +52,7 @@
     "confirm": "Rejeter et renvoyer",
     "cancel": "Annuler",
     "success": "Cycle rejeté et renvoyé au gestionnaire de paie",
-    "bannerTitle": "Cycle rejeté par l'administrateur RH",
+    "bannerTitle": "Cycle rejeté par l'administrateur des Ressources Humaines",
     "rejectedAt": "Rejeté le {date}",
     "recalcHint": "Corrigez les éléments concernés puis recalculez la paie pour soumettre à nouveau."
   },
@@ -60,7 +60,7 @@
     "emailAll": "Envoyer à tous",
     "sending": "Envoi en cours…",
     "singleTooltip": "Envoyer le bulletin par email à cet employé",
-    "disabledTooltip": "L'envoi par email est disponible une fois le cycle validé par l'Admin RH",
+    "disabledTooltip": "L'envoi par email est disponible une fois le cycle validé par l'Administrateur des Ressources Humaines",
     "singleSuccess": "Bulletin envoyé à {email}",
     "bulkSuccess": "{count} bulletins envoyés par email",
     "bulkPartial": "{sent} bulletins envoyés, {failed} échec(s)",
@@ -77,8 +77,8 @@
       "deactivate": "Désactiver"
     },
     "hrmManaged": {
-      "title": "Employés gérés par le module RH",
-      "body": "Votre organisation a souscrit au module RH : les données employés sont déjà disponibles dans le système et alimentent directement la paie. L'import CSV n'est nécessaire que pour les organisations en paie autonome."
+      "title": "Employés gérés par le module des Ressources Humaines",
+      "body": "Votre organisation a souscrit au module des Ressources Humaines : les données employés sont déjà disponibles dans le système et alimentent directement la paie. L'import CSV n'est nécessaire que pour les organisations en paie autonome."
     },
     "legend": {
       "column": "Colonne",
@@ -106,10 +106,10 @@
       "compte": "Numéro de compte bancaire ou mobile money, selon le mode de paiement."
     },
     "source": {
-      "HRM": "Source : module RH",
-      "HRMHint": "Les employés proviennent du module RH. Importez un CSV pour passer en mode paie autonome.",
+      "HRM": "Source : module des Ressources Humaines",
+      "HRMHint": "Les employés proviennent du module des Ressources Humaines. Importez un CSV pour passer en mode paie autonome.",
       "LOCAL": "Source : données paie locales",
-      "LOCALHint": "Le moteur de paie utilise les employés importés ci-dessous, sans dépendre du module RH."
+      "LOCALHint": "Le moteur de paie utilise les employés importés ci-dessous, sans dépendre du module des Ressources Humaines."
     },
     "stats": {
       "total": "Total",
@@ -167,7 +167,7 @@
   "stepper": {
     "variables": "1 · Variables",
     "calculation": "2 · Calcul",
-    "review": "3 · Vérif. Admin RH",
+    "review": "3 · Vérif. Administrateur des Ressources Humaines",
     "validation": "4 · Approbation Comptable",
     "payment": "5 · Paiement"
   },
@@ -191,7 +191,7 @@
     "step": {
       "variables": "Variables",
       "calculation": "Calcul",
-      "review": "Vérif. Admin RH",
+      "review": "Vérif. Administrateur des Ressources Humaines",
       "validation": "Approbation Comptable",
       "payment": "Paiement"
     },
@@ -998,14 +998,6 @@
       "processing": "Traitement…",
       "cancel": "Annuler"
     }
-  },
-  "account": {
-    "title": "Mon compte",
-    "subtitle": "Gérez la sécurité de votre accès.",
-    "changeTitle": "Mot de passe",
-    "changeSubtitle": "Modifiez le mot de passe de votre compte. Choisissez un mot de passe fort que vous n'utilisez pas ailleurs.",
-    "managedTitle": "Mot de passe géré par votre administrateur",
-    "managedBody": "Votre compte est rattaché à une organisation. Pour des raisons de sécurité, votre mot de passe est réinitialisé par l'administrateur (super admin) de votre organisation. Contactez-le pour le modifier."
   },
   "crossApp": {
     "hrmDescription": "La gestion de la paie est disponible dans l'application Paie.",

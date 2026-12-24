@@ -1,14 +1,14 @@
 {
-  "title": "HR Indicators",
-  "subtitle": "Tracking of HR key performance indicators",
+  "title": "Human Resources Indicators",
+  "subtitle": "Tracking of Human Resources key performance indicators",
   "analytics": {
-    "title": "HR Analytics",
+    "title": "Human Resources Analytics",
     "subtitle": "Organization analytics dashboard"
   },
   "loading": "Loading indicators…",
   "empty": {
     "title": "No indicators captured",
-    "subtitle": "Record a first snapshot to track your HR KPIs."
+    "subtitle": "Record a first snapshot to track your Human Resources KPIs."
   },
   "metric": {
     "headcount": "Active / total headcount",

@@ -3,7 +3,7 @@
   "unauthorized": "Your session has expired. Please sign in again.",
   "forbidden": "You do not have permission to perform this action.",
   "organizationContextRequired": "Please select an organization to continue.",
-  "serviceNotSubscribed": "The HR module is not enabled for this organization.",
+  "serviceNotSubscribed": "The Human Resources module is not enabled for this organization.",
   "duplicateEmployee": "An employee with this identity already exists.",
   "employeeNotFound": "Employee not found.",
   "insufficientLeaveBalance": "Insufficient leave balance.",

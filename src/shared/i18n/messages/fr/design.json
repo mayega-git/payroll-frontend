@@ -21,13 +21,13 @@
       "leavesFoot": "8 à valider",
       "payroll": "Masse salariale",
       "payrollFoot": "Janvier 2024",
-      "alerts": "Alertes RH",
+      "alerts": "Alertes des Ressources Humaines",
       "alertsFoot": "Actions requises"
     },
     "step": {
       "submitted": "Soumis",
       "manager": "Manager",
-      "hr": "RH",
+      "hr": "Ressources Humaines",
       "paid": "Payé"
     },
     "table": {

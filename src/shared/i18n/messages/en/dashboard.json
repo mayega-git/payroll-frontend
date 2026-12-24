@@ -102,7 +102,7 @@
     "headline": "{actions} item(s) awaiting your attention",
     "noProfile": {
       "title": "No employee profile linked",
-      "body": "Your account does not yet have an employee record in the HR system. Please contact your HR administrator so a record can be created and linked to your account."
+      "body": "Your account does not yet have an employee record in the Human Resources system. Please contact your Human Resources administrator so a record can be created and linked to your account."
     },
     "actions": {
       "title": "To do",

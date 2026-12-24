@@ -15,7 +15,7 @@ import * as adminApi from "@ksm/shared/server/ksm/modules/admin";
  * new tenant:
  *
  *   1. The HRM role *templates* (HR_ADMIN, PAYROLL_MANAGER, EMPLOYEE, …) do not
- *      exist yet, so the SuperAdmin has nothing to assign when creating a DRH or
+ *      exist yet, so the SuperAdmin has nothing to assign when creating a Directeur des Ressources Humaines or
  *      an employee. → `POST /api/administration/roles/defaults` (idempotent).
  *      This is the critical step and needs **no re-login**: creating other users
  *      only requires `tenant:admin` + `administration:assignments:write`, never

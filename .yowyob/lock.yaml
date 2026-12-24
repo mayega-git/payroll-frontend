@@ -1,0 +1,35 @@
+lock:
+  generatedAt: 2026-12-24T08:07:31.178Z
+  initializrVersion: 4.3.0
+  templates:
+    frontend-nextjs: 0.1.0
+  generatedFiles:
+    - README.md
+    - package.json
+    - Dockerfile
+    - docker-compose.yml
+    - docker-compose.prod.yml
+    - .env.example
+    - scripts/check-production-compose.sh
+    - .github/workflows/ci.yml
+    - .github/workflows/docker-publish.yml
+    - .github/workflows/deploy.yml
+    - .yowyob/project.yaml
+    - .yowyob/lock.yaml
+    - .yowyob/infrastructure.yaml
+    - .yowyob/features.json
+    - FEATURES.md
+    - src/kernel/generated/hrmClient.ts
+    - src/kernel/generated/payrollClient.ts
+    - src/kernel/generated/settingsClient.ts
+    - src/kernel/generated/notificationClient.ts
+    - src/kernel/generated/educationClient.ts
+    - src/kernel/generated/forumClient.ts
+    - src/kernel/generated/newsletterClient.ts
+    - src/kernel/generated/organizationClient.ts
+    - src/kernel/generated/authClient.ts
+    - src/kernel/generated/fileClient.ts
+    - src/kernel/generated/actorClient.ts
+    - src/kernel/generated/administrationClient.ts
+    - src/kernel/generated/index.ts
+    - API_USAGE.md

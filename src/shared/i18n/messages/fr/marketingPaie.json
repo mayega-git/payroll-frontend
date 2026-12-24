@@ -95,7 +95,7 @@
         "desc": "Barèmes, plafonds et déclarations sont le socle du moteur, pas des plugins ajoutés après coup."
       },
       "autonomous": {
-        "title": "Utilisable seul ou avec le RH",
+        "title": "Utilisable seul ou avec le des Ressources Humaines",
         "desc": "Mode paie autonome : importez vos employés et lancez vos cycles. Ou branchez-le à KSM HRM pour partager les dossiers."
       },
       "audit": {
@@ -113,7 +113,7 @@
         "a": "Oui. Les barèmes IRPP, CAC, CFC et les cotisations CNPS sont intégrés au moteur de calcul et maintenus à jour. Chaque bulletin détaille les bases, taux et montants appliqués."
       },
       "q2": {
-        "q": "Peut-on utiliser la paie sans le module RH ?",
+        "q": "Peut-on utiliser la paie sans le module des Ressources Humaines ?",
         "a": "Oui. KSM Paie fonctionne en mode autonome : vous importez vos employés (CSV) et lancez vos cycles, sans activer le reste."
       },
       "q3": {

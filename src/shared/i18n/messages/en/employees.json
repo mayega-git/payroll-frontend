@@ -79,7 +79,7 @@
       "bonASavoirText": "Creating an employee triggers: employee code generation, initial contract, leave balance (28 days) and a login account with a welcome email containing temporary credentials.",
       "etapesTitle": "Process steps",
       "etape1": "1 · Administrative entry",
-      "etape2": "2 · HR validation",
+      "etape2": "2 · Human Resources validation",
       "etape3": "3 · Onboarding scheduled",
       "etape4": "4 · First day"
     },
@@ -105,7 +105,7 @@
     },
     "steps": {
       "identity": "Identity",
-      "hr": "HR",
+      "hr": "Human Resources",
       "compensation": "Compensation",
       "summary": "Review"
     },

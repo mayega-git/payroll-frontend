@@ -95,7 +95,7 @@
         "desc": "Schedules, ceilings and filings are the foundation of the engine, not plugins bolted on later."
       },
       "autonomous": {
-        "title": "Standalone or with HR",
+        "title": "Standalone or with Human Resources",
         "desc": "Standalone payroll mode: import your employees and run cycles. Or connect it to KSM HRM to share records."
       },
       "audit": {
@@ -113,7 +113,7 @@
         "a": "Yes. IRPP, CAC, CFC schedules and CNPS contributions are built into the engine and kept up to date. Every payslip details the bases, rates and amounts applied."
       },
       "q2": {
-        "q": "Can payroll be used without the HR module?",
+        "q": "Can payroll be used without the Human Resources module?",
         "a": "Yes. KSM Payroll runs in standalone mode: import your employees (CSV) and run cycles, without enabling the rest."
       },
       "q3": {

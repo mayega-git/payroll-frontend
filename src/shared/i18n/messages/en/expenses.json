@@ -86,7 +86,7 @@
   },
   "new": {
     "title": "New expense report",
-    "noEmployeeRecord": "No employee record linked to your account. Contact HR.",
+    "noEmployeeRecord": "No employee record linked to your account. Contact Human Resources.",
     "subtitle": "Add your expenses and attach the receipts.",
     "fields": {
       "objet": "Report purpose",

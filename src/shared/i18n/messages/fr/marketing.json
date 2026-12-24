@@ -8,7 +8,7 @@
   },
   "hero": {
     "badge": "Ressources humaines · Cameroun / CEMAC",
-    "title1": "Toute la vie RH",
+    "title1": "Toute la vie des Ressources Humaines",
     "titleAccent": "de vos équipes,",
     "title2": "au même endroit.",
     "subtitle": "KSM HRM réunit dossiers, congés, pointages, recrutement, formation et notes de frais dans une seule plateforme bilingue, pensée pour les PME du Cameroun et de la CEMAC.",
@@ -18,11 +18,11 @@
     "meta": "CNPS · IRPP · CAC / CFC · Mobile Money · XAF"
   },
   "stats": {
-    "title": "Une plateforme, tout votre back-office RH",
+    "title": "Une plateforme, tout votre back-office des Ressources Humaines",
     "items": {
       "modules": {
         "value": "12+",
-        "label": "modules RH intégrés"
+        "label": "modules Ressources Humaines intégrés"
       },
       "compliance": {
         "value": "100%",
@@ -83,10 +83,10 @@
     "items": {
       "employee": {
         "title": "Employé",
-        "desc": "Self-service : bulletins, congés, notes de frais, profil et photo sans passer par les RH."
+        "desc": "Self-service : bulletins, congés, notes de frais, profil et photo sans passer par les Ressources Humaines."
       },
       "hrAdmin": {
-        "title": "AdminRH",
+        "title": "Administrateur des Ressources Humaines",
         "desc": "Pilote tout l'opérationnel : dossiers, contrats, congés, recrutement, validation de paie."
       },
       "payrollManager": {
@@ -115,7 +115,7 @@
       "bilingual": "Bilingue FR/EN complet",
       "selfService": "Self-service employé",
       "roleSpaces": "Espace dédié par rôle",
-      "hrSuite": "Suite RH complète (au-delà de la paie)",
+      "hrSuite": "Suite des Ressources Humaines complète (au-delà de la paie)",
       "localContext": "Ancré Cameroun / CEMAC"
     },
     "partialGlobal": "Rare ou via partenaires",
@@ -132,7 +132,7 @@
       },
       "clarity": {
         "title": "Un rôle, un espace, zéro confusion",
-        "desc": "Employé, AdminRH, Paie, Super Admin : chacun a son interface, ses permissions, son périmètre."
+        "desc": "Employé, Administrateur des Ressources Humaines, Paie, Super Admin : chacun a son interface, ses permissions, son périmètre."
       },
       "trust": {
         "title": "Vos données restent les vôtres",
@@ -146,11 +146,11 @@
     "items": {
       "q1": {
         "q": "Comment mes employés reçoivent-ils leurs accès ?",
-        "a": "L'AdminRH crée le dossier employé ; l'employé reçoit ses identifiants par email et change son mot de passe à la première connexion. Les comptes de gestion sont remis en main propre par le Super Admin."
+        "a": "L'Administrateur des Ressources Humaines crée le dossier employé ; l'employé reçoit ses identifiants par email et change son mot de passe à la première connexion. Les comptes de gestion sont remis en main propre par le Super Admin."
       },
       "q2": {
         "q": "Un employé peut-il gérer ses congés, frais et profil lui-même ?",
-        "a": "Oui. Chaque employé dispose d'un espace self-service : demandes de congé, notes de frais, mise à jour du profil et de la photo, sans passer par les RH."
+        "a": "Oui. Chaque employé dispose d'un espace self-service : demandes de congé, notes de frais, mise à jour du profil et de la photo, sans passer par les Ressources Humaines."
       },
       "q3": {
         "q": "Mes données sont-elles en sécurité ?",
@@ -162,19 +162,19 @@
       },
       "q5": {
         "q": "Comment migrer depuis Excel ou un autre outil ?",
-        "a": "Un import guidé (CSV) permet de reprendre vos employés et données RH. Votre historique reste consultable dès le départ."
+        "a": "Un import guidé (CSV) permet de reprendre vos employés et données des Ressources Humaines. Votre historique reste consultable dès le départ."
       }
     },
     "kicker": "Questions"
   },
   "cta": {
-    "title": "Prêt à moderniser votre RH ?",
+    "title": "Prêt à moderniser vos Ressources Humaines ?",
     "subtitle": "Connectez-vous à votre espace, ou contactez-nous pour ouvrir celui de votre organisation.",
     "button": "Se connecter",
     "secondary": "Voir les fonctionnalités"
   },
   "footer": {
-    "tagline": "La gestion RH pour le Cameroun et la CEMAC.",
+    "tagline": "La gestion des Ressources Humaines pour le Cameroun et la CEMAC.",
     "product": "Produit",
     "linkFeatures": "Fonctionnalités",
     "linkPayroll": "Paie",

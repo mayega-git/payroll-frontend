@@ -65,14 +65,14 @@ export function roleCodeToSlug(code: string): RoleSlug | undefined {
 
 /**
  * "Comptes de gestion" — the privileged, NON-employee functions the super admin
- * provisions and whose credentials they transmit manually (AdminRH, Gestionnaire
+ * provisions and whose credentials they transmit manually (Administrateur des Ressources Humaines, Gestionnaire
  * de paie). Each is single-holder per organisation (see `exclusive-roles.ts`).
  *
  * Single source of truth, importable from both client and server (this module is
  * framework-free). `EXCLUSIVE_FUNCTION_CODES` in the server-only `exclusive-roles`
  * module derives from this list.
  *
- * Note: the EMPLOYEE role is excluded (employees are created by the AdminRH, not
+ * Note: the EMPLOYEE role is excluded (employees are created by the Administrateur des Ressources Humaines, not
  * here), and SUPER_ADMIN is excluded (org owner, self-assigned at bootstrap).
  */
 export const MANAGEMENT_FUNCTION_CODES = [
@@ -98,45 +98,6 @@ export type ManagementFunctionCode = (typeof MANAGEMENT_FUNCTION_CODES)[number];
 
 export function isManagementFunctionCode(code: string): code is ManagementFunctionCode {
   return (MANAGEMENT_FUNCTION_CODES as readonly string[]).includes(code);
-}
-
-/**
- * An "employee account" is a plain self-service account. Management and admin accounts (HR_ADMIN,
- * PAYROLL_MANAGER, OCCUPATIONAL_DOCTOR, SUPER_ADMIN…) are NOT employee accounts.
- *
- * Resolved via {@link roleSlug} — the same source the sidebar uses — because the session often
- * carries no role code (KSM leaves roleCodes empty for scoped-only users) and the role is inferred
- * from permissions instead. A management account's permissions resolve to a management slug, so it
- * is correctly excluded.
- *
- * This gates self-service password management: only employees may change their own password or run
- * the self-service reset. Management credentials are handled by the organisation's super admin.
- */
-export function isEmployeeAccount(roleCodes: string[] | undefined, permissions: string[] | undefined): boolean {
-  return roleSlug(roleCodes ?? [], permissions ?? []) === "employee";
-}
-
-/**
- * Whether the signed-in account may change its own password from within the app. The rule differs
- * by product build:
- *
- *  - **HRM**: employee accounts only. Management credentials (HR_ADMIN, OCCUPATIONAL_DOCTOR…) are
- *    reset by the organisation's super admin — see {@link isEmployeeAccount}.
- *  - **Paie**: there are no employee accounts. A **standalone-payroll** manager (a tenant with no
- *    HRM module, i.e. lacking `hrm:employee:read`) may change their own password. A payroll manager
- *    of an **HRM+Paie** organisation is provisioned by that org's admin and must contact them.
- *
- * The standalone signal (`!hrm:employee:read`) is the same one the payroll UI already uses to tell
- * standalone tenants from HRM+Paie tenants.
- */
-export function canSelfServicePassword(
-  roleCodes: string[] | undefined,
-  permissions: string[] | undefined,
-): boolean {
-  if (process.env.NEXT_PUBLIC_APP_VARIANT === "paie") {
-    return !(permissions ?? []).includes("hrm:employee:read");
-  }
-  return isEmployeeAccount(roleCodes, permissions);
 }
 
 /**
@@ -238,6 +199,39 @@ const SLUG_PRIORITY: readonly RoleSlug[] = [
   "employee",
 ];
 
+/** The system administrator consults the HRM and payroll modules without changing any of them. */
+export function isSystemAdmin(roles: readonly string[] | undefined | null): boolean {
+  return (roles ?? []).some((role) => {
+    const code = role.split("#")[0];
+    return code === "SUPER_ADMIN";
+  });
+}
+
+/** The system administrator keeps HRM reading rights only, and none on the medical module. */
+export function readOnlyPermissions(
+  roles: readonly string[] | undefined | null,
+  permissions: readonly string[],
+  rolePermissions: readonly string[] = [],
+): string[] {
+  if (!isSystemAdmin(roles)) return [...permissions];
+  const bare = (permission: string) => permission.split("#")[0] ?? permission;
+  const writable = new Set(rolePermissions.map(bare));
+  const doctor = writableRoleCodes(roles).includes("OCCUPATIONAL_DOCTOR");
+  return permissions.filter((permission) => {
+    const code = bare(permission);
+    if (code.startsWith("hrm:medical:") && !doctor) return false;
+    return !code.startsWith("hrm:") || code.endsWith(":read") || writable.has(code);
+  });
+}
+
+/** Rôles dont l'administrateur système garde les droits d'écriture : employé et fonctions qu'il s'est données. */
+export function writableRoleCodes(roles: readonly string[] | undefined | null): string[] {
+  const held = (roles ?? [])
+    .map((role) => role.split("#")[0] ?? role)
+    .filter((code) => (MANAGEMENT_FUNCTION_CODES as readonly string[]).includes(code));
+  return ["EMPLOYEE", ...held];
+}
+
 /**
  * All workspaces a user may enter. A single account can hold several roles —
  * a company employee may be assigned a management function (Payroll Manager,
@@ -254,6 +248,9 @@ export function entitledSlugs(
   roles: readonly string[] | undefined | null,
   permissions?: readonly string[] | undefined | null,
 ): RoleSlug[] {
+  // One workspace only: the system administrator consults, it does not act as an employee or HR.
+  if (isSystemAdmin(roles)) return ["payroll-manager"];
+
   const fromRoles = collectMappedSlugs(roles, permissions);
 
   // Migrated, switchable privileged spaces the user holds (employee excluded).

@@ -86,7 +86,7 @@
   },
   "new": {
     "title": "Nouvelle note de frais",
-    "noEmployeeRecord": "Aucun dossier employé lié à votre compte. Contactez votre RH.",
+    "noEmployeeRecord": "Aucun dossier employé lié à votre compte. Contactez vos Ressources Humaines.",
     "subtitle": "Ajoutez vos dépenses et joignez les justificatifs.",
     "fields": {
       "objet": "Objet de la note",

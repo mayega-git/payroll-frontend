@@ -9,7 +9,7 @@
   "hero": {
     "badge": "Human resources · Cameroon / CEMAC",
     "title1": "Your team's whole",
-    "titleAccent": "HR journey,",
+    "titleAccent": "Human Resources journey,",
     "title2": "in one place.",
     "subtitle": "KSM HRM brings employee records, leave, time, recruitment, training and expenses into one bilingual platform, built for SMEs across Cameroon and CEMAC.",
     "ctaPrimary": "Sign in",
@@ -18,11 +18,11 @@
     "meta": "CNPS · IRPP · CAC / CFC · Mobile Money · XAF"
   },
   "stats": {
-    "title": "One platform, your entire HR back office",
+    "title": "One platform, your entire Human Resources back office",
     "items": {
       "modules": {
         "value": "12+",
-        "label": "integrated HR modules"
+        "label": "integrated Human Resources modules"
       },
       "compliance": {
         "value": "100%",
@@ -83,10 +83,10 @@
     "items": {
       "employee": {
         "title": "Employee",
-        "desc": "Self-service: payslips, leave, expenses, profile and photo — without going through HR."
+        "desc": "Self-service: payslips, leave, expenses, profile and photo — without going through Human Resources."
       },
       "hrAdmin": {
-        "title": "HR Admin",
+        "title": "Human Resources Administrator",
         "desc": "Runs all operations: records, contracts, leave, recruitment, payroll validation."
       },
       "payrollManager": {
@@ -115,7 +115,7 @@
       "bilingual": "Fully bilingual FR/EN",
       "selfService": "Employee self-service",
       "roleSpaces": "Dedicated workspace per role",
-      "hrSuite": "Full HR suite (beyond payroll)",
+      "hrSuite": "Full Human Resources suite (beyond payroll)",
       "localContext": "Anchored in Cameroon / CEMAC"
     },
     "partialGlobal": "Rare or via partners",
@@ -132,7 +132,7 @@
       },
       "clarity": {
         "title": "One role, one workspace, zero confusion",
-        "desc": "Employee, HR Admin, Payroll, Super Admin: each gets their own interface, permissions and scope."
+        "desc": "Employee, Human Resources Administrator, Payroll, Super Admin: each gets their own interface, permissions and scope."
       },
       "trust": {
         "title": "Your data stays yours",
@@ -146,11 +146,11 @@
     "items": {
       "q1": {
         "q": "How do my employees get their access?",
-        "a": "The HR admin creates the employee record; the employee receives their credentials by email and changes the password on first sign-in. Management accounts are handed over in person by the Super Admin."
+        "a": "The Human Resources admin creates the employee record; the employee receives their credentials by email and changes the password on first sign-in. Management accounts are handed over in person by the Super Admin."
       },
       "q2": {
         "q": "Can an employee manage their own leave, expenses and profile?",
-        "a": "Yes. Every employee gets a self-service space: leave requests, expense claims, profile and photo updates — no need to go through HR."
+        "a": "Yes. Every employee gets a self-service space: leave requests, expense claims, profile and photo updates — no need to go through Human Resources."
       },
       "q3": {
         "q": "Is my data secure?",
@@ -162,19 +162,19 @@
       },
       "q5": {
         "q": "How do I migrate from Excel or another tool?",
-        "a": "A guided CSV import brings in your employees and HR data. Your history stays available from the start."
+        "a": "A guided CSV import brings in your employees and Human Resources data. Your history stays available from the start."
       }
     },
     "kicker": "Questions"
   },
   "cta": {
-    "title": "Ready to modernise your HR?",
+    "title": "Ready to modernise your Human Resources?",
     "subtitle": "Sign in to your workspace, or contact us to open one for your organization.",
     "button": "Sign in",
     "secondary": "See the features"
   },
   "footer": {
-    "tagline": "HR management for Cameroon and CEMAC.",
+    "tagline": "Human Resources management for Cameroon and CEMAC.",
     "product": "Product",
     "linkFeatures": "Features",
     "linkPayroll": "Payroll",

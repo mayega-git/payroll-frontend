@@ -2,42 +2,13 @@ import "server-only";
 
 import type {
   ContextualLoginResponse,
-  DiscoveredContext,
   LoginResponse,
   UserOrganizationAccess,
 } from "@ksm/shared/server/ksm/modules/auth";
 import { getMyBusinessActor } from "@ksm/shared/server/ksm/modules/actors";
 import { logger } from "@ksm/shared/server/logger";
 import type { AppSession, SessionUser, WorkspaceContext } from "@ksm/shared/lib/types/auth";
-
-/**
- * Decision tree shape returned to the route handlers after a discover-contexts call.
- * Drives the UX: auto-select, redirect to select-context, or fail.
- */
-export type DiscoverDecision =
-  | { kind: "auto"; contextId: string; organizationId?: string }
-  | { kind: "needsSelection"; selectionToken: string; contexts: DiscoveredContext[] }
-  | { kind: "noAccess" };
-
-export function decideAfterDiscover(
-  selectionToken: string,
-  contexts: DiscoveredContext[],
-): DiscoverDecision {
-  if (contexts.length === 0) {
-    return { kind: "noAccess" };
-  }
-  if (contexts.length === 1) {
-    const ctx = contexts[0]!;
-    if (ctx.organizations.length <= 1) {
-      return {
-        kind: "auto",
-        contextId: ctx.contextId,
-        organizationId: ctx.organizations[0]?.organizationId,
-      };
-    }
-  }
-  return { kind: "needsSelection", selectionToken, contexts };
-}
+import { readOnlyPermissions } from "@ksm/shared/lib/roles";
 
 export function pickPrimaryOrganization(
   organizations: UserOrganizationAccess[],
@@ -74,14 +45,15 @@ export function buildSession(
       }
     : undefined;
 
+  const roles = deriveRoles(primaryOrg, login.authorities);
   const user: SessionUser = {
     userId: login.id,
     actorId: login.actorId,
     tenantId,
     email: login.email,
     fullName: deriveFullName(login),
-    permissions: Array.from(new Set(login.authorities ?? [])),
-    roles: deriveRoles(primaryOrg, login.authorities),
+    permissions: readOnlyPermissions(roles, Array.from(new Set(login.authorities ?? []))),
+    roles,
   };
 
   const expiresAt =

@@ -26,7 +26,7 @@ services:
       HOSTNAME: "0.0.0.0"
       # Connexion par le portail Yowyob (rien de secret). Le .env du serveur peut remplacer
       # ces valeurs.
-      YOWAUTH_URL: "${YOWAUTH_URL-https://auth.yowyob.com}"
+      YOWAUTH_URL: "${YOWAUTH_URL-https://auth-dev.yowyob.com}"
       YOWAUTH_REDIRECT_URI: "${YOWAUTH_REDIRECT_URI-https://payroll.yowyob.com/auth/callback}"
       # Sessions du serveur Next.js (iron-session + cache) : le redis ci-dessous,
       # prive a ce front.
